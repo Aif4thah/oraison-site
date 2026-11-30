@@ -20,6 +20,26 @@
     "texte": "Credo in Deum Patrem omnipotentem, Creatorem caeli et terrae. Et in Iesum Christum, Filium eius unicum, Dominum nostrum, qui conceptus est de Spiritu Sancto, natus ex Maria Virgine, passus sub Pontio Pilato, crucifixus, mortuus, et sepultus, descendit ad inferos, tertia die resurrexit a mortuis, ascendit ad caelos, sedet ad dexteram Dei Patris omnipotentis, inde venturus est iudicare vivos et mortuos. Credo in Spiritum Sanctum, sanctam Ecclesiam catholicam, sanctorum communionem, remissionem peccatorum, carnis resurrectionem, vitam aeternam. Amen."
   },
   {
+    "id": "credo_nicee_fr",
+    "code": "credo_nicee",
+    "nom": "Credo de Nicée-Constantinople",
+    "langue": "Français",
+    "code_langue": "fr",
+    "categorie": "chapelet",
+    "traduction": "Traduction traditionnelle (Abbé J.-Ch. Moreau, 1852)",
+    "texte": "Je crois en un seul Dieu, Père tout-puissant, qui a fait le ciel et la terre, et toutes les choses visibles et invisibles. Et en un seul Seigneur Jésus-Christ, Fils unique de Dieu, et né du Père avant tous les siècles ; Dieu de Dieu, lumière de lumière, vrai Dieu de vrai Dieu ; qui n'a pas été fait, mais engendré, consubstantiel au Père, par qui tout a été fait ; qui est descendu des cieux pour nous autres hommes et pour notre salut ; qui s'est incarné en prenant un corps dans le sein de la Vierge Marie, par l'opération du Saint-Esprit ; qui s'est fait homme ; qui a été crucifié pour nous sous Ponce Pilate ; qui a souffert, et qui a été mis au tombeau ; qui est ressuscité le troisième jour, selon les Écritures ; qui est monté au ciel, où il est assis à la droite du Père ; qui viendra de nouveau plein de gloire pour juger les vivants et les morts, et dont le règne n'aura point de fin. Je crois au Saint-Esprit, qui est aussi Seigneur, et qui donne la vie ; qui procède du Père et du Fils ; qui est adoré et glorifié conjointement avec le Père et le Fils ; qui a parlé par les Prophètes. Je crois l'Église, qui est Une, Sainte, Catholique et Apostolique. Je confesse un Baptême pour la rémission des péchés. J'attends la Résurrection des morts, et la vie du siècle à venir. Ainsi soit-il."
+  },
+  {
+    "id": "credo_nicee_la",
+    "code": "credo_nicee",
+    "nom": "Credo (Symbolum Nicaeno-Constantinopolitanum)",
+    "langue": "Latin",
+    "code_langue": "la",
+    "categorie": "chapelet",
+    "traduction": "Symbolum Nicaeno-Constantinopolitanum (Missel romain)",
+    "texte": "Credo in unum Deum, Patrem omnipotentem, factorem caeli et terrae, visibilium omnium et invisibilium. Et in unum Dominum Iesum Christum, Filium Dei unigenitum, et ex Patre natum ante omnia saecula. Deum de Deo, lumen de lumine, Deum verum de Deo vero, genitum, non factum, consubstantialem Patri: per quem omnia facta sunt. Qui propter nos homines et propter nostram salutem descendit de caelis. Et incarnatus est de Spiritu Sancto ex Maria Virgine, et homo factus est. Crucifixus etiam pro nobis sub Pontio Pilato; passus et sepultus est, et resurrexit tertia die, secundum Scripturas, et ascendit in caelum, sedet ad dexteram Patris. Et iterum venturus est cum gloria, iudicare vivos et mortuos, cuius regni non erit finis. Et in Spiritum Sanctum, Dominum et vivificantem: qui ex Patre Filioque procedit. Qui cum Patre et Filio simul adoratur et conglorificatur: qui locutus est per prophetas. Et unam, sanctam, catholicam et apostolicam Ecclesiam. Confiteor unum baptisma in remissionem peccatorum. Et exspecto resurrectionem mortuorum, et vitam venturi saeculi. Amen."
+  },
+  {
     "id": "pater_noster_fr",
     "code": "pater_noster",
     "nom": "Notre Père",
@@ -30,13 +50,33 @@
     "texte": "Notre Père, qui êtes aux cieux, que votre nom soit sanctifié, que votre règne arrive, que votre volonté soit faite sur la terre comme au ciel.\nDonnez-nous aujourd'hui notre pain quotidien ; pardonnez-nous nos offenses, comme nous pardonnons à ceux qui nous ont offensés ; et ne nous laissez pas succomber à la tentation, mais délivrez-nous du mal. Amen."
   },
   {
+    "id": "pater_noster_crampon_fr",
+    "code": "pater_noster_crampon",
+    "nom": "Notre Père (Mt 6, 9-13)",
+    "langue": "Français",
+    "code_langue": "fr",
+    "categorie": "chapelet",
+    "traduction": "Évangile selon saint Matthieu — Bible Crampon 1923",
+    "texte": "Notre Père qui êtes aux cieux, que votre nom soit sanctifié. Que votre règne arrive ; que votre volonté soit faite sur la terre comme au ciel.\nDonnez-nous aujourd'hui le pain nécessaire à notre subsistance. Remettez-nous nos dettes, comme nous remettons les leurs à ceux qui nous doivent. Et ne nous induisez point en tentation, mais délivrez-nous du mal."
+  },
+  {
+    "id": "pater_noster_sacy_fr",
+    "code": "pater_noster_sacy",
+    "nom": "Notre Père (Mt 6, 9-13)",
+    "langue": "Français",
+    "code_langue": "fr",
+    "categorie": "chapelet",
+    "traduction": "Évangile selon saint Matthieu — Bible de Sacy (XVIIe s.)",
+    "texte": "Notre Père, qui êtes dans les cieux ! que votre nom soit sanctifié ! Que votre règne arrive ! Que votre volonté soit faite sur la terre comme au ciel !\nDonnez-nous aujourd'hui notre pain de chaque jour. Et remettez-nous nos dettes, comme nous remettons nous-mêmes à ceux qui nous doivent. Et ne nous abandonnez point à la tentation ; mais délivrez-nous du mal. Ainsi soit-il !"
+  },
+  {
     "id": "pater_noster_la",
     "code": "pater_noster",
     "nom": "Pater Noster",
     "langue": "Latin",
     "code_langue": "la",
     "categorie": "chapelet",
-    "traduction": "Vulgate / Rituel romain",
+    "traduction": "Missel et Rituel romain",
     "texte": "Pater noster, qui es in caelis, sanctificetur nomen tuum. Adveniat regnum tuum. Fiat voluntas tua, sicut in caelo et in terra.\nPanem nostrum quotidianum da nobis hodie, et dimitte nobis debita nostra, sicut et nos dimittimus debitoribus nostris. Et ne nos inducas in tentationem, sed libera nos a malo. Amen."
   },
   {
