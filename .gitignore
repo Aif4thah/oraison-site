@@ -9,3 +9,7 @@ desktop.ini
 *.map
 .env
 .env.*
+
+# Traductions bibliques accessibles uniquement en Accès bienfaiteur (Android uniquement) :
+# cet accès n'existe pas en PWA, ces fichiers ne doivent pas être versionnés sur oraison-site
+app/assets/json_data/traductions/
