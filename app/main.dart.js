@@ -78960,7 +78960,7 @@ A.anj.prototype={
 $2(a,b){var s,r=this.a,q=b===r.f
 if(b===r.gnm())return new A.wy(B.Oe,q,null)
 s=r.r
-if(b===s.length)return r.a0j(B.abF,a,B.aZ,!0,q,"Touchez pour prier les Litanies",B.v9,r.ga6z(),"69 invocations \xb7 fran\xe7ais & latin","Litanies de Lorette")
+if(b===s.length)return r.a0j(B.abF,a,B.aZ,!0,q,"Touchez pour prier les Litanies",B.v9,r.ga6z(),"Chapelet traditionnel \xb7 Litanies","Litanies de Lorette")
 return r.a0i(a,s[b],q)},
 $S:49}
 A.zY.prototype={
