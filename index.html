@@ -146,17 +146,12 @@
 
   <main id="decouvrir">
     <section class="manifesto-section" aria-label="Présentation d'Oraison">
-      <p class="lead">Oraison offre un espace sobre et apaisé pour prier le <strong>chapelet</strong> et entrer dans l'<strong>oraison</strong>. Rien à paramétrer, aucun compte à créer, aucun objectif à calculer. Prier, tout simplement. <a href="qui-sommes-nous.html">Découvrir l'histoire du projet</a> ou consulter le <a href="recueil-chapelet.html">recueil imprimé de 192 pages</a>.</p>
+      <p class="lead">Oraison offre un espace sobre et apaisé pour prier le <strong>chapelet</strong> et entrer dans l'<strong>oraison</strong>. Rien à paramétrer, aucun compte à créer, aucun objectif à calculer. Prier, tout simplement.</p>
     </section>
 
     <section class="pwa-card" aria-labelledby="pwa-title">
       <h2 id="pwa-title">Garder Oraison sur votre écran d'accueil</h2>
       <p class="pwa-intro">Ajoutez l'icône Oraison sur votre écran d'accueil pour retrouver votre prière d'un geste chaque jour, en plein écran et hors-ligne.</p>
-
-      <button type="button" id="btn-install-pwa" class="btn btn-primary" hidden>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        Installer en 1 clic sur cet appareil
-      </button>
 
       <div class="device-tabs" role="tablist" aria-label="Choisir votre appareil">
         <button type="button" role="tab" id="tab-ios" aria-selected="false" aria-controls="panel-ios" data-target="ios">iPhone / iPad</button>
@@ -179,8 +174,8 @@
       <div id="panel-android" class="device-panel" role="tabpanel" aria-labelledby="tab-android">
         <ol class="steps compact-steps">
           <li>
-            <strong>Depuis le navigateur (sans boutique)</strong>
-            <span>Touchez <em>«&nbsp;Installer en 1 clic&nbsp;»</em> ci-dessus, ou ouvrez le menu <span class="badge-icon" aria-hidden="true">⋮</span> de votre navigateur puis <strong>«&nbsp;Installer l'application&nbsp;»</strong>.</span>
+            <strong>Depuis le navigateur</strong>
+            <span>Ouvrez le menu <span class="badge-icon" aria-hidden="true">⋮</span> de votre navigateur puis choisissez <strong>«&nbsp;Installer l'application&nbsp;»</strong> ou <strong>«&nbsp;Ajouter à l'écran d'accueil&nbsp;»</strong>.</span>
           </li>
           <li>
             <strong>Depuis le Google Play Store</strong>
@@ -462,26 +457,7 @@
       var isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
       selectTab(isIOS ? 'ios' : 'android');
 
-      var deferredPrompt = null, installBtn = document.getElementById('btn-install-pwa');
-      if (isIOS && installBtn) { installBtn.hidden = true; installBtn.style.display = 'none'; }
-      window.addEventListener('beforeinstallprompt', function (e) {
-        if (isIOS) return;
-        e.preventDefault();
-        deferredPrompt = e;
-        if (installBtn) installBtn.hidden = false;
-      });
-      if (installBtn) {
-        installBtn.addEventListener('click', function () {
-          track('pwa-install-click', 'Clic Bouton Installer PWA');
-          if (!deferredPrompt) return;
-          deferredPrompt.prompt();
-          if (deferredPrompt.userChoice) {
-            deferredPrompt.userChoice.then(function (c) {
-              track(c && c.outcome === 'accepted' ? 'pwa-install-accepted' : 'pwa-install-dismissed');
-            }).finally(function () { deferredPrompt = null; installBtn.hidden = true; });
-          } else { deferredPrompt = null; installBtn.hidden = true; }
-        });
-      }
+      window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); });
       window.addEventListener('appinstalled', function () { track('pwa-installed-success', 'PWA installée avec succès'); });
       if ('serviceWorker' in navigator && !(navigator.connection && navigator.connection.saveData)) {
         window.addEventListener('load', function () {

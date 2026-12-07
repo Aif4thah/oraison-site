@@ -198,7 +198,6 @@ h1 { margin: 1.25rem 0 0.35rem; font: 400 clamp(2.3rem, 7vw, 3.5rem)/1.15 var(--
 }
 .pwa-card h2 { margin: 0 0 0.95rem; font: 400 1.65rem/1.3 var(--serif); }
 .pwa-intro { max-width: 35rem; margin: 0 auto 1.5rem; color: #d6d0dc; font-size: 1rem; line-height: 1.7; }
-#btn-install-pwa:not([hidden]) { margin: 0 auto 1.25rem; }
 
 /* Boutons */
 .btn {

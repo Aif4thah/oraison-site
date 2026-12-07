@@ -126,6 +126,8 @@
       window.addEventListener('flutter-first-frame', window.dismissSplashScreen);
       setTimeout(window.dismissSplashScreen, 6000);
 
+      window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); });
+
       if ('serviceWorker' in navigator) {
         navigator.serviceWorker.getRegistrations().then(function (regs) {
           regs.forEach(function (r) { if (r.active && r.active.scriptURL && r.active.scriptURL.indexOf('flutter_service_worker.js') !== -1) r.unregister(); });
