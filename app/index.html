@@ -97,11 +97,21 @@
   </noscript>
   <script>
     (function () {
+      var ua = navigator.userAgent || '';
+      var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
       var isStandalone = function () {
         return window.navigator.standalone === true ||
           (window.matchMedia && ['standalone', 'fullscreen', 'minimal-ui'].some(function (m) { return window.matchMedia('(display-mode: ' + m + ')').matches; })) ||
           (document.referrer && document.referrer.indexOf('android-app://') !== -1);
       };
+      var isTouch = (window.matchMedia && window.matchMedia('(pointer: coarse)').matches) || navigator.maxTouchPoints > 0 || /Android/i.test(ua);
+      var enterFullscreen = function () {
+        if (isIOS || isStandalone() || !isTouch || document.fullscreenElement || document.webkitFullscreenElement) return;
+        var el = document.documentElement, req = el.requestFullscreen || el.webkitRequestFullscreen || el.msRequestFullscreen;
+        if (req) { try { var p = req.call(el, { navigationUI: 'hide' }); if (p && p.catch) p.catch(function () {}); } catch (_) {} }
+      };
+      window.addEventListener('click', enterFullscreen, { passive: true });
+      window.addEventListener('touchend', enterFullscreen, { passive: true });
 
       var dismissed = false;
       window.dismissSplashScreen = function () {
