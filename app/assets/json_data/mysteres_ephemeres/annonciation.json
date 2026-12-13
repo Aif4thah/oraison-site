@@ -48,7 +48,7 @@
       {
         "op": "quadraticBezierTo",
         "x1": 0.54,
-        "y1": 0.90,
+        "y1": 0.9,
         "x": 0.76,
         "y": 0.87
       },
@@ -57,7 +57,7 @@
         "x1": 0.78,
         "y1": 0.77,
         "x2": 0.74,
-        "y2": 0.70,
+        "y2": 0.7,
         "x": 0.66,
         "y": 0.65
       },
@@ -72,7 +72,7 @@
       },
       {
         "op": "moveTo",
-        "x": 0.50,
+        "x": 0.5,
         "y": 0.41
       },
       {
@@ -166,7 +166,7 @@
       {
         "op": "cubicTo",
         "x1": 0.75,
-        "y1": 0.40,
+        "y1": 0.4,
         "x2": 0.69,
         "y2": 0.45,
         "x": 0.65,
@@ -201,7 +201,7 @@
     "premier_verset": 28,
     "verset_fin": 28,
     "traduction": "Crampon 1923",
-    "texte": "L'ange étant entré où elle était, lui dit : « Je vous salue, pleine de grâce ; le Seigneur est avec vous, vous êtes bénie entre les femmes. »",
+    "texte": "L’ange étant entré où elle était, lui dit : « Je vous salue, pleine de grâce ; le Seigneur est avec vous, vous êtes bénie entre les femmes. »",
     "categorie": "liturgique"
   },
   {
@@ -216,7 +216,7 @@
     "premier_verset": 30,
     "verset_fin": 31,
     "traduction": "Crampon 1923",
-    "texte": "L'ange lui dit : « Ne craignez point, Marie, car vous avez trouvé grâce devant Dieu. Voici que vous concevrez en votre sein, et vous enfanterez un fils, et vous lui donnerez le nom de Jésus. »"
+    "texte": "L’ange lui dit : Ne craignez point, Marie, car vous avez trouvé grâce devant Dieu. Voici que vous concevrez en votre sein, et vous enfanterez un fils, et vous lui donnerez le nom de Jésus."
   },
   {
     "id": "annonciation_3",
@@ -230,7 +230,7 @@
     "premier_verset": 32,
     "verset_fin": 33,
     "traduction": "Crampon 1923",
-    "texte": "Il sera grand, on l'appellera le Fils du Très-Haut ; le Seigneur Dieu lui donnera le trône de David son père ; il règnera éternellement sur la maison de Jacob, et son règne n'aura point de fin."
+    "texte": "Il sera grand, on l’appellera le Fils du Très-Haut ; le Seigneur Dieu lui donnera le trône de David son père ; il régnera éternellement sur la maison de Jacob, et son règne n’aura point de fin."
   },
   {
     "id": "annonciation_4",
@@ -244,7 +244,7 @@
     "premier_verset": 35,
     "verset_fin": 35,
     "traduction": "Crampon 1923",
-    "texte": "L'ange lui répondit : « L'Esprit-Saint viendra sur vous, et la vertu du Très-Haut vous couvrira de son ombre. C'est pourquoi l'être saint qui naîtra (de vous) sera appelé Fils de Dieu. »"
+    "texte": "L’ange lui répondit : L’Esprit-Saint viendra sur vous, et la vertu du Très-Haut vous couvrira de son ombre. C’est pourquoi l’être saint qui naîtra (de vous) sera appelé Fils de Dieu."
   },
   {
     "id": "annonciation_5",
@@ -258,6 +258,6 @@
     "premier_verset": 38,
     "verset_fin": 38,
     "traduction": "Crampon 1923",
-    "texte": "Marie dit alors : « Voici la servante du Seigneur, qu'il me soit fait selon votre parole. » Et l'ange la quitta."
+    "texte": "Marie dit alors : « Voici la servante du Seigneur, qu’il me soit fait selon votre parole. » Et l’ange la quitta."
   }
 ]

@@ -404,6 +404,14 @@
         else { queue.push(ev); if (attempts < 20) flush(); }
       }
 
+      var params = new URLSearchParams(window.location.search);
+      if (params.get('ref') === 'whatsapp') {
+        track('share-whatsapp-visit', 'Visite depuis partage WhatsApp');
+        if (window.history && window.history.replaceState) {
+          window.history.replaceState(null, '', window.location.pathname + window.location.hash);
+        }
+      }
+
       var openBtn = document.querySelector('.btn-hero');
       if (openBtn) openBtn.addEventListener('click', function () { track('cta-ouvrir-app', 'Clic CTA Ouvrir Oraison'); });
       var scrollCue = document.querySelector('.scroll-cue');

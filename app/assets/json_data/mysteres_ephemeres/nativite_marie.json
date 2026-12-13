@@ -114,7 +114,7 @@
     "premier_verset": 10,
     "verset_fin": 10,
     "traduction": "Crampon 1923",
-    "texte": "Quelle est celle-ci qui apparaît comme l'aurore, belle comme la lune, pure comme le soleil, mais terrible comme des bataillons ?",
+    "texte": "Quelle est celle-ci qui apparaît comme l’aurore, belle comme la lune, pure comme le soleil, mais terrible comme des bataillons ?",
     "categorie": "liturgique"
   },
   {
@@ -129,7 +129,7 @@
     "premier_verset": 14,
     "verset_fin": 14,
     "traduction": "Crampon 1923",
-    "texte": "Pousse des cris de joie, fille de Sion ! Pousse des cris d'allégresse, Israël ! Réjouis-toi et triomphe de tout ton cœur, fille de Jérusalem !"
+    "texte": "Pousse des cris de joie, fille de Sion ! Pousse des cris d’allégresse, Israël ! Réjouis-toi et triomphe de tout ton cœur, fille de Jérusalem !"
   },
   {
     "id": "nat_marie_3",
@@ -143,7 +143,7 @@
     "premier_verset": 11,
     "verset_fin": 11,
     "traduction": "Crampon 1923",
-    "texte": "Yahweh a juré à David la vérité, il ne s'en départira pas : « C'est du fruit de tes entrailles, que je mettrai sur ton trône. »"
+    "texte": "Yahweh a juré à David la vérité, il ne s’en départira pas : C’est du fruit de tes entrailles, que je mettrai sur ton trône."
   },
   {
     "id": "nat_marie_4",
@@ -157,7 +157,7 @@
     "premier_verset": 27,
     "verset_fin": 27,
     "traduction": "Crampon 1923",
-    "texte": "À une vierge fiancée à un homme de la maison de David, nommé Joseph ; et le nom de la vierge était Marie."
+    "texte": "Auprès d’une vierge qui était fiancée à un homme de la maison de David, nommé Joseph, et le nom de la vierge était Marie."
   },
   {
     "id": "nat_marie_5",
@@ -171,6 +171,6 @@
     "premier_verset": 22,
     "verset_fin": 23,
     "traduction": "Crampon 1923",
-    "texte": "Yahweh m'a possédée au commencement de ses voies, avant ses œuvres les plus anciennes. Dès l'éternité j'ai été établie, dès le commencement, avant l'origine de la terre."
+    "texte": "Yahweh m’a possédée au commencement de ses voies, avant ses œuvres les plus anciennes. J’ai été fondée dès l’éternité, dès le commencement, avant les origines de la terre."
   }
 ]

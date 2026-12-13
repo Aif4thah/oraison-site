@@ -149,7 +149,7 @@
     "premier_verset": 1,
     "verset_fin": 1,
     "traduction": "Crampon 1923",
-    "texte": "Six jours après, Jésus prit avec lui Pierre, Jacques, et Jean son frère, et il les conduisit à l'écart sur une haute montagne.",
+    "texte": "Six jours après, Jésus prit avec lui Pierre, Jacques et Jean son frère, et les conduisit à l’écart sur une haute montagne.",
     "categorie": "liturgique"
   },
   {
@@ -178,7 +178,7 @@
     "premier_verset": 3,
     "verset_fin": 3,
     "traduction": "Crampon 1923",
-    "texte": "Et voici que leur apparurent Moïse et Élie, qui s'entretenaient avec lui."
+    "texte": "Et voilà que Moïse et Élie leur apparurent conversant avec lui."
   },
   {
     "id": "transfig_4",
@@ -192,7 +192,7 @@
     "premier_verset": 5,
     "verset_fin": 5,
     "traduction": "Crampon 1923",
-    "texte": "Comme il parlait encore, une nuée lumineuse les couvrit, et voici qu'une voix sortit de la nuée, disant : « Celui-ci est mon Fils bien-aimé, en qui j'ai mis toute mon affection : écoutez-le ! »"
+    "texte": "Il parlait encore, lorsqu’une nuée lumineuse les couvrit, et du sein de la nuée une voix se fit entendre, disant : « Celui-ci est mon Fils bien-aimé, en qui j’ai mis toutes mes complaisances : écoutez-le. »"
   },
   {
     "id": "transfig_5",
@@ -206,6 +206,6 @@
     "premier_verset": 7,
     "verset_fin": 8,
     "traduction": "Crampon 1923",
-    "texte": "Mais Jésus s'approcha, et les touchant, il dit : « Levez-vous, ne craignez point. » Ils levèrent les yeux, et ne virent plus personne que Jésus seul."
+    "texte": "Mais Jésus, s’approchant, les toucha et leur dit : « Levez-vous, ne craignez point. » Alors, levant les yeux, ils ne virent plus que Jésus seul."
   }
 ]

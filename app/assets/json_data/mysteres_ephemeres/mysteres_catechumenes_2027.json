@@ -143,7 +143,7 @@
     "premier_verset": 14,
     "verset_fin": 14,
     "traduction": "Crampon 1923",
-    "texte": "Et le Verbe s'est fait chair, et il a habité parmi nous, et nous avons vu sa gloire, gloire comme celle du Fils unique venu du Père, plein de grâce et de vérité.",
+    "texte": "Et le Verbe s’est fait chair, et il a habité parmi nous, (et nous avons vu sa gloire, gloire comme celle qu’un fils unique tient de son Père) tout plein de grâce et de vérité.",
     "categorie": "meditation_biblique"
   },
   {
@@ -158,7 +158,7 @@
     "premier_verset": 31,
     "verset_fin": 32,
     "traduction": "Crampon 1923",
-    "texte": "Alors leurs yeux s'ouvrirent, et ils le reconnurent ; mais il disparut de devant eux. Et ils se dirent l'un à l'autre : « N'est-il pas vrai que notre cœur était tout brûlant au dedans de nous, lorsqu'il nous parlait en chemin et qu'il nous expliquait les Écritures ? »"
+    "texte": "Alors leurs yeux s’ouvrirent, et ils le reconnurent ; mais lui devint invisible à leurs yeux. Et ils se dirent l’un à l’autre : « N’est-il pas vrai que notre cœur était tout brûlant au dedans de nous, lorsqu’il nous parlait en chemin, et qu’il nous expliquait les Écritures ? »"
   },
   {
     "id": "catechumenes_3",
@@ -172,7 +172,7 @@
     "premier_verset": 12,
     "verset_fin": 12,
     "traduction": "Crampon 1923",
-    "texte": "Jésus leur parla de nouveau, disant : Je suis la lumière du monde ; celui qui me suit ne marche pas dans les ténèbres, mais il aura la lumière de la vie."
+    "texte": "Jésus leur parla de nouveau, disant : « Je suis la lumière du monde. Celui qui me suit ne marchera pas dans les ténèbres, mais il aura la lumière de la vie. »"
   },
   {
     "id": "catechumenes_5",
@@ -186,7 +186,7 @@
     "premier_verset": 15,
     "verset_fin": 16,
     "traduction": "Crampon 1923",
-    "texte": "Il leur dit : Et vous, qui dites-vous que je suis ? Simon Pierre, prenant la parole, répondit : Vous êtes le Christ, le Fils du Dieu vivant."
+    "texte": "Et vous, leur dit-il, qui dites-vous que je suis ? Simon Pierre, prenant la parole, dit : Vous êtes le Christ, le Fils du Dieu vivant."
   },
   {
     "id": "catechumenes_8",
@@ -197,10 +197,10 @@
     "clausule_et_jesus": "qui fortifie notre foi",
     "auteur": "Marc",
     "chapitre": 9,
-    "premier_verset": 23,
-    "verset_fin": 23,
+    "premier_verset": 22,
+    "verset_fin": 22,
     "traduction": "Crampon 1923",
-    "texte": "Jésus lui dit : Si tu peux !… Tout est possible à celui qui croit."
+    "texte": "Jésus lui dit : « Si vous pouvez (croire), tout est possible à celui qui croit. »"
   },
   {
     "id": "catechumenes_4",
@@ -214,7 +214,7 @@
     "premier_verset": 24,
     "verset_fin": 24,
     "traduction": "Crampon 1923",
-    "texte": "Alors Jésus dit à ses disciples : « Si quelqu'un veut venir à ma suite, qu'il renonce à soi-même, qu'il prenne sa croix et me suive. »"
+    "texte": "Alors Jésus dit à ses disciples : Si quelqu’un veut venir à ma suite, qu’il renonce à soi-même, qu’il prenne sa croix et me suive."
   },
   {
     "id": "catechumenes_6",
@@ -256,6 +256,6 @@
     "premier_verset": 11,
     "verset_fin": 11,
     "traduction": "Crampon 1923",
-    "texte": "Car moi, je connais les pensées que j'ai pour vous, — oracle de Yahweh, — pensées de paix, et non de malheur, afin de vous donner un avenir et de l'espérance."
+    "texte": "Car moi, je connais les pensées que j’ai pour vous, — oracle de Yahweh, — pensées de paix, et non de malheur, afin de vous donner un avenir et de l’espérance."
   }
 ]

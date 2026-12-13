@@ -318,7 +318,7 @@
     "premier_verset": 33,
     "verset_fin": 33,
     "traduction": "Crampon 1923",
-    "texte": "Prenez garde, veillez et priez ; car vous ne savez quand ce temps viendra.",
+    "texte": "Prenez garde, veillez et priez ; car vous ne savez pas quand ce sera le moment.",
     "categorie": "liturgique"
   },
   {
@@ -333,7 +333,7 @@
     "premier_verset": 4,
     "verset_fin": 4,
     "traduction": "Crampon 1923",
-    "texte": "Voix de celui qui crie dans le désert : « Préparez le chemin du Seigneur, aplanissez ses sentiers. »"
+    "texte": "Ainsi qu’il est écrit au livre des oracles du prophète Isaïe : Une voix a retenti au désert : Préparez le chemin du Seigneur, aplanissez ses sentiers."
   },
   {
     "id": "avent_3",
@@ -347,7 +347,7 @@
     "premier_verset": 4,
     "verset_fin": 5,
     "traduction": "Crampon 1923",
-    "texte": "Réjouissez-vous toujours dans le Seigneur ; je le répète, réjouissez-vous ! Que votre modération soit connue de tous les hommes. Le Seigneur est proche."
+    "texte": "Réjouissez-vous dans le Seigneur en tout temps ; je le répète, réjouissez-vous. Que votre modération soit connue de tous les hommes : le Seigneur est proche."
   },
   {
     "id": "avent_4",
@@ -361,7 +361,7 @@
     "premier_verset": 8,
     "verset_fin": 8,
     "traduction": "Crampon 1923",
-    "texte": "Cieux, répandez d'en haut votre rosée, et que les nuées fassent pleuvoir la justice ! Que la terre s'ouvre et produise le salut, qu'elle fasse germer la justice en même temps !"
+    "texte": "Cieux, répandez d’en haut votre rosée, et que les nuées fassent pleuvoir la justice ! Que la terre s’ouvre et produise le salut, qu’elle fasse germer la justice en même temps ! Moi ! Yahweh, je crée ces choses."
   },
   {
     "id": "avent_5",
@@ -375,6 +375,6 @@
     "premier_verset": 46,
     "verset_fin": 48,
     "traduction": "Crampon 1923",
-    "texte": "Et Marie dit : « Mon âme glorifie le Seigneur, et mon esprit tressaille de joie en Dieu mon Sauveur, parce qu'il a jeté les yeux sur la bassesse de sa servante ; car voici que désormais toutes les générations me diront bienheureuse. »"
+    "texte": "Et Marie dit : Mon âme glorifie le Seigneur. Et mon esprit tressaille de joie en Dieu, mon Sauveur, Parce qu’il a jeté les yeux sur la bassesse de sa servante. Voici, en effet, que désormais toutes les générations m’appelleront bienheureuse."
   }
 ]

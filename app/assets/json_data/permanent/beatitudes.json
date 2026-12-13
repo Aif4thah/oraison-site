@@ -23,7 +23,7 @@
     "chapitre": 5,
     "premier_verset": 4,
     "verset_fin": 4,
-    "texte": "Heureux les doux, car ils posséderont la terre !"
+    "texte": "Heureux ceux qui sont doux, car ils posséderont la terre !"
   },
   {
     "id": "beatitude_3",
@@ -101,7 +101,7 @@
     "chapitre": 5,
     "premier_verset": 10,
     "verset_fin": 10,
-    "texte": "Heureux ceux qui sont persécutés pour la justice, car le royaume des cieux est à eux !"
+    "texte": "Heureux ceux qui souffrent persécution pour la justice, car le royaume des cieux est à eux !"
   },
   {
     "id": "beatitude_8b",
@@ -114,7 +114,7 @@
     "chapitre": 5,
     "premier_verset": 11,
     "verset_fin": 12,
-    "texte": "Heureux êtes-vous, lorsqu'on vous insultera, qu'on vous persécutera, et qu'on dira faussement toute sorte de mal contre vous, à cause de moi. Réjouissez-vous et soyez dans l'allégresse, car votre récompense est grande dans les cieux : c'est ainsi qu'ils ont persécuté les prophètes qui ont été avant vous."
+    "texte": "Heureux êtes-vous, lorsqu’on vous insultera, qu’on vous persécutera, et qu’on dira faussement toute sorte de mal contre vous, à cause de moi. Réjouissez-vous et soyez dans l’allégresse, car votre récompense est grande dans les cieux : c’est ainsi qu’ils ont persécuté les prophètes qui ont été avant vous."
   },
   {
     "id": "beatitude_9",
@@ -127,7 +127,7 @@
     "chapitre": 6,
     "premier_verset": 20,
     "verset_fin": 20,
-    "texte": "Heureux, vous qui êtes pauvres, car le royaume des cieux est à vous !"
+    "texte": "Alors, levant les yeux vers ses disciples, il leur dit : Heureux, vous qui êtes pauvres, car le royaume des cieux est à vous !"
   },
   {
     "id": "beatitude_10",
@@ -140,7 +140,8 @@
     "chapitre": 6,
     "premier_verset": 21,
     "verset_fin": 21,
-    "texte": "Heureux, vous qui avez faim maintenant, car vous serez rassasiés !"
+    "texte": "Heureux, vous qui avez faim maintenant, car vous serez rassasiés !",
+    "suffixe_debut": "a"
   },
   {
     "id": "beatitude_11",
@@ -153,7 +154,8 @@
     "chapitre": 6,
     "premier_verset": 21,
     "verset_fin": 21,
-    "texte": "Heureux, vous qui pleurez maintenant, car vous serez dans la joie !"
+    "texte": "Heureux, vous qui pleurez maintenant, car vous serez dans la joie !",
+    "suffixe_debut": "b"
   },
   {
     "id": "beatitude_12",
@@ -166,7 +168,7 @@
     "chapitre": 6,
     "premier_verset": 22,
     "verset_fin": 22,
-    "texte": "Heureux serez-vous, lorsque les hommes vous haïront, vous repousseront de leur société, vous chargeront d'opprobre, et rejetteront votre nom comme infâme, à cause du Fils de l'homme !"
+    "texte": "Heureux serez-vous, lorsque les hommes vous haïront, vous repousseront de leur société, vous chargeront d’opprobre, et rejetteront votre nom comme infâme, à cause du Fils de l’homme."
   },
   {
     "id": "beatitude_12b",
@@ -179,6 +181,6 @@
     "chapitre": 6,
     "premier_verset": 23,
     "verset_fin": 23,
-    "texte": "Réjouissez-vous en ce jour-là, et tressaillez de joie, car voici que votre récompense est grande dans le ciel : c'est ainsi que leurs pères traitaient les prophètes."
+    "texte": "Réjouissez-vous en ce jour-là, et tressaillez de joie, car voici que votre récompense est grande dans le ciel : c’est ainsi que leurs pères traitaient les prophètes."
   }
 ]

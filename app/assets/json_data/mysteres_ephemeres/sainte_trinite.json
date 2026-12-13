@@ -93,7 +93,7 @@
     "premier_verset": 8,
     "verset_fin": 9,
     "traduction": "Crampon 1923",
-    "texte": "Celui qui n'aime pas n'a pas connu Dieu, car Dieu est amour. En ceci s'est manifesté l'amour de Dieu pour nous, c'est que Dieu a envoyé son Fils unique dans le monde, afin que nous vivions par lui.",
+    "texte": "Celui qui n’aime pas n’a pas connu Dieu, car Dieu est amour. Il a manifesté son amour pour nous en envoyant son Fils unique dans le monde, afin que nous vivions par lui.",
     "categorie": "liturgique"
   },
   {
@@ -108,7 +108,7 @@
     "premier_verset": 30,
     "verset_fin": 30,
     "traduction": "Crampon 1923",
-    "texte": "« Moi et le Père, nous sommes un. »"
+    "texte": "Mon père et moi nous sommes un."
   },
   {
     "id": "trinite_3",
@@ -122,7 +122,7 @@
     "premier_verset": 26,
     "verset_fin": 26,
     "traduction": "Crampon 1923",
-    "texte": "Mais le Consolateur, l'Esprit-Saint, que le Père enverra en mon nom, vous enseignera toutes choses, et vous rappellera tout ce que je vous ai dit."
+    "texte": "Mais le Consolateur, l’Esprit-Saint, que mon Père enverra en mon nom, lui, vous enseignera toutes choses, et vous rappellera tout ce que je vous ai dit."
   },
   {
     "id": "trinite_4",
@@ -136,7 +136,7 @@
     "premier_verset": 21,
     "verset_fin": 21,
     "traduction": "Crampon 1923",
-    "texte": "Afin que tous soient un, comme vous, mon Père, vous êtes en moi, et moi en vous, qu'eux aussi soient un en nous, pour que le monde croie que vous m'avez envoyé."
+    "texte": "Pour que tous ils soient un, comme vous, mon Père, vous êtes en moi, et moi en vous, — pour que, eux aussi, ils soient [un] en nous, afin que le monde croie que vous m’avez envoyé."
   },
   {
     "id": "trinite_5",
@@ -150,6 +150,6 @@
     "premier_verset": 19,
     "verset_fin": 19,
     "traduction": "Crampon 1923",
-    "texte": "Allez donc, et instruisez toutes les nations, les baptisant au nom du Père, et du Fils, et du Saint-Esprit."
+    "texte": "Allez donc, enseignez toutes les nations, les baptisant au nom du Père, et du Fils et du Saint-Esprit."
   }
 ]
