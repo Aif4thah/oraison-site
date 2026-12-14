@@ -81805,7 +81805,7 @@ m=q?"Faites glisser verticalement pour parcourir les conseils":"Touchez l'\xe9cr
 l=n==null?j:new A.anf(k,p)
 return A.ay2(o,s,r,m,p,n,q?j:new A.ang(k,b),l,!0)},
 a64(a){var s,r,q,p=this,o=null
-if(p.a.x||p.w||p.x||J.fo(p.gef()))return o
+if(p.w||p.x||J.fo(p.gef()))return o
 if(!p.a.x&&J.j6(p.gef())){s=p.f
 s===$&&A.a()
 s=s===p.geg()-1}else s=!1
