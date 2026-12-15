@@ -1,0 +1,203 @@
+[
+  {
+    "id": "iucunda_1",
+    "nom_serie": "Iucunda Semper Expectatione",
+    "sous_titre": "Méditer les mystères · Léon XIII (1894)",
+    "ordre": 3,
+    "commands": [
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.54
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.36,
+        "y1": 0.46,
+        "x": 0.16,
+        "y": 0.5
+      },
+      {
+        "op": "lineTo",
+        "x": 0.16,
+        "y": 0.82
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.36,
+        "y1": 0.78,
+        "x": 0.5,
+        "y": 0.86
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.64,
+        "y1": 0.78,
+        "x": 0.84,
+        "y": 0.82
+      },
+      {
+        "op": "lineTo",
+        "x": 0.84,
+        "y": 0.5
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.64,
+        "y1": 0.46,
+        "x": 0.5,
+        "y": 0.54
+      },
+      {
+        "op": "lineTo",
+        "x": 0.5,
+        "y": 0.86
+      },
+      {
+        "op": "stroke"
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.14
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.5,
+        "y1": 0.28,
+        "x": 0.64,
+        "y": 0.28
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.5,
+        "y1": 0.28,
+        "x": 0.5,
+        "y": 0.42
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.5,
+        "y1": 0.28,
+        "x": 0.36,
+        "y": 0.28
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.5,
+        "y1": 0.28,
+        "x": 0.5,
+        "y": 0.14
+      },
+      {
+        "op": "stroke",
+        "trait": "fin"
+      }
+    ],
+    "nom": "Approfondir la nature du Rosaire",
+    "type": "Conseils pour la méditation",
+    "numero": 1,
+    "texte": "Plus nous fixons notre pensée sur la nature intime du Rosaire, plus son excellence et ses bienfaits apparaissent avec éclat. Par lui, une douce confiance d'être exaucés pénètre le cœur de celui qui prie, tandis que la miséricorde maternelle de la Vierge répond avec une extrême bonté.",
+    "reference": "Iucunda Semper Expectatione (8 sept. 1894)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "iucunda_2",
+    "nom": "Contempler les mystères joyeux",
+    "type": "Conseils pour la méditation",
+    "numero": 2,
+    "texte": "Dans les mystères joyeux, le Fils éternel s'incline vers les hommes avec le consentement de Marie ; Jean-Baptiste est sanctifié par sa visite ; les bergers et les mages trouvent l'Enfant avec sa Mère ; elle le présente au Temple et le retrouve avec joie après l'avoir cherché avec angoisse.",
+    "reference": "Iucunda Semper Expectatione (8 sept. 1894)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "iucunda_3",
+    "nom": "Contempler les mystères douloureux",
+    "type": "Conseils pour la méditation",
+    "numero": 3,
+    "texte": "Dans les mystères douloureux, dès qu'elle s'est offerte comme servante de Dieu, Marie est associée à l'expiation du Christ. Au pied de la croix, saisie d'une charité immense pour nous recevoir comme enfants, elle offre volontairement son Fils et souffre avec lui, transpercée par le glaive de douleur.",
+    "reference": "Iucunda Semper Expectatione (8 sept. 1894)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "iucunda_4",
+    "nom": "Contempler les mystères glorieux",
+    "type": "Conseils pour la méditation",
+    "numero": 4,
+    "texte": "Dans les mystères glorieux, Marie goûte en une joie silencieuse le triomphe de son Fils ressuscité, reste sur terre pour consoler et instruire l'Église naissante, prie au Cénacle pour hâter le don de l'Esprit Saint, puis, élevée au ciel, intercède sans fin pour nous.",
+    "reference": "Iucunda Semper Expectatione (8 sept. 1894)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "iucunda_5",
+    "nom": "L'ordre harmonieux de la grâce",
+    "type": "Conseils pour la méditation",
+    "numero": 5,
+    "texte": "La prière vocale s'accorde aux mystères : nous prions d'abord le Père par le Notre Père, puis Marie par les dizaines d'Ave Maria. Selon saint Bernardin de Sienne, toute grâce descend de Dieu au Christ, du Christ à la Vierge, et de la Vierge à nous, pour nous ramener au Père.",
+    "reference": "Iucunda Semper Expectatione (8 sept. 1894)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "iucunda_6",
+    "nom": "Soutenir notre prière fragile",
+    "type": "Conseils pour la méditation",
+    "numero": 6,
+    "texte": "Nous répandons si souvent la salutation angélique devant Marie pour que notre prière faible et imparfaite soit soutenue par une ferme confiance. Nos humbles voix acquièrent auprès de Dieu une force nouvelle lorsqu'elles sont recommandées par la prière de sa Mère, dont la voix lui est si douce.",
+    "reference": "Iucunda Semper Expectatione (8 sept. 1894)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "iucunda_7",
+    "nom": "L'émerveillement qui donne confiance",
+    "type": "Conseils pour la méditation",
+    "numero": 7,
+    "texte": "Celui qui médite avec foi ces mystères est saisi d'admiration devant le dessein de Dieu sur Marie. Il se réfugie sous sa garde avec la confiance de saint Bernard : jamais on n'a entendu dire qu'aucun de ceux qui ont eu recours à sa protection ait été abandonné.",
+    "reference": "Iucunda Semper Expectatione (8 sept. 1894)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "iucunda_8",
+    "nom": "Prier en union avec la voix de Jésus",
+    "type": "Conseils pour la méditation",
+    "numero": 8,
+    "texte": "Quand nous récitons le Notre Père dans le chapelet, nous rendons gloire à Dieu, nous cherchons sa volonté et nous reconnaissons sa bonté de Père. Marie s'en réjouit merveilleusement, car à notre voix s'unit alors la voix même de son Fils Jésus qui nous a légué ces paroles.",
+    "reference": "Iucunda Semper Expectatione (8 sept. 1894)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "iucunda_9",
+    "nom": "Apprivoiser les distractions",
+    "type": "Conseils pour la méditation",
+    "numero": 9,
+    "texte": "Dans notre fragilité, bien des pensées nous détournent de Dieu pendant la prière. Le Rosaire possède une efficacité singulière pour fixer l'attention, secouer la tiédeur, éveiller un regret salutaire de nos fautes et élever l'esprit vers les réalités célestes.",
+    "reference": "Iucunda Semper Expectatione (8 sept. 1894)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "iucunda_10",
+    "nom": "Unir méditation et prière vocale",
+    "type": "Conseils pour la méditation",
+    "numero": 10,
+    "texte": "Le Rosaire se compose de deux éléments distincts et intimement unis : la méditation des mystères et la prière prononcée des lèvres. Il appelle une attention intérieure qui ne se borne pas à orienter vaguement l'esprit vers Dieu, mais puise dans la contemplation les leçons d'une vie meilleure.",
+    "reference": "Iucunda Semper Expectatione (8 sept. 1894)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "iucunda_11",
+    "nom": "Contempler des scènes vivantes",
+    "type": "Conseils pour la méditation",
+    "numero": 11,
+    "texte": "Le chapelet ne nous propose pas des vérités abstraites, mais des événements vivants à contempler dans leurs lieux, leurs temps et leurs visages. Ainsi, dès qu'un mystère est énoncé, le cœur qui désire prier le parcourt avec aisance et s'imprègne de la rosée de la grâce.",
+    "reference": "Iucunda Semper Expectatione (8 sept. 1894)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "iucunda_12",
+    "nom": "Méditer dans l'action de grâce",
+    "type": "Conseils pour la méditation",
+    "numero": 12,
+    "texte": "En repassant avec gratitude les mystères joyeux, douloureux et glorieux, nous témoignons à Marie que nous n'oublions aucun de ses bienfaits. Chaque mystère devient ainsi un appel confiant : par ses joies, ses douleurs et sa gloire, elle accueille notre prière et intercède pour nous avec bonté.",
+    "reference": "Iucunda Semper Expectatione (8 sept. 1894)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  }
+]

@@ -1,0 +1,225 @@
+[
+  {
+    "id": "magnae_1",
+    "nom_serie": "Magnae Dei Matris",
+    "sous_titre": "À l'école de Marie · Léon XIII (1892)",
+    "ordre": 2,
+    "commands": [
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.54
+      },
+      {
+        "op": "lineTo",
+        "x": 0.5,
+        "y": 0.88
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.56
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.38,
+        "y1": 0.42,
+        "x2": 0.4,
+        "y2": 0.24,
+        "x": 0.5,
+        "y": 0.14
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.6,
+        "y1": 0.24,
+        "x2": 0.62,
+        "y2": 0.42,
+        "x": 0.5,
+        "y": 0.56
+      },
+      {
+        "op": "moveTo",
+        "x": 0.47,
+        "y": 0.55
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.34,
+        "y1": 0.54,
+        "x2": 0.24,
+        "y2": 0.46,
+        "x": 0.2,
+        "y": 0.34
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.32,
+        "y1": 0.32,
+        "x2": 0.42,
+        "y2": 0.4,
+        "x": 0.47,
+        "y": 0.55
+      },
+      {
+        "op": "moveTo",
+        "x": 0.53,
+        "y": 0.55
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.66,
+        "y1": 0.54,
+        "x2": 0.76,
+        "y2": 0.46,
+        "x": 0.8,
+        "y": 0.34
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.68,
+        "y1": 0.32,
+        "x2": 0.58,
+        "y2": 0.4,
+        "x": 0.53,
+        "y": 0.55
+      },
+      {
+        "op": "stroke"
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.76
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.36,
+        "y1": 0.72,
+        "x": 0.28,
+        "y": 0.62
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.76
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.64,
+        "y1": 0.72,
+        "x": 0.72,
+        "y": 0.62
+      },
+      {
+        "op": "stroke",
+        "trait": "fin"
+      }
+    ],
+    "nom": "Déposer sa vie dans le cœur de Marie",
+    "type": "Conseils pour la méditation",
+    "numero": 1,
+    "texte": "Dans les heures diverses et éprouvantes de la vie, recourons avec confiance à la grande Mère de Dieu. Déposons en son sein nos espérances et nos craintes, nos joies et nos amertumes, en lui demandant de nous assister toujours comme une mère et de nous obtenir un cœur filial.",
+    "reference": "Magnae Dei Matris (8 sept. 1892)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "magnae_2",
+    "nom": "Unir la prière à la vie chrétienne",
+    "type": "Conseils pour la méditation",
+    "numero": 2,
+    "texte": "Pour apaiser les blessures de notre temps et obtenir la guérison dont nous avons besoin, rien ne vaut une prière pieuse et persévérante, unie à l'effort concret de la vie chrétienne. Le Rosaire de Marie nous conduit admirablement sur cette double voie.",
+    "reference": "Magnae Dei Matris (8 sept. 1892)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "magnae_3",
+    "nom": "Recourir à la Mère de miséricorde",
+    "type": "Conseils pour la méditation",
+    "numero": 3,
+    "texte": "En priant Marie, nous recourons à la Mère de miséricorde, si bienveillante envers nous que dans toute nécessité — surtout pour notre salut éternel — elle se tient aussitôt prête à nous secourir et à puiser pour nous dans le trésor de grâce dont Dieu l'a comblée dès l'origine.",
+    "reference": "Magnae Dei Matris (8 sept. 1892)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "magnae_4",
+    "nom": "La couronne de la salutation angélique",
+    "type": "Conseils pour la méditation",
+    "numero": 4,
+    "texte": "Lorsque nous saluons Marie « pleine de grâce » par les paroles de l'ange et tressons cette louange en couronnes, nous ravivons le souvenir de sa haute dignité et de notre rédemption inaugurée par elle. Sa miséricorde s'unit ainsi aux joies, aux douleurs et aux triomphes du Christ.",
+    "reference": "Magnae Dei Matris (8 sept. 1892)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "magnae_5",
+    "nom": "La Mère que le Christ nous a donnée",
+    "type": "Conseils pour la méditation",
+    "numero": 5,
+    "texte": "Si nous devons au Christ le droit d'appeler Dieu notre Père, nous lui devons aussi le don très aimant d'appeler Marie notre Mère. Elle connaît mieux que nous nos besoins, nos dangers et nos combats intérieurs : approchons-nous d'elle sans crainte ni tiédeur pour reposer sous sa garde.",
+    "reference": "Magnae Dei Matris (8 sept. 1892)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "magnae_6",
+    "nom": "Échapper à l'oubli de l'essentiel",
+    "type": "Conseils pour la méditation",
+    "numero": 6,
+    "texte": "L'homme est si dispersé par les soucis quotidiens et si prompt à se laisser distraire par des choses futiles que, sans un rappel fréquent, il oublie peu à peu l'essentiel et laisse languir sa foi. L'Église nous offre le Rosaire comme un secours constant pour ranimer en nous la mémoire de Dieu.",
+    "reference": "Magnae Dei Matris (8 sept. 1892)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "magnae_7",
+    "nom": "Méditer les mystères par ordre",
+    "type": "Conseils pour la méditation",
+    "numero": 7,
+    "texte": "Dans le chapelet, la prière vocale s'unit dans un ordre suivi à la contemplation des grands mystères de notre foi : l'Incarnation, la Passion salvatrice et la gloire du Ressuscité. Méditer ainsi touche l'âme comme si nous entendions la voix même d'une mère très bonne qui nous ouvre ces mystères.",
+    "reference": "Magnae Dei Matris (8 sept. 1892)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "magnae_8",
+    "nom": "Accorder sa vie à sa foi",
+    "type": "Conseils pour la méditation",
+    "numero": 8,
+    "texte": "La foi sans les œuvres est morte, car la foi vit de la charité et la charité s'épanouit en actes saints. Le Rosaire ne se contente pas d'éclairer l'esprit : il aide le chrétien à conformer sa conduite quotidienne à la foi qu'il professe, afin de ne pas croire d'une façon et vivre d'une autre.",
+    "reference": "Magnae Dei Matris (8 sept. 1892)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "magnae_9",
+    "nom": "Apprendre la douceur du Christ",
+    "type": "Conseils pour la méditation",
+    "numero": 9,
+    "texte": "Le Seigneur appelle ceux qui peinent sous le fardeau à trouver le repos près de lui. Contempler sa douceur, son humilité de cœur et son don sur la croix nous entraîne sur ses traces avec gratitude, jusqu'à pouvoir dire : « C'est le Christ qui vit en moi. »",
+    "reference": "Magnae Dei Matris (8 sept. 1892)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "magnae_10",
+    "nom": "Marie, un modèle à notre portée",
+    "type": "Conseils pour la méditation",
+    "numero": 10,
+    "texte": "Pour que la grandeur du Christ ne décourage pas notre faiblesse, Dieu place sous nos yeux les mystères de sa Mère. Dans la simplicité de son humble maison, Marie se proclame servante du Seigneur ; la proximité de notre commune nature humaine nous invite à l'imiter avec confiance.",
+    "reference": "Magnae Dei Matris (8 sept. 1892)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "magnae_11",
+    "nom": "Persévérer sur un chemin parfois rude",
+    "type": "Conseils pour la méditation",
+    "numero": 11,
+    "texte": "Même si notre pèlerinage terrestre est semé d'obstacles, marchons avec courage sans cesser de tendre nos mains vers Marie. Bien qu'elle n'ait connu aucune faute, elle connaît parfaitement la fragilité humaine et nous soutient sur le chemin consacré par le sang du Christ et les larmes de Marie.",
+    "reference": "Magnae Dei Matris (8 sept. 1892)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "magnae_12",
+    "nom": "À l'école de la Sainte Famille",
+    "type": "Conseils pour la méditation",
+    "numero": 12,
+    "texte": "Le Rosaire réunit une prière excellente, une garde sûre de la foi et un modèle de vertu. Il s'accorde tout particulièrement avec la vie cachée et silencieuse de la Sainte Famille à Nazareth, afin que nos foyers s'y conforment et traversent joies et peines avec une âme paisible et reconnaissante.",
+    "reference": "Magnae Dei Matris (8 sept. 1892)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  }
+]

@@ -1,0 +1,197 @@
+[
+  {
+    "id": "ad_diem_1",
+    "nom_serie": "Ad Diem Illum Laetissimum",
+    "sous_titre": "Aller au Christ par Marie · saint Pie X (1904)",
+    "ordre": 6,
+    "commands": [
+      {
+        "op": "moveTo",
+        "x": 0.15,
+        "y": 0.8
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.15,
+        "y1": 0.4,
+        "x2": 0.85,
+        "y2": 0.4,
+        "x": 0.85,
+        "y": 0.8
+      },
+      {
+        "op": "stroke"
+      },
+      {
+        "op": "moveTo",
+        "x": 0.26,
+        "y": 0.8
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.26,
+        "y1": 0.53,
+        "x2": 0.74,
+        "y2": 0.53,
+        "x": 0.74,
+        "y": 0.8
+      },
+      {
+        "op": "moveTo",
+        "x": 0.37,
+        "y": 0.8
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.37,
+        "y1": 0.66,
+        "x2": 0.63,
+        "y2": 0.66,
+        "x": 0.63,
+        "y": 0.8
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.13
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.5,
+        "y1": 0.25,
+        "x": 0.62,
+        "y": 0.25
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.5,
+        "y1": 0.25,
+        "x": 0.5,
+        "y": 0.37
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.5,
+        "y1": 0.25,
+        "x": 0.38,
+        "y": 0.25
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.5,
+        "y1": 0.25,
+        "x": 0.5,
+        "y": 0.13
+      },
+      {
+        "op": "stroke",
+        "trait": "fin"
+      }
+    ],
+    "nom": "Le chemin le plus sûr vers le Christ",
+    "type": "Conseils pour la méditation",
+    "numero": 1,
+    "texte": "Il n'est pas de chemin plus sûr ni plus direct pour unir les hommes au Christ et tout restaurer en lui que de passer par Marie. Heureuse celle qui a cru à la parole du Seigneur : elle est associée aux mystères divins et demeure comme la gardienne de la foi.",
+    "reference": "Ad Diem Illum Laetissimum (2 févr. 1904)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  },
+  {
+    "id": "ad_diem_2",
+    "nom": "Recevoir le Christ des mains de Marie",
+    "type": "Conseils pour la méditation",
+    "numero": 2,
+    "texte": "Dieu aurait pu nous donner notre Sauveur par une autre voie que la Vierge Marie ; mais puisqu'il a plu à son éternelle Providence que nous ayons le Dieu-Homme par celle qui l'a porté en son sein par l'Esprit Saint, il ne nous reste rien de meilleur que de recevoir le Christ des mains de Marie.",
+    "reference": "Ad Diem Illum Laetissimum (2 févr. 1904)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  },
+  {
+    "id": "ad_diem_3",
+    "nom": "Nul ne connaît Jésus mieux que sa Mère",
+    "type": "Conseils pour la méditation",
+    "numero": 3,
+    "texte": "Marie a vécu trente années dans l'intimité familiale de Jésus, méditant dans son cœur les mystères de Bethléem et du Temple. Associée à ses desseins secrets, elle a vécu la vie même de son Fils : nul ne le connaît aussi profondément, nul n'est un guide plus sûr vers lui.",
+    "reference": "Ad Diem Illum Laetissimum (2 févr. 1904)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  },
+  {
+    "id": "ad_diem_4",
+    "nom": "Mère du Christ, donc notre Mère",
+    "type": "Conseils pour la méditation",
+    "numero": 4,
+    "texte": "En concevant le Sauveur dans son sein très pur, Marie a porté aussi de manière spirituelle tous ceux qui devaient croire en lui et former les membres de son corps mystique. Mère de Dieu et mère des hommes, elle s'emploie tout entière à nous faire connaître Jésus et vivre par lui.",
+    "reference": "Ad Diem Illum Laetissimum (2 févr. 1904)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  },
+  {
+    "id": "ad_diem_5",
+    "nom": "Unie au sacrifice du Calvaire",
+    "type": "Conseils pour la méditation",
+    "numero": 5,
+    "texte": "Marie n'a pas seulement donné sa chair au Fils unique de Dieu ; elle l'a veillé, nourri et présenté pour le sacrifice. Debout au pied de la croix, unie de cœur et de volonté à la Passion de son Fils, elle a été associée à son offrande pour le salut du monde.",
+    "reference": "Ad Diem Illum Laetissimum (2 févr. 1904)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  },
+  {
+    "id": "ad_diem_6",
+    "nom": "Le Christ est la source, Marie le canal",
+    "type": "Conseils pour la méditation",
+    "numero": 6,
+    "texte": "Le Christ seul est la source de toute grâce et le médiateur entre Dieu et les hommes ; mais, par son union aux souffrances de son Fils, Marie est comme le canal par lequel nous parviennent ses dons. Sous sa conduite et sa protection, il n'y a nulle raison de craindre ni de désespérer.",
+    "reference": "Ad Diem Illum Laetissimum (2 févr. 1904)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  },
+  {
+    "id": "ad_diem_7",
+    "nom": "On ne trouve l'Enfant qu'avec sa Mère",
+    "type": "Conseils pour la méditation",
+    "numero": 7,
+    "texte": "Compagne assidue de Jésus de la maison de Nazareth jusqu'au Calvaire, Marie est le secours le plus certain pour connaître et aimer le Seigneur. Ceux qui croient pouvoir honorer le Christ en laissant Marie de côté oublient que l'on ne trouve l'Enfant qu'avec Marie sa Mère.",
+    "reference": "Ad Diem Illum Laetissimum (2 févr. 1904)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  },
+  {
+    "id": "ad_diem_8",
+    "nom": "Une dévotion qui vient du cœur",
+    "type": "Conseils pour la méditation",
+    "numero": 8,
+    "texte": "Aucun honneur n'est plus cher à Marie que de nous voir connaître et aimer vraiment Jésus. Les signes extérieurs de piété ne suffisent pas sans l'élan sincère du cœur ; la vraie dévotion envers la Mère de Dieu jaillit de l'âme et nous unit à la volonté de son Fils.",
+    "reference": "Ad Diem Illum Laetissimum (2 févr. 1904)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  },
+  {
+    "id": "ad_diem_9",
+    "nom": "« Faites tout ce qu'il vous dira »",
+    "type": "Conseils pour la méditation",
+    "numero": 9,
+    "texte": "Le véritable amour unit les volontés : aimer Marie, c'est vouloir avec elle servir le Christ Seigneur. Comme aux noces de Cana, la Vierge très prudente nous adresse la même parole : « Faites tout ce qu'il vous dira. » Une prière sincère nous détourne du péché et convertit notre vie.",
+    "reference": "Ad Diem Illum Laetissimum (2 févr. 1904)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  },
+  {
+    "id": "ad_diem_10",
+    "nom": "Un miroir de vertu à notre mesure",
+    "type": "Conseils pour la méditation",
+    "numero": 10,
+    "texte": "Dieu nous appelle à devenir conformes à l'image de son Fils, mais notre faiblesse pourrait s'effrayer d'un si haut modèle. C'est pourquoi la Providence nous propose en Marie un exemple très proche de notre petitesse : comme dit saint Ambroise, sa vie est un miroir où brille toute vertu.",
+    "reference": "Ad Diem Illum Laetissimum (2 févr. 1904)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  },
+  {
+    "id": "ad_diem_11",
+    "nom": "Foi et pardon au pied de la croix",
+    "type": "Conseils pour la méditation",
+    "numero": 11,
+    "texte": "La foi, l'espérance et la charité de Marie ont brillé auprès de son Fils mourant. Tandis qu'il est outragé, elle adore sa divinité ; en le déposant au tombeau, elle croit à sa résurrection ; oubliant sa propre douleur, elle prie avec lui pour le pardon des bourreaux.",
+    "reference": "Ad Diem Illum Laetissimum (2 févr. 1904)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  },
+  {
+    "id": "ad_diem_12",
+    "nom": "L'arc-en-ciel de paix dans la tempête",
+    "type": "Conseils pour la méditation",
+    "numero": 12,
+    "texte": "Même lorsque la tempête fait rage et que le ciel s'obscurcit, que nul ne perde assurance : au milieu du déluge de nos maux, la Vierge très clémente se lève comme l'arc-en-ciel de l'alliance entre Dieu et les hommes. La prière faite avec charité et soutenue par son intercession n'est jamais vaine.",
+    "reference": "Ad Diem Illum Laetissimum (2 févr. 1904)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  }
+]

@@ -1,0 +1,188 @@
+[
+  {
+    "id": "quas_primas_1",
+    "nom_serie": "Quas Primas",
+    "sous_titre": "La paix du Christ-Roi · Pie XI (1925)",
+    "ordre": 7,
+    "commands": [
+      {
+        "op": "circle",
+        "cx": 0.5,
+        "cy": 0.5,
+        "r": 0.35
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.27
+      },
+      {
+        "op": "lineTo",
+        "x": 0.5,
+        "y": 0.73
+      },
+      {
+        "op": "moveTo",
+        "x": 0.31,
+        "y": 0.45
+      },
+      {
+        "op": "lineTo",
+        "x": 0.69,
+        "y": 0.45
+      },
+      {
+        "op": "stroke"
+      },
+      {
+        "op": "moveTo",
+        "x": 0.36,
+        "y": 0.32
+      },
+      {
+        "op": "lineTo",
+        "x": 0.42,
+        "y": 0.38
+      },
+      {
+        "op": "moveTo",
+        "x": 0.64,
+        "y": 0.32
+      },
+      {
+        "op": "lineTo",
+        "x": 0.58,
+        "y": 0.38
+      },
+      {
+        "op": "moveTo",
+        "x": 0.36,
+        "y": 0.59
+      },
+      {
+        "op": "lineTo",
+        "x": 0.42,
+        "y": 0.53
+      },
+      {
+        "op": "moveTo",
+        "x": 0.64,
+        "y": 0.59
+      },
+      {
+        "op": "lineTo",
+        "x": 0.58,
+        "y": 0.53
+      },
+      {
+        "op": "stroke",
+        "trait": "fin"
+      }
+    ],
+    "nom": "Chercher la paix dans son règne",
+    "type": "Conseils pour la méditation",
+    "numero": 1,
+    "texte": "Tant de maux envahissent le monde parce que beaucoup ont éloigné Jésus-Christ et sa loi de leur vie personnelle, de leur foyer et de la société. L'espérance d'une paix durable ne renaîtra qu'en cherchant la paix du Christ dans le règne du Christ, accueilli d'abord dans notre cœur.",
+    "reference": "Quas Primas (11 déc. 1925)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "quas_primas_2",
+    "nom": "Roi des intelligences et des volontés",
+    "type": "Conseils pour la méditation",
+    "numero": 2,
+    "texte": "Le Christ règne sur nos intelligences parce qu'il est la Vérité même, dont nous recevons humblement la lumière. Il règne sur nos volontés parce que, par son impulsion intérieure, il incline notre liberté vers tout ce qui est noble, juste et saint.",
+    "reference": "Quas Primas (11 déc. 1925)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "quas_primas_3",
+    "nom": "Roi des cœurs par sa douceur",
+    "type": "Conseils pour la méditation",
+    "numero": 3,
+    "texte": "Le Christ est avant tout reconnu comme Roi des cœurs par sa charité qui surpasse toute connaissance et par sa douceur et sa bonté qui attirent les âmes. Jamais personne au monde n'a été aimé ni ne sera jamais aimé autant que Jésus-Christ.",
+    "reference": "Quas Primas (11 déc. 1925)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "quas_primas_4",
+    "nom": "Rachetés à grand prix par son sang",
+    "type": "Conseils pour la méditation",
+    "numero": 4,
+    "texte": "Quelle pensée plus douce que de savoir que le Christ règne sur nous non seulement par sa nature divine, mais par le droit de notre rédemption ? Nous n'avons pas été rachetés par l'or ni l'argent, mais par le sang précieux de l'Agneau sans tache : nous lui appartenons tout entiers.",
+    "reference": "Quas Primas (11 déc. 1925)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "quas_primas_5",
+    "nom": "Un royaume opposé aux ténèbres",
+    "type": "Conseils pour la méditation",
+    "numero": 5,
+    "texte": "Le royaume du Christ n'est pas de ce monde : il est avant tout spirituel et s'oppose directement à l'empire de Satan et à la puissance des ténèbres. On y entre par la conversion, la foi et le baptême qui opèrent une renaissance intérieure.",
+    "reference": "Quas Primas (11 déc. 1925)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "quas_primas_6",
+    "nom": "Les armes du royaume : douceur et croix",
+    "type": "Conseils pour la méditation",
+    "numero": 6,
+    "texte": "Le combat spirituel sous l'étendard du Christ demande de détacher son cœur des richesses et des biens passagers, de pratiquer la douceur, d'avoir faim et soif de justice, de renoncer à soi-même et de porter sa croix chaque jour à sa suite.",
+    "reference": "Quas Primas (11 déc. 1925)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "quas_primas_7",
+    "nom": "Le Roi pacifique qui sert par humilité",
+    "type": "Conseils pour la méditation",
+    "numero": 7,
+    "texte": "Comment désespérer de la paix quand le Christ est le Roi pacifique venu tout réconcilier ? Lui qui n'est pas venu pour être servi mais pour servir a uni la loi de l'humilité au commandement de la charité, et il nous assure : « Mon joug est doux et mon fardeau léger. »",
+    "reference": "Quas Primas (11 déc. 1925)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "quas_primas_8",
+    "nom": "Vaincre la tiédeur et la timidité",
+    "type": "Conseils pour la méditation",
+    "numero": 8,
+    "texte": "Bien souvent, le mal s'enhardit à cause de la lenteur ou de la timidité des bons qui hésitent à lui résister avec fermeté. En comprenant qu'ils servent sous l'étendard du Christ-Roi, les fidèles puisent un zèle apaisé et courageux pour témoigner de la vérité et réconcilier les cœurs.",
+    "reference": "Quas Primas (11 déc. 1925)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "quas_primas_9",
+    "nom": "Laisser le Christ régner dans l'esprit",
+    "type": "Conseils pour la méditation",
+    "numero": 9,
+    "texte": "Puisque la royauté du Christ embrasse toute la nature humaine, aucune de nos facultés ne doit y échapper. Il doit d'abord régner dans notre intelligence, appelée à adhérer avec humilité, fermeté et constance aux vérités révélées et à l'enseignement de l'Évangile.",
+    "reference": "Quas Primas (11 déc. 1925)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "quas_primas_10",
+    "nom": "Régner dans la volonté et le cœur",
+    "type": "Conseils pour la méditation",
+    "numero": 10,
+    "texte": "Il doit régner dans notre volonté par l'obéissance fidèle aux commandements divins, et régner dans notre cœur en nous apprenant à préférer Dieu par-dessus tout, au-delà de nos penchants naturels, pour nous attacher à lui seul.",
+    "reference": "Quas Primas (11 déc. 1925)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "quas_primas_11",
+    "nom": "Faire du corps une arme de justice",
+    "type": "Conseils pour la méditation",
+    "numero": 11,
+    "texte": "Le Christ doit aussi régner dans notre corps et nos membres afin qu'ils deviennent, selon la parole de saint Paul, des armes de justice au service de Dieu et de la sainteté intérieure. Méditer souvent cette royauté nous entraîne plus facilement vers le bien.",
+    "reference": "Quas Primas (11 déc. 1925)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "quas_primas_12",
+    "nom": "Porter avec amour son joug léger",
+    "type": "Conseils pour la méditation",
+    "numero": 12,
+    "texte": "Puissions-nous porter le joug doux du Christ non comme un poids subi, mais avec désir, amour et sainteté ! En réglant notre vie sur les lois de son royaume, nous recueillerons en abondance des fruits de paix et de bien jusqu'au bonheur éternel.",
+    "reference": "Quas Primas (11 déc. 1925)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  }
+]

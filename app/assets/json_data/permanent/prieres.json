@@ -100,6 +100,16 @@
     "texte": "Je vous salue, Marie, pleine de grâce ; le Seigneur est avec vous. Vous êtes bénie entre toutes les femmes et Jésus, le fruit de vos entrailles, est béni.\nSainte Marie, Mère de Dieu, priez pour nous, pauvres pécheurs, maintenant et à l'heure de notre mort. Amen."
   },
   {
+    "id": "ave_maria_fr_cl",
+    "code": "ave_maria_clausule",
+    "nom": "Je vous salue, Marie",
+    "langue": "Français",
+    "code_langue": "fr",
+    "categorie": "chapelet",
+    "traduction": "Traduction traditionnelle avec clausule",
+    "texte": "Je vous salue, Marie, pleine de grâce ; le Seigneur est avec vous. Vous êtes bénie entre toutes les femmes et Jésus, le fruit de vos entrailles, est béni.\nSainte Marie, Mère de Dieu, priez pour nous, pauvres pécheurs, maintenant et à l'heure de notre mort. Amen."
+  },
+  {
     "id": "ave_maria_la",
     "code": "ave_maria",
     "nom": "Ave Maria",

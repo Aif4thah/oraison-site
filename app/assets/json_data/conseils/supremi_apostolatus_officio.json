@@ -1,0 +1,233 @@
+[
+  {
+    "id": "supremi_1",
+    "nom_serie": "Supremi Apostolatus Officio",
+    "sous_titre": "L'histoire du Rosaire · Léon XIII (1883)",
+    "ordre": 4,
+    "commands": [
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.26
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.568,
+        "y1": 0.057,
+        "x2": 0.796,
+        "y2": 0.223,
+        "x": 0.624,
+        "y": 0.35
+      },
+      {
+        "op": "moveTo",
+        "x": 0.624,
+        "y": 0.35
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.838,
+        "y1": 0.351,
+        "x2": 0.751,
+        "y2": 0.62,
+        "x": 0.576,
+        "y": 0.495
+      },
+      {
+        "op": "moveTo",
+        "x": 0.576,
+        "y": 0.495
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.641,
+        "y1": 0.699,
+        "x2": 0.359,
+        "y2": 0.699,
+        "x": 0.424,
+        "y": 0.495
+      },
+      {
+        "op": "moveTo",
+        "x": 0.424,
+        "y": 0.495
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.249,
+        "y1": 0.62,
+        "x2": 0.162,
+        "y2": 0.351,
+        "x": 0.376,
+        "y": 0.35
+      },
+      {
+        "op": "moveTo",
+        "x": 0.376,
+        "y": 0.35
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.204,
+        "y1": 0.223,
+        "x2": 0.432,
+        "y2": 0.057,
+        "x": 0.5,
+        "y": 0.26
+      },
+      {
+        "op": "stroke"
+      },
+      {
+        "op": "circle",
+        "cx": 0.5,
+        "cy": 0.39,
+        "r": 0.075,
+        "trait": "fin"
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.64
+      },
+      {
+        "op": "lineTo",
+        "x": 0.5,
+        "y": 0.89
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.81
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.39,
+        "y1": 0.79,
+        "x": 0.32,
+        "y": 0.71
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.81
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.61,
+        "y1": 0.79,
+        "x": 0.68,
+        "y": 0.71
+      },
+      {
+        "op": "stroke",
+        "trait": "fin"
+      }
+    ],
+    "nom": "Implorer le secours du ciel",
+    "type": "Conseils pour la méditation",
+    "numero": 1,
+    "texte": "Plus les temps deviennent difficiles, plus il convient de se tourner vers le secours céleste, seul capable de rendre nos efforts féconds. Rien n'est plus sûr pour l'obtenir que de prier la grande Mère de Dieu, médiatrice de notre paix auprès de Dieu et dispensatrice des grâces célestes.",
+    "reference": "Supremi Apostolatus Officio (1er sept. 1883)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "supremi_2",
+    "nom": "Se reposer dans la bonté de Marie",
+    "type": "Conseils pour la méditation",
+    "numero": 2,
+    "texte": "De tout temps, les chrétiens ont eu pour coutume, dans l'inquiétude, de se réfugier auprès de Marie et de se reposer dans sa bonté maternelle. Préservée de toute tache et associée au salut du monde, elle éprouve une joie très douce à secourir et consoler chacun de ceux qui l'invoquent.",
+    "reference": "Supremi Apostolatus Officio (1er sept. 1883)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "supremi_3",
+    "nom": "Les beaux titres donnés à Marie",
+    "type": "Conseils pour la méditation",
+    "numero": 3,
+    "texte": "L'histoire ancienne et récente rappelle les prières publiques et privées adressées à la Mère de Dieu ainsi que la paix obtenue par son intercession. De là viennent les beaux titres que les fidèles lui ont donnés : Secours des chrétiens, Consolatrice, Porteuse de paix et Notre-Dame du Rosaire.",
+    "reference": "Supremi Apostolatus Officio (1er sept. 1883)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "supremi_4",
+    "nom": "Une arme de prière, non de force",
+    "type": "Conseils pour la méditation",
+    "numero": 4,
+    "texte": "À la fin du XIIe siècle, face aux graves erreurs qui troublaient l'Église, Dieu suscita saint Dominique. Grand par la pureté de sa foi et l'exemple de ses vertus, il choisit de défendre les âmes non par la violence ni par les armes, mais en mettant sa confiance dans la prière du saint Rosaire.",
+    "reference": "Supremi Apostolatus Officio (1er sept. 1883)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "supremi_5",
+    "nom": "Les fruits de paix et de concorde",
+    "type": "Conseils pour la méditation",
+    "numero": 5,
+    "texte": "Dès que la pratique du Rosaire fut reçue et fidèlement célébrée selon l'enseignement de saint Dominique, la piété, la foi et la concorde recommencèrent à fleurir. Beaucoup d'âmes égarées retrouvèrent la lumière et la paix, montrant la force silencieuse de cette prière.",
+    "reference": "Supremi Apostolatus Officio (1er sept. 1883)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "supremi_6",
+    "nom": "La prière unanime et sa fête",
+    "type": "Conseils pour la méditation",
+    "numero": 6,
+    "texte": "Au XVIe siècle, face au péril qui menaçait la chrétienté, saint Pie V invita les fidèles à prier Marie par le Rosaire. Après Lépante, il institua la fête de Notre-Dame de la Victoire, que Grégoire XIII consacra sous le titre de Notre-Dame du Rosaire en mémoire de sa protection.",
+    "reference": "Supremi Apostolatus Officio (1er sept. 1883)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "supremi_7",
+    "nom": "Changer les cœurs par la méditation",
+    "type": "Conseils pour la méditation",
+    "numero": 7,
+    "texte": "Les papes ont sans cesse loué les fruits quotidiens du Rosaire. Saint Pie V attestait qu'en se répandant, cette prière enflammait les fidèles par ses méditations au point de les transformer intérieurement, de dissiper les ténèbres de l'erreur et d'ouvrir les cœurs à la lumière de la foi.",
+    "reference": "Supremi Apostolatus Officio (1er sept. 1883)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "supremi_8",
+    "nom": "Revenir au Christ, chemin et vie",
+    "type": "Conseils pour la méditation",
+    "numero": 8,
+    "texte": "Saint Dominique vit par une lumière d'en haut qu'aucun remède n'était plus efficace pour guérir son époque que de ramener les hommes au Christ — chemin, vérité et vie — par la méditation fréquente de son salut, en prenant Marie pour avocate auprès de Dieu.",
+    "reference": "Supremi Apostolatus Officio (1er sept. 1883)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "supremi_9",
+    "nom": "La couronne des mystères",
+    "type": "Conseils pour la méditation",
+    "numero": 9,
+    "texte": "C'est pourquoi le Rosaire a été composé de telle sorte que les mystères de notre salut soient médités dans un ordre précis, tandis qu'à cette contemplation s'unit une couronne tressée de la salutation angélique et de la prière adressée à Dieu, Père de notre Seigneur Jésus-Christ.",
+    "reference": "Supremi Apostolatus Officio (1er sept. 1883)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "supremi_10",
+    "nom": "Prier avec fidélité en famille",
+    "type": "Conseils pour la méditation",
+    "numero": 10,
+    "texte": "L'Église exhorte tous les chrétiens à pratiquer le chapelet non seulement dans les églises, mais aussi en privé, dans chaque maison et chaque famille, avec une fidélité persévérante. Consacrer spécialement le mois d'octobre au Rosaire et aux Litanies de Lorette ravive cet élan de prière.",
+    "reference": "Supremi Apostolatus Officio (1er sept. 1883)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "supremi_11",
+    "nom": "Un noble signe de piété chrétienne",
+    "type": "Conseils pour la méditation",
+    "numero": 11,
+    "texte": "Nos ancêtres regardaient la pratique du Rosaire non seulement comme un secours toujours présent dans les épreuves, mais aussi comme un noble signe de piété chrétienne. Y demeurer fidèle, même aux heures troublées, garde vive la flamme de la foi et de la confiance en Marie.",
+    "reference": "Supremi Apostolatus Officio (1er sept. 1883)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "supremi_12",
+    "nom": "Demander la conversion et la paix",
+    "type": "Conseils pour la méditation",
+    "numero": 12,
+    "texte": "La céleste Patronne du genre humain accueillera volontiers nos prières unanimes et humbles : elle obtiendra que les justes grandissent en vertu, que ceux qui se sont égarés reviennent sur le chemin du salut, et que la miséricorde de Dieu rende aux cœurs et aux peuples la paix désirée.",
+    "reference": "Supremi Apostolatus Officio (1er sept. 1883)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  }
+]

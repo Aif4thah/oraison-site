@@ -1,0 +1,213 @@
+[
+  {
+    "id": "caritate_1",
+    "nom_serie": "Caritate Christi Compulsi",
+    "sous_titre": "La prière dans l'épreuve · Pie XI (1932)",
+    "ordre": 9,
+    "commands": [
+      {
+        "op": "moveTo",
+        "x": 0.18,
+        "y": 0.63
+      },
+      {
+        "op": "lineTo",
+        "x": 0.82,
+        "y": 0.63
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.76,
+        "y1": 0.77,
+        "x2": 0.64,
+        "y2": 0.79,
+        "x": 0.5,
+        "y": 0.79
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.36,
+        "y1": 0.79,
+        "x2": 0.24,
+        "y2": 0.77,
+        "x": 0.18,
+        "y": 0.63
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.63
+      },
+      {
+        "op": "lineTo",
+        "x": 0.5,
+        "y": 0.14
+      },
+      {
+        "op": "moveTo",
+        "x": 0.37,
+        "y": 0.24
+      },
+      {
+        "op": "lineTo",
+        "x": 0.63,
+        "y": 0.24
+      },
+      {
+        "op": "stroke"
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.35
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.73,
+        "y1": 0.43,
+        "x": 0.72,
+        "y": 0.56
+      },
+      {
+        "op": "lineTo",
+        "x": 0.5,
+        "y": 0.56
+      },
+      {
+        "op": "moveTo",
+        "x": 0.16,
+        "y": 0.87
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.27,
+        "y1": 0.82,
+        "x": 0.38,
+        "y": 0.87
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.5,
+        "y1": 0.92,
+        "x": 0.62,
+        "y": 0.87
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.73,
+        "y1": 0.82,
+        "x": 0.84,
+        "y": 0.87
+      },
+      {
+        "op": "stroke",
+        "trait": "fin"
+      }
+    ],
+    "nom": "Quand nos forces ne suffisent plus",
+    "type": "Conseils pour la méditation",
+    "numero": 1,
+    "texte": "Dans les crises qui dépassent les forces humaines, plus les hommes cherchent à s'en dégager seuls, plus ils se sentent impuissants. Devant le mystère du mal, nos seuls moyens ne suffisent pas : le Seigneur nous rappelle que certaines ténèbres ne cèdent que par la prière et le jeûne.",
+    "reference": "Caritate Christi Compulsi (3 mai 1932)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "caritate_2",
+    "nom": "Reconnaître humblement nos limites",
+    "type": "Conseils pour la méditation",
+    "numero": 2,
+    "texte": "Conscients des limites étroites de notre nature et de notre entière dépendance envers le Créateur, réfugions-nous avant tout dans la prière. La foi nous enseigne la puissance de la prière humble, confiante et persévérante, à laquelle Dieu a attaché ses promesses les plus solennelles.",
+    "reference": "Caritate Christi Compulsi (3 mai 1932)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "caritate_3",
+    "nom": "S'appuyer sur la promesse du Christ",
+    "type": "Conseils pour la méditation",
+    "numero": 3,
+    "texte": "À aucune autre bonne œuvre Dieu n'a uni des promesses aussi larges qu'à la prière : « Demandez et l'on vous donnera ; cherchez et vous trouverez ; frappez et l'on vous ouvrira. » Et encore : « Si vous demandez quelque chose au Père en mon nom, il vous le donnera. »",
+    "reference": "Caritate Christi Compulsi (3 mai 1932)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "caritate_4",
+    "nom": "La prière porte déjà son fruit",
+    "type": "Conseils pour la méditation",
+    "numero": 4,
+    "texte": "Celui qui prie pour que la foi demeure vivante possède déjà en partie ce qu'il implore : là où quelqu'un prie, il s'unit à Dieu et rend vivante sa mémoire sur la terre. Par sa simple attitude humble, l'homme qui prie confesse sa foi au Créateur et rend Dieu présent au milieu de nous.",
+    "reference": "Caritate Christi Compulsi (3 mai 1932)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "caritate_5",
+    "nom": "S'unir à la prière de l'Église",
+    "type": "Conseils pour la méditation",
+    "numero": 5,
+    "texte": "Jour et nuit, l'Église prie sans cesse à travers les psaumes, les louanges et les supplications ; aucun âge de la vie humaine n'est exclu de cette prière commune. Quand nous prions, nous ne sommes jamais seuls : nous nous unissons au corps du Christ, au milieu duquel il a promis d'être présent.",
+    "reference": "Caritate Christi Compulsi (3 mai 1932)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "caritate_6",
+    "nom": "Guérir l'agitation par l'oraison",
+    "type": "Conseils pour la méditation",
+    "numero": 6,
+    "texte": "La prière s'attaque à la racine de tant de maux : la convoitise insatiable des biens passagers. Celui qui prie lève les yeux vers les biens éternels, se repose dans l'ordre paisible de Dieu, loin de la vaine course à la vitesse, et retrouve un juste équilibre entre travail et recueillement.",
+    "reference": "Caritate Christi Compulsi (3 mai 1932)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "caritate_7",
+    "nom": "Prier pour la paix de tous",
+    "type": "Conseils pour la méditation",
+    "numero": 7,
+    "texte": "La prière ouvre la voie à la paix désirée. En suppliant le Père céleste — qui est le Père de tous les hommes — par le Christ qui est notre paix, pour tous nos frères et pour ceux qui gouvernent, le cœur s'élargit au-delà des divisions jusqu'à accueillir la paix que le monde ne peut donner.",
+    "reference": "Caritate Christi Compulsi (3 mai 1932)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "caritate_8",
+    "nom": "« La paix soit avec vous »",
+    "type": "Conseils pour la méditation",
+    "numero": 8,
+    "texte": "La salutation pascale « La paix soit avec vous », par laquelle le Christ ressuscité a consolé ses apôtres et qui résonne sans cesse dans la liturgie de l'Église, est destinée aujourd'hui plus que jamais à relever et apaiser les cœurs écrasés par l'angoisse.",
+    "reference": "Caritate Christi Compulsi (3 mai 1932)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "caritate_9",
+    "nom": "Joindre l'humble pénitence à la prière",
+    "type": "Conseils pour la méditation",
+    "numero": 9,
+    "texte": "Dans les grandes épreuves, les chrétiens ont toujours saisi deux armes spirituelles unies : la prière et la pénitence. En purifiant notre cœur, la pénitence nous détache des biens fragiles et nous donne au milieu même de la détresse une paix profonde.",
+    "reference": "Caritate Christi Compulsi (3 mai 1932)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "caritate_10",
+    "nom": "La joie paisible du dépouillement",
+    "type": "Conseils pour la méditation",
+    "numero": 10,
+    "texte": "L'un des chants les plus joyeux jamais entendus dans cette vallée de larmes est le Cantique des créatures de saint François d'Assise, lui qui ne possédait rien sur la terre et portait les blessures du Christ crucifié. Le détachement vécu par amour ouvre le cœur à une paix inaltérable.",
+    "reference": "Caritate Christi Compulsi (3 mai 1932)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "caritate_11",
+    "nom": "Se confier au Cœur de Jésus",
+    "type": "Conseils pour la méditation",
+    "numero": 11,
+    "texte": "Répandons le poids de nos angoisses dans le Cœur très miséricordieux de Jésus, qui a lui-même éprouvé toutes les pointes de la douleur humaine. En invoquant le puissant secours de la Vierge Mère de Dieu, prions pour nos proches, pour les plus pauvres et même pour ceux qui nous blessent.",
+    "reference": "Caritate Christi Compulsi (3 mai 1932)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "caritate_12",
+    "nom": "« Grande est votre foi ! »",
+    "type": "Conseils pour la méditation",
+    "numero": 12,
+    "texte": "Dans le dénuement ou la souffrance, élevons les yeux vers le Christ crucifié : le salut du monde a été accompli par l'amour d'un Dieu qui souffre. Le Cœur divin de Jésus entendra ceux qui crient vers lui et leur répondra : « Grande est votre foi ! Qu'il vous soit fait comme vous le voulez. »",
+    "reference": "Caritate Christi Compulsi (3 mai 1932)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  }
+]

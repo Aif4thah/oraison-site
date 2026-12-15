@@ -1,0 +1,192 @@
+[
+  {
+    "id": "e_supremi_1",
+    "nom_serie": "E Supremi",
+    "sous_titre": "Le combat de la charité · saint Pie X (1903)",
+    "ordre": 8,
+    "commands": [
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.14
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.64,
+        "y1": 0.21,
+        "x": 0.78,
+        "y": 0.22
+      },
+      {
+        "op": "lineTo",
+        "x": 0.78,
+        "y": 0.48
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.78,
+        "y1": 0.67,
+        "x2": 0.65,
+        "y2": 0.79,
+        "x": 0.5,
+        "y": 0.87
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.35,
+        "y1": 0.79,
+        "x2": 0.22,
+        "y2": 0.67,
+        "x": 0.22,
+        "y": 0.48
+      },
+      {
+        "op": "lineTo",
+        "x": 0.22,
+        "y": 0.22
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.36,
+        "y1": 0.21,
+        "x": 0.5,
+        "y": 0.14
+      },
+      {
+        "op": "close"
+      },
+      {
+        "op": "stroke"
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.3
+      },
+      {
+        "op": "lineTo",
+        "x": 0.5,
+        "y": 0.7
+      },
+      {
+        "op": "moveTo",
+        "x": 0.35,
+        "y": 0.45
+      },
+      {
+        "op": "lineTo",
+        "x": 0.65,
+        "y": 0.45
+      },
+      {
+        "op": "stroke",
+        "trait": "fin"
+      }
+    ],
+    "nom": "S'abandonner à la volonté de Dieu",
+    "type": "Conseils pour la méditation",
+    "numero": 1,
+    "texte": "Devant un fardeau qui dépasse nos forces, faisons nôtre la prière d'humilité de saint Anselme : après avoir prié autant que nous le pouvions pour que le calice s'éloigne, mettons de côté notre propre sentiment et notre volonté pour nous remettre tout entiers à la volonté de Dieu.",
+    "reference": "E Supremi (4 oct. 1903)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  },
+  {
+    "id": "e_supremi_2",
+    "nom": "Tout restaurer dans le Christ",
+    "type": "Conseils pour la méditation",
+    "numero": 2,
+    "texte": "La maladie la plus profonde de l'humanité est de s'éloigner de Dieu. Conscients de notre faiblesse, relevons pourtant notre cœur en Celui qui nous fortifie, avec cet unique dessein : « Tout restaurer dans le Christ », afin que le Christ soit tout et en tous.",
+    "reference": "E Supremi (4 oct. 1903)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  },
+  {
+    "id": "e_supremi_3",
+    "nom": "La victoire appartient toujours à Dieu",
+    "type": "Conseils pour la méditation",
+    "numero": 3,
+    "texte": "L'homme qui abuse de sa liberté peut se révolter contre Dieu et prétendre prendre sa place ; mais l'issue du combat spirituel ne fait aucun doute : la victoire demeure toujours du côté de Dieu. Tenons cette certitude d'une foi ferme sans jamais céder à l'angoisse.",
+    "reference": "E Supremi (4 oct. 1903)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  },
+  {
+    "id": "e_supremi_4",
+    "nom": "Sans Dieu, point de justice ni de paix",
+    "type": "Conseils pour la méditation",
+    "numero": 4,
+    "texte": "Le désir de la paix habite tous les cœurs, et chacun l'appelle ardemment. Mais on la cherche en vain en écartant Dieu : là où Dieu est absent, la justice s'exile, et sans justice la paix demeure illusoire, car la paix est l'œuvre de la justice.",
+    "reference": "E Supremi (4 oct. 1903)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  },
+  {
+    "id": "e_supremi_5",
+    "nom": "Revenir à Dieu par Jésus-Christ",
+    "type": "Conseils pour la méditation",
+    "numero": 5,
+    "texte": "Nul ne peut poser d'autre fondement que Jésus-Christ, vrai Dieu et vrai homme, sans qui nul ne connaît le Père. Tout restaurer dans le Christ, c'est revenir au Dieu vivant et vrai, créateur plein de sagesse et de providence, par le chemin de son Église.",
+    "reference": "E Supremi (4 oct. 1903)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  },
+  {
+    "id": "e_supremi_6",
+    "nom": "Laisser le Christ se former en nous",
+    "type": "Conseils pour la méditation",
+    "numero": 6,
+    "texte": "L'appel de l'Apôtre s'adresse à tous les fidèles : revêtir le Christ et croître jusqu'à sa plénitude, afin de pouvoir dire avec saint Paul : « Ce n'est plus moi qui vis, c'est le Christ qui vit en moi. » Toute transformation du monde commence par cette conversion intérieure.",
+    "reference": "E Supremi (4 oct. 1903)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  },
+  {
+    "id": "e_supremi_7",
+    "nom": "Nourrir sa foi par la Parole",
+    "type": "Conseils pour la méditation",
+    "numero": 7,
+    "texte": "Combien rejettent le Christ et l'Évangile bien plus par ignorance que par méchanceté ! Ce n'est pas le progrès du savoir qui éteint la foi, mais l'ignorance des choses de Dieu. Nourrir sa foi par la prière et la Parole garde l'esprit libre et lucide.",
+    "reference": "E Supremi (4 oct. 1903)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  },
+  {
+    "id": "e_supremi_8",
+    "nom": "Rien n'est plus fort que la charité",
+    "type": "Conseils pour la méditation",
+    "numero": 8,
+    "texte": "Dans le combat spirituel, gardons toujours en mémoire que rien n'est plus puissant que la charité, car le Seigneur n'est pas dans l'agitation. On espère en vain ramener les âmes à Dieu par l'amertume ou la rudesse : il faut reprendre et encourager en toute patience.",
+    "reference": "E Supremi (4 oct. 1903)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  },
+  {
+    "id": "e_supremi_9",
+    "nom": "Imiter la douceur de Jésus",
+    "type": "Conseils pour la méditation",
+    "numero": 9,
+    "texte": "Le divin Maître appelle à lui tous ceux qui peinent sous le poids du péché ou de l'erreur : il ne brise pas le roseau froissé et n'éteint pas la mèche qui fume encore. Étendons cette charité patiente et bienveillante jusqu'à ceux qui nous sont hostiles.",
+    "reference": "E Supremi (4 oct. 1903)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  },
+  {
+    "id": "e_supremi_10",
+    "nom": "Dieu regarde la bonne volonté",
+    "type": "Conseils pour la méditation",
+    "numero": 10,
+    "texte": "La flamme de la charité chrétienne est capable de chasser les ténèbres des cœurs et d'y apporter la lumière et la paix de Dieu. Même si le fruit de nos efforts tarde à paraître, la charité ne se lasse jamais, sachant que Dieu récompense la bonne volonté et non les seuls résultats.",
+    "reference": "E Supremi (4 oct. 1903)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  },
+  {
+    "id": "e_supremi_11",
+    "nom": "Témoigner par une vie droite",
+    "type": "Conseils pour la méditation",
+    "numero": 11,
+    "texte": "Il sert peu de débattre subtilement si les paroles sont séparées des actes. Les temps réclament une foi vécue dans la fidélité aux commandements, la fréquentation des sacrements et les œuvres de charité désintéressées : l'exemple silencieux touche les cœurs bien plus que les longs discours.",
+    "reference": "E Supremi (4 oct. 1903)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  },
+  {
+    "id": "e_supremi_12",
+    "nom": "Prier chaque jour par le Rosaire",
+    "type": "Conseils pour la méditation",
+    "numero": 12,
+    "texte": "Le renouveau des cœurs n'est pas l'œuvre de nos seuls efforts, mais de Dieu qui fait miséricorde. Demandons-le chaque jour avec humilité et insistance par les mérites de Jésus-Christ, en recourant à l'intercession de sa Mère par le Rosaire, ainsi qu'à saint Joseph et aux saints Apôtres.",
+    "reference": "E Supremi (4 oct. 1903)",
+    "traduction": "D'après saint Pie X · Synthèse fidèle du latin"
+  }
+]

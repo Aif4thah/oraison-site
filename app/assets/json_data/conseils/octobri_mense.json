@@ -1,0 +1,232 @@
+[
+  {
+    "id": "octobri_1",
+    "nom_serie": "Octobri Mense",
+    "sous_titre": "Le oui de Marie et la prière · Léon XIII (1891)",
+    "ordre": 5,
+    "commands": [
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.38
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.39,
+        "y1": 0.32,
+        "x2": 0.42,
+        "y2": 0.2,
+        "x": 0.5,
+        "y": 0.13
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.58,
+        "y1": 0.2,
+        "x2": 0.61,
+        "y2": 0.32,
+        "x": 0.5,
+        "y": 0.38
+      },
+      {
+        "op": "moveTo",
+        "x": 0.4,
+        "y": 0.5
+      },
+      {
+        "op": "lineTo",
+        "x": 0.4,
+        "y": 0.84
+      },
+      {
+        "op": "lineTo",
+        "x": 0.6,
+        "y": 0.84
+      },
+      {
+        "op": "lineTo",
+        "x": 0.6,
+        "y": 0.5
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.5,
+        "y1": 0.53,
+        "x": 0.4,
+        "y": 0.5
+      },
+      {
+        "op": "moveTo",
+        "x": 0.28,
+        "y": 0.87
+      },
+      {
+        "op": "lineTo",
+        "x": 0.72,
+        "y": 0.87
+      },
+      {
+        "op": "stroke"
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.5
+      },
+      {
+        "op": "lineTo",
+        "x": 0.5,
+        "y": 0.44
+      },
+      {
+        "op": "moveTo",
+        "x": 0.31,
+        "y": 0.27
+      },
+      {
+        "op": "lineTo",
+        "x": 0.23,
+        "y": 0.25
+      },
+      {
+        "op": "moveTo",
+        "x": 0.69,
+        "y": 0.27
+      },
+      {
+        "op": "lineTo",
+        "x": 0.77,
+        "y": 0.25
+      },
+      {
+        "op": "moveTo",
+        "x": 0.35,
+        "y": 0.16
+      },
+      {
+        "op": "lineTo",
+        "x": 0.29,
+        "y": 0.11
+      },
+      {
+        "op": "moveTo",
+        "x": 0.65,
+        "y": 0.16
+      },
+      {
+        "op": "lineTo",
+        "x": 0.71,
+        "y": 0.11
+      },
+      {
+        "op": "stroke",
+        "trait": "fin"
+      }
+    ],
+    "nom": "Le libre consentement de Marie",
+    "type": "Conseils pour la méditation",
+    "numero": 1,
+    "texte": "Lorsque le Fils éternel voulut prendre notre nature humaine pour nous sauver, il n'accomplit pas ce mystère avant le libre consentement de sa Mère. Selon saint Thomas d'Aquin, à l'Annonciation était attendu le « oui » de la Vierge au nom de toute la nature humaine.",
+    "reference": "Octobri Mense (22 sept. 1891)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "octobri_2",
+    "nom": "Aller au Christ par sa Mère",
+    "type": "Conseils pour la méditation",
+    "numero": 2,
+    "texte": "Parce que la grâce et la vérité nous sont venues par Jésus-Christ avec le consentement de Marie, Dieu a voulu que rien de cet immense trésor ne nous soit communiqué sans passer par elle : de même que nul ne vient au Père sinon par le Fils, nul, pour ainsi dire, ne va au Christ sinon par sa Mère.",
+    "reference": "Octobri Mense (22 sept. 1891)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "octobri_3",
+    "nom": "L'avocate des causes désespérées",
+    "type": "Conseils pour la méditation",
+    "numero": 3,
+    "texte": "Dans notre fragilité et la crainte de nos fautes, nous avons besoin d'une avocate puissante auprès de Dieu, si remplie de douceur qu'elle ne refuse son secours à personne, si désespéré qu'il paraisse, et relève les cœurs abattus dans l'espérance de la miséricorde divine.",
+    "reference": "Octobri Mense (22 sept. 1891)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "octobri_4",
+    "nom": "Amour et pardon du cœur de Marie",
+    "type": "Conseils pour la méditation",
+    "numero": 4,
+    "texte": "En choisissant Marie pour Mère de son Fils unique, Dieu a mis en elle des sentiments maternels qui ne respirent rien d'autre que l'amour et le pardon. Depuis la croix où Jésus nous a confiés à elle en saint Jean, elle assume généreusement cet héritage et veille en mère sur chacun de nous.",
+    "reference": "Octobri Mense (22 sept. 1891)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "octobri_5",
+    "nom": "Tout remettre entre les mains de Marie",
+    "type": "Conseils pour la méditation",
+    "numero": 5,
+    "texte": "Rien n'est plus doux à la foi que de se réfugier sous la garde de Marie et de lui confier pleinement nos projets et nos œuvres, nos angoisses et nos joies, nos prières et notre repentir. Ce qui paraîtrait indigne de Dieu venant de nous seuls devient très agréable lorsqu'il est présenté par sa Mère.",
+    "reference": "Octobri Mense (22 sept. 1891)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "octobri_6",
+    "nom": "La prière plutôt que nos forces",
+    "type": "Conseils pour la méditation",
+    "numero": 6,
+    "texte": "Alors que le monde se fie à ses richesses, à sa force et à son habileté, le chrétien place sa principale espérance dans la prière adressée à Dieu jour et nuit. Sans négliger les moyens humains prudents, c'est dans l'oraison persévérante que l'âme puise la vie même du Christ et la paix.",
+    "reference": "Octobri Mense (22 sept. 1891)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "octobri_7",
+    "nom": "Prier sans issue humaine",
+    "type": "Conseils pour la méditation",
+    "numero": 7,
+    "texte": "Lorsque saint Pierre était enchaîné en prison et voué à une mort certaine, aucun secours humain ne pouvait le délivrer. Mais l'Église priait Dieu sans relâche pour lui, d'autant plus ardemment que l'angoisse était vive — et Pierre fut miraculeusement libéré.",
+    "reference": "Octobri Mense (22 sept. 1891)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "octobri_8",
+    "nom": "Prier avec Jésus à Gethsémani",
+    "type": "Conseils pour la méditation",
+    "numero": 8,
+    "texte": "À Gethsémani, lorsque son âme était plongée dans une amertume mortelle, Jésus non seulement priait son Père, mais priait avec plus d'insistance encore. Il ne le faisait pas par besoin pour lui-même, mais pour nous, afin de recueillir nos prières et nos larmes futures et de les rendre fécondes.",
+    "reference": "Octobri Mense (22 sept. 1891)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "octobri_9",
+    "nom": "Ne pas fixer son heure à Dieu",
+    "type": "Conseils pour la méditation",
+    "numero": 9,
+    "texte": "Certains cessent de prier, découragés de ne pas voir venir ce qu'ils espéraient. Il ne nous appartient pas d'imposer à Dieu l'heure ni la manière de son secours : même lorsqu'il ne suit pas notre avis, il agit en Père plein de providence pour notre bien.",
+    "reference": "Octobri Mense (22 sept. 1891)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "octobri_10",
+    "nom": "Les fruits cachés de la prière",
+    "type": "Conseils pour la méditation",
+    "numero": 10,
+    "texte": "Notre regard est trop court pour sonder la Providence, mais Dieu nous révélera un jour les fruits invisibles de nos prières : des âmes gardées pures dans l'épreuve, d'autres retenues au bord de la chute ou relevées vers sa miséricorde. Ne cédons jamais au découragement.",
+    "reference": "Octobri Mense (22 sept. 1891)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "octobri_11",
+    "nom": "Rendre grâce, exaucé ou non",
+    "type": "Conseils pour la méditation",
+    "numero": 11,
+    "texte": "Demandons avant tout le salut éternel de tous et le bien de l'Église ; puis confions librement à Dieu nos autres besoins, en nous abandonnant à sa volonté très juste et en lui rendant grâce également, qu'il accorde nos désirs ou qu'il en dispose autrement comme un Père très bon.",
+    "reference": "Octobri Mense (22 sept. 1891)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  },
+  {
+    "id": "octobri_12",
+    "nom": "Unir pénitence et charité à la prière",
+    "type": "Conseils pour la méditation",
+    "numero": 12,
+    "texte": "La prière élève l'âme vers Dieu ; la pénitence maîtrise nos désirs désordonnés pour que notre prière ne demeure ni froide ni languissante. Membres d'un même corps dans le Christ, portons aussi nos frères souffrants par notre prière et nos petits sacrifices offerts par amour.",
+    "reference": "Octobri Mense (22 sept. 1891)",
+    "traduction": "D'après Léon XIII · Synthèse fidèle du latin"
+  }
+]

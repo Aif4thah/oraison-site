@@ -1,0 +1,229 @@
+[
+  {
+    "id": "ingravescentibus_1",
+    "nom_serie": "Ingravescentibus Malis",
+    "sous_titre": "La paix du chapelet · Pie XI (1937)",
+    "ordre": 1,
+    "commands": [
+      {
+        "op": "moveTo",
+        "x": 0.2,
+        "y": 0.82
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.44,
+        "y1": 0.56,
+        "x": 0.72,
+        "y": 0.28
+      },
+      {
+        "op": "stroke"
+      },
+      {
+        "op": "moveTo",
+        "x": 0.72,
+        "y": 0.28
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.74,
+        "y1": 0.16,
+        "x": 0.85,
+        "y": 0.15
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.84,
+        "y1": 0.26,
+        "x": 0.72,
+        "y": 0.28
+      },
+      {
+        "op": "moveTo",
+        "x": 0.57,
+        "y": 0.43
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.46,
+        "y1": 0.36,
+        "x": 0.49,
+        "y": 0.22
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.59,
+        "y1": 0.3,
+        "x": 0.57,
+        "y": 0.43
+      },
+      {
+        "op": "moveTo",
+        "x": 0.59,
+        "y": 0.43
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.71,
+        "y1": 0.4,
+        "x": 0.8,
+        "y": 0.49
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.68,
+        "y1": 0.53,
+        "x": 0.59,
+        "y": 0.43
+      },
+      {
+        "op": "moveTo",
+        "x": 0.39,
+        "y": 0.62
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.27,
+        "y1": 0.55,
+        "x": 0.29,
+        "y": 0.41
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.4,
+        "y1": 0.48,
+        "x": 0.39,
+        "y": 0.62
+      },
+      {
+        "op": "moveTo",
+        "x": 0.41,
+        "y": 0.62
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.54,
+        "y1": 0.59,
+        "x": 0.64,
+        "y": 0.68
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.51,
+        "y1": 0.72,
+        "x": 0.41,
+        "y": 0.62
+      },
+      {
+        "op": "stroke",
+        "trait": "fin"
+      }
+    ],
+    "nom": "Revenir au Christ par Marie",
+    "type": "Conseils pour la méditation",
+    "numero": 1,
+    "texte": "Face aux maux qui s'aggravent, il n'est pas d'autre remède que le retour au Christ et à ses commandements, car lui seul a les paroles de la vie éternelle. Pour aller à lui, recourons à la très sainte Vierge, dont le secours n'a jamais fait défaut à ceux qui l'implorent avec confiance.",
+    "reference": "Ingravescentibus Malis (29 sept. 1937)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "ingravescentibus_2",
+    "nom": "Ne jamais perdre l'espérance",
+    "type": "Conseils pour la méditation",
+    "numero": 2,
+    "texte": "Si grands que soient les maux présents, ne perdons ni courage ni confiance en Dieu. Celui qui nous a rachetés par son sang précieux ne nous abandonnera pas ; prions-le par l'intercession de Marie, car, selon le mot de saint Bernard, Dieu a voulu que tout nous vienne par elle.",
+    "reference": "Ingravescentibus Malis (29 sept. 1937)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "ingravescentibus_3",
+    "nom": "L'abrégé de l'Évangile",
+    "type": "Conseils pour la méditation",
+    "numero": 3,
+    "texte": "Appelé « Psautier de la Vierge » ou « abrégé de l'Évangile et de la vie chrétienne », le Rosaire est une couronne tressée du Je vous salue, Marie et du Notre Père, unis à la méditation. Cette prière compte parmi les plus fécondes pour atteindre la vie éternelle.",
+    "reference": "Ingravescentibus Malis (29 sept. 1937)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "ingravescentibus_4",
+    "nom": "Prier avec les mots du Fils",
+    "type": "Conseils pour la méditation",
+    "numero": 4,
+    "texte": "La première fleur de cette couronne est le Notre Père, sorti des lèvres mêmes du Rédempteur quand ses disciples lui demandèrent : « Apprenez-nous à prier. » Il pourvoit à tous nos besoins du corps et de l'âme : comment le Père refuserait-il ce qu'on lui demande avec les mots de son Fils ?",
+    "reference": "Ingravescentibus Malis (29 sept. 1937)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "ingravescentibus_5",
+    "nom": "Joindre la méditation aux paroles",
+    "type": "Conseils pour la méditation",
+    "numero": 5,
+    "texte": "La salutation angélique unit la louange de l'archange Gabriel et de sainte Élisabeth à la prière pour l'heure présente et celle de notre mort. En contemplant les joies, les douleurs et les triomphes de Jésus et de sa Mère, nous puisons réconfort et élan vers le bien.",
+    "reference": "Ingravescentibus Malis (29 sept. 1937)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "ingravescentibus_6",
+    "nom": "L'amour ne répète jamais en vain",
+    "type": "Conseils pour la méditation",
+    "numero": 6,
+    "texte": "Ceux qui rejettent le chapelet comme une formule monotone se trompent grandement. La piété, tout comme l'amour, même lorsqu'elle redit très souvent les mêmes paroles, ne répète pas machinalement la même chose : elle exprime chaque fois un élan toujours neuf, jailli d'un cœur qui aime.",
+    "reference": "Ingravescentibus Malis (29 sept. 1937)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "ingravescentibus_7",
+    "nom": "La simplicité des petits",
+    "type": "Conseils pour la méditation",
+    "numero": 7,
+    "texte": "Le chapelet respire et demande la simplicité évangélique et l'humilité du cœur, sans lesquelles le Seigneur nous enseigne qu'on n'entre pas dans le royaume des cieux. Accessible aux plus simples comme aux plus savants, il est une arme puissante pour garder une vie droite et obtenir la paix.",
+    "reference": "Ingravescentibus Malis (29 sept. 1937)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "ingravescentibus_8",
+    "nom": "L'exemple donné à Lourdes",
+    "type": "Conseils pour la méditation",
+    "numero": 8,
+    "texte": "La très sainte Vierge elle-même a recommandé instamment cette prière dans les temps modernes, lorsqu'elle apparut à la grotte de Lourdes et enseigna par son propre exemple à une enfant au cœur pur comment réciter le chapelet. Que ne pouvons-nous espérer en la priant ainsi avec ferveur ?",
+    "reference": "Ingravescentibus Malis (29 sept. 1937)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "ingravescentibus_9",
+    "nom": "Raviver la foi qui s'assoupit",
+    "type": "Conseils pour la méditation",
+    "numero": 9,
+    "texte": "Le Rosaire réveille et nourrit les vertus évangéliques, et d'abord la foi catholique. Par la méditation assidue des mystères sacrés, la foi reverdit aisément et élève l'intelligence vers les vérités divines, remède salutaire contre la lassitude des choses spirituelles.",
+    "reference": "Ingravescentibus Malis (29 sept. 1937)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "ingravescentibus_10",
+    "nom": "Tourner le cœur vers le ciel",
+    "type": "Conseils pour la méditation",
+    "numero": 10,
+    "texte": "Le chapelet rend plus vive l'espérance des biens immortels : le triomphe du Christ et de sa Mère, médité dans les mystères glorieux, nous montre le ciel ouvert. Il rappelle nos cœurs, souvent attirés par des biens passagers, aux trésors qui demeurent à jamais.",
+    "reference": "Ingravescentibus Malis (29 sept. 1937)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "ingravescentibus_11",
+    "nom": "Ranimer la charité fraternelle",
+    "type": "Conseils pour la méditation",
+    "numero": 11,
+    "texte": "Lorsque la charité se refroidit, comment ne pas s'enflammer d'amour en méditant les souffrances et la mort de notre Rédempteur ainsi que les douleurs de sa Mère ? Contempler tout ce que le Christ a enduré pour nous rendre l'héritage des enfants de Dieu fait naître un amour plus ardent du prochain.",
+    "reference": "Ingravescentibus Malis (29 sept. 1937)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "ingravescentibus_12",
+    "nom": "La paix du chapelet en famille",
+    "type": "Conseils pour la méditation",
+    "numero": 12,
+    "texte": "Le soir venu, au retour du travail, que les parents donnent l'exemple en récitant le chapelet en famille d'une seule voix et d'un seul cœur. Cette belle coutume répand une paix sereine dans le foyer, console les anciens et les malades, et mérite de n'être omise aucun jour malgré les soucis.",
+    "reference": "Ingravescentibus Malis (29 sept. 1937)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  }
+]
