@@ -1,0 +1,170 @@
+[
+  {
+    "id": "careme5_1",
+    "nom_serie": "Carême (5/6) · Vers la Croix",
+    "temps_liturgique": "Temps du Carême",
+    "periode": {
+      "debut": "03-13",
+      "fin": "03-21"
+    },
+    "commands": [
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.86
+      },
+      {
+        "op": "lineTo",
+        "x": 0.5,
+        "y": 0.2
+      },
+      {
+        "op": "stroke"
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.22
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.36,
+        "y1": 0.28,
+        "x": 0.34,
+        "y": 0.4
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.22
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.64,
+        "y1": 0.28,
+        "x": 0.66,
+        "y": 0.4
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.4
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.34,
+        "y1": 0.46,
+        "x": 0.32,
+        "y": 0.58
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.4
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.66,
+        "y1": 0.46,
+        "x": 0.68,
+        "y": 0.58
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.58
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.36,
+        "y1": 0.64,
+        "x": 0.36,
+        "y": 0.74
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.58
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.64,
+        "y1": 0.64,
+        "x": 0.64,
+        "y": 0.74
+      },
+      {
+        "op": "stroke",
+        "trait": "fin"
+      }
+    ],
+    "nom": "Allez, et ne péchez plus",
+    "type": "Carême (5/6) · Vers la Croix",
+    "numero": 1,
+    "fruit": "Un cœur renouvelé par le pardon",
+    "clausule_et_jesus": "qui relève le pécheur sans condamner",
+    "auteur": "Jean",
+    "chapitre": 8,
+    "premier_verset": 10,
+    "verset_fin": 11,
+    "traduction": "Crampon 1923",
+    "texte": "Alors Jésus s’étant relevé, et ne voyant plus que la femme, lui dit : « Femme, où sont ceux qui vous accusaient ? Est-ce que personne ne vous a condamnée ? » Elle répondit : « Personne, Seigneur » ; Jésus lui dit : « Je ne vous condamne pas non plus. Allez, et ne péchez plus. »",
+    "categorie": "liturgique"
+  },
+  {
+    "id": "careme5_2",
+    "nom": "Je suis la résurrection et la vie",
+    "type": "Carême (5/6) · Vers la Croix",
+    "numero": 2,
+    "fruit": "La foi en la victoire sur la mort",
+    "clausule_et_jesus": "résurrection et vie",
+    "auteur": "Jean",
+    "chapitre": 11,
+    "premier_verset": 25,
+    "verset_fin": 26,
+    "traduction": "Crampon 1923",
+    "texte": "Jésus lui dit : « Je suis la résurrection et la vie ; celui qui croit en moi, fût-il mort, vivra ; et quiconque vit et croit en moi, ne mourra point pour toujours. Le croyez-vous ? »"
+  },
+  {
+    "id": "careme5_3",
+    "nom": "Le Grain de blé qui meurt",
+    "type": "Carême (5/6) · Vers la Croix",
+    "numero": 3,
+    "fruit": "Le don fécond de sa vie",
+    "clausule_et_jesus": "grain de blé tombé en terre",
+    "auteur": "Jean",
+    "chapitre": 12,
+    "premier_verset": 24,
+    "verset_fin": 25,
+    "traduction": "Crampon 1923",
+    "texte": "En vérité, en vérité, je vous le dis, si le grain de blé tombé en terre ne meurt pas, il demeure seul ; mais s’il meurt, il porte beaucoup de fruit. Celui qui aime sa vie, la perdra ; et celui qui hait sa vie en ce monde, la conservera pour la vie éternelle."
+  },
+  {
+    "id": "careme5_4",
+    "nom": "Élevé de terre",
+    "type": "Carême (5/6) · Vers la Croix",
+    "numero": 4,
+    "fruit": "L’attraction vers le Christ en Croix",
+    "clausule_et_jesus": "élevé sur la Croix",
+    "auteur": "Jean",
+    "chapitre": 12,
+    "premier_verset": 32,
+    "verset_fin": 32,
+    "traduction": "Crampon 1923",
+    "texte": "Et moi, quand j’aurai été élevé de la terre, j’attirerai tous les hommes à moi."
+  },
+  {
+    "id": "careme5_5",
+    "nom": "Porter sa croix à sa suite",
+    "type": "Carême (5/6) · Vers la Croix",
+    "numero": 5,
+    "fruit": "La persévérance à la suite de Jésus",
+    "clausule_et_jesus": "qui nous appelle à le suivre",
+    "auteur": "Matthieu",
+    "chapitre": 16,
+    "premier_verset": 24,
+    "verset_fin": 24,
+    "traduction": "Crampon 1923",
+    "texte": "Alors Jésus dit à ses disciples : « Si quelqu’un veut venir à ma suite, qu’il renonce à soi-même, qu’il prenne sa croix et me suive. »"
+  }
+]

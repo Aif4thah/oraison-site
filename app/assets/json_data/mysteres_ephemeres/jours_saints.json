@@ -1,9 +1,11 @@
 [
   {
     "id": "jours_saints_1",
+    "nom_serie": "Carême (6/6) · Semaine sainte",
+    "temps_liturgique": "Temps de la Semaine sainte",
     "periode": {
-      "debut": "03-21",
-      "fin": "04-12"
+      "debut": "03-20",
+      "fin": "03-27"
     },
     "commands": [
       {
@@ -174,6 +176,6 @@
     "premier_verset": 26,
     "verset_fin": 28,
     "traduction": "Crampon 1923",
-    "texte": "Pendant le repas, Jésus prit le pain ; et, ayant prononcé une bénédiction, il le rompit et le donna à ses disciples, en disant : Prenez et mangez, ceci est mon corps. Il prit ensuite la coupe, et, ayant rendu grâces, il la leur donna en disant : Buvez-en tous : car ceci est mon sang, le sang de la nouvelle alliance, répandu pour la multitude en rémission des péchés."
+    "texte": "Pendant le repas, Jésus prit le pain ; et, ayant prononcé une bénédiction, il le rompit et le donna à ses disciples, en disant : « Prenez et mangez, ceci est mon corps. » Il prit ensuite la coupe, et, ayant rendu grâces, il la leur donna en disant : « Buvez-en tous : car ceci est mon sang, le sang de la nouvelle alliance, répandu pour la multitude en rémission des péchés. »"
   }
 ]

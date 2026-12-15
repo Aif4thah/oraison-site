@@ -1,9 +1,11 @@
 [
   {
     "id": "careme_1",
+    "nom_serie": "Carême (1/6) · Au désert",
+    "temps_liturgique": "Temps du Carême",
     "periode": {
-      "debut": "02-09",
-      "fin": "03-31"
+      "debut": "02-08",
+      "fin": "02-21"
     },
     "commands": [
       {

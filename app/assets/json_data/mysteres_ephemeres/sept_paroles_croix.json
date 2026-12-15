@@ -1,0 +1,206 @@
+[
+  {
+    "id": "sept_paroles_1",
+    "nom_serie": "Les 7 Paroles en Croix",
+    "temps_liturgique": "Temps de la Semaine sainte",
+    "periode": {
+      "debut": "03-20",
+      "fin": "03-27"
+    },
+    "commands": [
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.86
+      },
+      {
+        "op": "lineTo",
+        "x": 0.5,
+        "y": 0.18
+      },
+      {
+        "op": "moveTo",
+        "x": 0.32,
+        "y": 0.38
+      },
+      {
+        "op": "lineTo",
+        "x": 0.68,
+        "y": 0.38
+      },
+      {
+        "op": "stroke"
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.1
+      },
+      {
+        "op": "lineTo",
+        "x": 0.5,
+        "y": 0.13
+      },
+      {
+        "op": "moveTo",
+        "x": 0.32,
+        "y": 0.18
+      },
+      {
+        "op": "lineTo",
+        "x": 0.38,
+        "y": 0.25
+      },
+      {
+        "op": "moveTo",
+        "x": 0.68,
+        "y": 0.18
+      },
+      {
+        "op": "lineTo",
+        "x": 0.62,
+        "y": 0.25
+      },
+      {
+        "op": "moveTo",
+        "x": 0.2,
+        "y": 0.38
+      },
+      {
+        "op": "lineTo",
+        "x": 0.26,
+        "y": 0.38
+      },
+      {
+        "op": "moveTo",
+        "x": 0.74,
+        "y": 0.38
+      },
+      {
+        "op": "lineTo",
+        "x": 0.8,
+        "y": 0.38
+      },
+      {
+        "op": "moveTo",
+        "x": 0.32,
+        "y": 0.54
+      },
+      {
+        "op": "lineTo",
+        "x": 0.38,
+        "y": 0.48
+      },
+      {
+        "op": "moveTo",
+        "x": 0.68,
+        "y": 0.54
+      },
+      {
+        "op": "lineTo",
+        "x": 0.62,
+        "y": 0.48
+      },
+      {
+        "op": "stroke",
+        "trait": "fin"
+      }
+    ],
+    "nom": "1. Père, pardonnez-leur",
+    "type": "Les 7 Paroles en Croix",
+    "numero": 1,
+    "fruit": "Le pardon des ennemis",
+    "clausule_et_jesus": "pardonnant à ses bourreaux",
+    "auteur": "Luc",
+    "chapitre": 23,
+    "premier_verset": 33,
+    "verset_fin": 34,
+    "traduction": "Crampon 1923",
+    "texte": "Lorsqu’ils furent arrivés au lieu appelé Calvaire, ils l’y crucifièrent, ainsi que les malfaiteurs, l’un à droite, l’autre à gauche. Mais Jésus disait : « Père, pardonnez-leur, car ils ne savent ce qu’ils font. » Se partageant ensuite ses vêtements, ils les tirèrent au sort.",
+    "categorie": "liturgique"
+  },
+  {
+    "id": "sept_paroles_2",
+    "nom": "2. Aujourd’hui, avec moi dans le Paradis",
+    "type": "Les 7 Paroles en Croix",
+    "numero": 2,
+    "fruit": "L’espérance du salut",
+    "clausule_et_jesus": "ouvrant le paradis au bon larron",
+    "auteur": "Luc",
+    "chapitre": 23,
+    "premier_verset": 42,
+    "verset_fin": 43,
+    "traduction": "Crampon 1923",
+    "texte": "Et il dit à Jésus : « Seigneur, souvenez-vous de moi, quand vous serez parvenu dans votre royaume. » Jésus lui répondit : « Je te le dis en vérité, aujourd’hui tu seras avec moi dans le Paradis. »"
+  },
+  {
+    "id": "sept_paroles_3",
+    "nom": "3. Femme, voilà votre fils",
+    "type": "Les 7 Paroles en Croix",
+    "numero": 3,
+    "fruit": "L’accueil filial de Marie",
+    "clausule_et_jesus": "nous confiant à sa Mère",
+    "auteur": "Jean",
+    "chapitre": 19,
+    "premier_verset": 26,
+    "verset_fin": 27,
+    "traduction": "Crampon 1923",
+    "texte": "Jésus, ayant vu sa mère, et auprès d’elle le disciple qu’il aimait, dit à sa mère : « Femme, voilà votre fils. » Ensuite il dit au disciple : « Voilà votre mère. » Et depuis cette heure-là, le disciple la prit chez lui."
+  },
+  {
+    "id": "sept_paroles_4",
+    "nom": "4. Mon Dieu, pourquoi m’avez-vous abandonné ?",
+    "type": "Les 7 Paroles en Croix",
+    "numero": 4,
+    "fruit": "La fidélité dans l’épreuve",
+    "clausule_et_jesus": "criant vers son Père",
+    "auteur": "Matthieu",
+    "chapitre": 27,
+    "premier_verset": 45,
+    "verset_fin": 46,
+    "traduction": "Crampon 1923",
+    "texte": "Depuis la sixième heure jusqu’à la neuvième, il y eut des ténèbres sur toute la terre. Vers la neuvième heure, Jésus cria d’une voix forte : « Éli, Éli, lamma sabacthani, c’est-à-dire, mon Dieu, mon Dieu, pourquoi m’avez-vous abandonné ? »"
+  },
+  {
+    "id": "sept_paroles_5",
+    "nom": "5. J’ai soif",
+    "type": "Les 7 Paroles en Croix",
+    "numero": 5,
+    "fruit": "Le zèle pour le salut des âmes",
+    "clausule_et_jesus": "ayant soif du salut des âmes",
+    "auteur": "Jean",
+    "chapitre": 19,
+    "premier_verset": 28,
+    "verset_fin": 28,
+    "traduction": "Crampon 1923",
+    "texte": "Après cela, Jésus sachant que tout était maintenant consommé, afin que l’Écriture s’accomplît, dit : « J’ai soif. »"
+  },
+  {
+    "id": "sept_paroles_6",
+    "nom": "6. Tout est consommé",
+    "type": "Les 7 Paroles en Croix",
+    "numero": 6,
+    "fruit": "Accomplir la volonté de Dieu",
+    "clausule_et_jesus": "consommant toute chose",
+    "auteur": "Jean",
+    "chapitre": 19,
+    "premier_verset": 30,
+    "verset_fin": 30,
+    "traduction": "Crampon 1923",
+    "texte": "Quand Jésus eut pris le vinaigre, il dit : « Tout est consommé » ; et baissant la tête, il rendit l’esprit."
+  },
+  {
+    "id": "sept_paroles_7",
+    "nom": "7. Père, je remets mon esprit entre vos mains",
+    "type": "Les 7 Paroles en Croix",
+    "numero": 7,
+    "fruit": "L’abandon confiant à Dieu",
+    "clausule_et_jesus": "remettant son esprit au Père",
+    "auteur": "Luc",
+    "chapitre": 23,
+    "premier_verset": 46,
+    "verset_fin": 46,
+    "traduction": "Crampon 1923",
+    "texte": "Et Jésus s’écria d’une voix forte : « Père, je remets mon esprit entre vos mains. » En disant ces mots, il expira."
+  }
+]

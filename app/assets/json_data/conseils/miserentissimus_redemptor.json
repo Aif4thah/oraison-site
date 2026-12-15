@@ -1,0 +1,221 @@
+[
+  {
+    "id": "miserentissimus_1",
+    "nom_serie": "Miserentissimus Redemptor",
+    "sous_titre": "La pénitence et la réparation · Pie XI (1928)",
+    "ordre": 10,
+    "commands": [
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.84
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.24,
+        "y1": 0.68,
+        "x2": 0.22,
+        "y2": 0.44,
+        "x": 0.36,
+        "y": 0.42
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.44,
+        "y1": 0.41,
+        "x2": 0.48,
+        "y2": 0.47,
+        "x": 0.5,
+        "y": 0.51
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.52,
+        "y1": 0.47,
+        "x2": 0.56,
+        "y2": 0.41,
+        "x": 0.64,
+        "y": 0.42
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.78,
+        "y1": 0.44,
+        "x2": 0.76,
+        "y2": 0.68,
+        "x": 0.5,
+        "y": 0.84
+      },
+      {
+        "op": "close"
+      },
+      {
+        "op": "stroke"
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.44
+      },
+      {
+        "op": "lineTo",
+        "x": 0.5,
+        "y": 0.14
+      },
+      {
+        "op": "moveTo",
+        "x": 0.39,
+        "y": 0.25
+      },
+      {
+        "op": "lineTo",
+        "x": 0.61,
+        "y": 0.25
+      },
+      {
+        "op": "stroke"
+      },
+      {
+        "op": "moveTo",
+        "x": 0.3,
+        "y": 0.33
+      },
+      {
+        "op": "lineTo",
+        "x": 0.36,
+        "y": 0.37
+      },
+      {
+        "op": "moveTo",
+        "x": 0.7,
+        "y": 0.33
+      },
+      {
+        "op": "lineTo",
+        "x": 0.64,
+        "y": 0.37
+      },
+      {
+        "op": "moveTo",
+        "x": 0.26,
+        "y": 0.56
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.5,
+        "y1": 0.65,
+        "x": 0.74,
+        "y": 0.56
+      },
+      {
+        "op": "stroke",
+        "trait": "fin"
+      }
+    ],
+    "nom": "Répondre à l'amour par l'amour",
+    "type": "Conseils pour la méditation",
+    "numero": 1,
+    "texte": "Notre très miséricordieux Rédempteur a ouvert son Cœur sur la Croix pour nous aimer jusqu'au bout. Toute vraie vie chrétienne naît d'une réponse humble et gratuite : rendre amour pour amour à celui qui nous a aimés le premier.",
+    "reference": "Miserentissimus Redemptor (8 mai 1928)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "miserentissimus_2",
+    "nom": "La consécration et la réparation",
+    "type": "Conseils pour la méditation",
+    "numero": 2,
+    "texte": "À l'offrande de soi-même, la tradition chrétienne unit un second mouvement tout aussi essentiel : la réparation. Devant un amour si grand, souvent oublié ou blessé par nos fautes, le cœur qui aime désire consoler et réparer.",
+    "reference": "Miserentissimus Redemptor (8 mai 1928)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "miserentissimus_3",
+    "nom": "Un cœur blessé par notre indifférence",
+    "type": "Conseils pour la méditation",
+    "numero": 3,
+    "texte": "Le Seigneur ne se plaint pas seulement de la haine de ses ennemis, mais plus encore de la froideur et de l'oubli de ceux qu'il a comblés. Prendre conscience de cette tendresse méconnue éveille en nous une contrition vraie, sans tristesse amère.",
+    "reference": "Miserentissimus Redemptor (8 mai 1928)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "miserentissimus_4",
+    "nom": "La justice et la miséricorde unies",
+    "type": "Conseils pour la méditation",
+    "numero": 4,
+    "texte": "Le devoir de réparation naît à la fois de la justice et de l'amour : la justice reconnaît humblement l'offense faite à Dieu, et l'amour souffre de voir le Christ rejeté. C'est ainsi que la pénitence devient un acte filial, et non une simple crainte.",
+    "reference": "Miserentissimus Redemptor (8 mai 1928)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "miserentissimus_5",
+    "nom": "S'unir au sacrifice unique du Christ",
+    "type": "Conseils pour la méditation",
+    "numero": 5,
+    "texte": "Certes, la rédemption accomplie par le Christ sur le Calvaire est surabondante et parfaite ; rien ne lui manque. Mais par amour, le Seigneur veut associer ses membres à son offrande, afin que nous complétions en notre chair ce qui manque aux épreuves du Christ pour son Corps, qui est l'Église.",
+    "reference": "Miserentissimus Redemptor (8 mai 1928)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "miserentissimus_6",
+    "nom": "Offrir le travail et les peines du jour",
+    "type": "Conseils pour la méditation",
+    "numero": 6,
+    "texte": "La réparation ne demande pas d'abord des gestes extraordinaires. Elle se vit chaque jour en acceptant avec patience et paix les fatigues, les contrariétés et les épreuves de notre état de vie, unis dans le silence au Cœur de Jésus.",
+    "reference": "Miserentissimus Redemptor (8 mai 1928)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "miserentissimus_7",
+    "nom": "La valeur cachée de la petite pénitence",
+    "type": "Conseils pour la méditation",
+    "numero": 7,
+    "texte": "Un renoncement discret, une parole charitable retenue dans la colère, un jeûne caché ou une aumône fraternelle prennent une valeur immense lorsqu'ils sont offerts avec le Christ. Ce que le monde ignore, le Père le voit dans le secret.",
+    "reference": "Miserentissimus Redemptor (8 mai 1928)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "miserentissimus_8",
+    "nom": "Veiller avec le Christ à Gethsémani",
+    "type": "Conseils pour la méditation",
+    "numero": 8,
+    "texte": "Dans la nuit de son agonie, Jésus a porté par avance tous les péchés de tous les temps, mais il a aussi été consolé par l'amour fidèle de tous ceux qui veilleraient avec lui. Chaque heure de prière recueillie rejoint mystérieusement le Seigneur à Gethsémani.",
+    "reference": "Miserentissimus Redemptor (8 mai 1928)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "miserentissimus_9",
+    "nom": "Intercéder pour les pécheurs",
+    "type": "Conseils pour la méditation",
+    "numero": 9,
+    "texte": "Par la communion des saints, aucun acte d'amour n'est solitaire. En offrant nos prières et nos sacrifices pour nos frères éloignés de Dieu, nous devenons humblement coopérateurs de la grâce qui touche et relève les cœurs.",
+    "reference": "Miserentissimus Redemptor (8 mai 1928)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "miserentissimus_10",
+    "nom": "La confession et la communion fréquentes",
+    "type": "Conseils pour la méditation",
+    "numero": 10,
+    "texte": "Les sacrements sont la source vive de toute conversion durable. L'aveu humble de nos fautes purifie le regard, et la communion au Corps du Christ nourrit en nous la force douce de l'amour réparateur.",
+    "reference": "Miserentissimus Redemptor (8 mai 1928)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "miserentissimus_11",
+    "nom": "Sous le regard maternel de Marie",
+    "type": "Conseils pour la méditation",
+    "numero": 11,
+    "texte": "Nulle créature n'a partagé la Passion du Rédempteur plus intimement que la Vierge Marie, debout au pied de la Croix. En méditant avec elle les mystères du Rosaire, nous apprenons à unir nos souffrances et nos prières au sacrifice de son Fils.",
+    "reference": "Miserentissimus Redemptor (8 mai 1928)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  },
+  {
+    "id": "miserentissimus_12",
+    "nom": "La paix promise au cœur contrit",
+    "type": "Conseils pour la méditation",
+    "numero": 12,
+    "texte": "Le Seigneur ne rejette jamais un cœur brisé et humilié. À ceux qui choisissent la voie humble de la pénitence et de la confiance, le Cœur miséricordieux du Christ promet sa paix sur la terre et la joie sans fin dans le Royaume du Père.",
+    "reference": "Miserentissimus Redemptor (8 mai 1928)",
+    "traduction": "D'après Pie XI · Synthèse fidèle du latin"
+  }
+]

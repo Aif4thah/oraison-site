@@ -278,5 +278,45 @@
     "categorie": "fin_dizaine",
     "traduction": "Traduction latine (Raccolta)",
     "texte": "Angele Dei, qui custos es mei, me, tibi commissum pietate superna, illumina, custodi, rege et guberna. Amen."
+  },
+  {
+    "id": "acte_contrition_fr",
+    "code": "acte_contrition",
+    "nom": "Acte de contrition",
+    "langue": "Français",
+    "code_langue": "fr",
+    "categorie": "fin_dizaine",
+    "traduction": "Traduction traditionnelle (Catéchisme catholique)",
+    "texte": "Mon Dieu, j'ai un très grand regret de vous avoir offensé, parce que vous êtes infiniment bon, infiniment aimable, et que le péché vous déplaît.\nJe prends la ferme résolution, avec le secours de votre sainte grâce, de ne plus vous offenser et de faire pénitence. Amen."
+  },
+  {
+    "id": "acte_contrition_la",
+    "code": "acte_contrition",
+    "nom": "Actus contritionis",
+    "langue": "Latin",
+    "code_langue": "la",
+    "categorie": "fin_dizaine",
+    "traduction": "Rituel romain (Raccolta)",
+    "texte": "Deus meus, ex toto corde paenitet me omnium meorum peccatorum, eaque detestor, quia peccando, non solum poenas a te iuste statutas promeritus sum, sed praesertim quia offendi te, summum bonum, ac dignum qui super omnia diligaris.\nIdeo firmiter propono, adiuvante gratia tua, de cetero me non peccaturum peccandique occasiones proximas fugiturum. Amen."
+  },
+  {
+    "id": "anima_christi_fr",
+    "code": "anima_christi",
+    "nom": "Âme du Christ (Anima Christi)",
+    "langue": "Français",
+    "code_langue": "fr",
+    "categorie": "fin_dizaine",
+    "traduction": "Traduction traditionnelle catholique (XIVe s.)",
+    "texte": "Âme du Christ, sanctifiez-moi. Corps du Christ, sauvez-moi. Sang du Christ, enivrez-moi. Eau du côté du Christ, lavez-moi. Passion du Christ, fortifiez-moi.\nÔ bon Jésus, exaucez-moi. Dans vos blessures, cachez-moi. Ne permettez pas que je sois séparé de vous.\nDe l'ennemi perfide, défendez-moi. À l'heure de ma mort, appelez-moi ; ordonnez-moi de venir à vous, pour qu'avec vos saints je vous loue dans les siècles des siècles. Amen."
+  },
+  {
+    "id": "anima_christi_la",
+    "code": "anima_christi",
+    "nom": "Anima Christi",
+    "langue": "Latin",
+    "code_langue": "la",
+    "categorie": "fin_dizaine",
+    "traduction": "Prière latine (XIVe s., Raccolta)",
+    "texte": "Anima Christi, sanctifica me. Corpus Christi, salva me. Sanguis Christi, inebria me. Aqua lateris Christi, lava me. Passio Christi, conforta me.\nO bone Iesu, exaudi me. Intra tua vulnera absconde me. Ne permittas me separari a te.\nAb hoste maligno defende me. In hora mortis meae voca me, et iube me venire ad te, ut cum Sanctis tuis laudem te in saecula saeculorum. Amen."
   }
 ]

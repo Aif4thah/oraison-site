@@ -1,0 +1,289 @@
+[
+  {
+    "id": "chemin_croix_1",
+    "nom_serie": "Chemin de Croix biblique",
+    "temps_liturgique": "Temps du Carême",
+    "periode": {
+      "debut": "02-09",
+      "fin": "03-27"
+    },
+    "commands": [
+      {
+        "op": "moveTo",
+        "x": 0.14,
+        "y": 0.84
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.5,
+        "y1": 0.68,
+        "x": 0.86,
+        "y": 0.84
+      },
+      {
+        "op": "stroke"
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.76
+      },
+      {
+        "op": "lineTo",
+        "x": 0.5,
+        "y": 0.16
+      },
+      {
+        "op": "moveTo",
+        "x": 0.36,
+        "y": 0.32
+      },
+      {
+        "op": "lineTo",
+        "x": 0.64,
+        "y": 0.32
+      },
+      {
+        "op": "stroke"
+      },
+      {
+        "op": "moveTo",
+        "x": 0.26,
+        "y": 0.79
+      },
+      {
+        "op": "lineTo",
+        "x": 0.26,
+        "y": 0.42
+      },
+      {
+        "op": "moveTo",
+        "x": 0.19,
+        "y": 0.51
+      },
+      {
+        "op": "lineTo",
+        "x": 0.33,
+        "y": 0.51
+      },
+      {
+        "op": "moveTo",
+        "x": 0.74,
+        "y": 0.79
+      },
+      {
+        "op": "lineTo",
+        "x": 0.74,
+        "y": 0.42
+      },
+      {
+        "op": "moveTo",
+        "x": 0.67,
+        "y": 0.51
+      },
+      {
+        "op": "lineTo",
+        "x": 0.81,
+        "y": 0.51
+      },
+      {
+        "op": "stroke",
+        "trait": "fin"
+      }
+    ],
+    "nom": "I. Jésus au jardin des Oliviers",
+    "type": "Chemin de Croix biblique",
+    "numero": 1,
+    "fruit": "L’abandon filial au Père",
+    "clausule_et_jesus": "agonisant à Gethsémani",
+    "auteur": "Matthieu",
+    "chapitre": 26,
+    "premier_verset": 39,
+    "verset_fin": 39,
+    "traduction": "Crampon 1923",
+    "texte": "Et s’étant un peu avancé, il se prosterna la face contre terre, priant et disant : « Mon Père, s’il est possible, que ce calice passe loin de moi ! Cependant, non pas comme je veux, mais comme vous voulez. »",
+    "categorie": "liturgique"
+  },
+  {
+    "id": "chemin_croix_2",
+    "nom": "II. Jésus, trahi par Judas, est arrêté",
+    "type": "Chemin de Croix biblique",
+    "numero": 2,
+    "fruit": "La fidélité du cœur",
+    "clausule_et_jesus": "trahi par le baiser de Judas",
+    "auteur": "Matthieu",
+    "chapitre": 26,
+    "premier_verset": 48,
+    "verset_fin": 50,
+    "traduction": "Crampon 1923",
+    "texte": "Le traître leur avait donné ce signe : « Celui que je baiserai, c’est lui, arrêtez-le. » Et aussitôt, s’approchant de Jésus, il dit : « Salut, Maître », et il le baisa. Jésus lui dit : « Mon ami, pourquoi es-tu ici ? » En même temps, ils s’avancèrent, mirent la main sur Jésus et le saisirent."
+  },
+  {
+    "id": "chemin_croix_3",
+    "nom": "III. Jésus est condamné par le Sanhédrin",
+    "type": "Chemin de Croix biblique",
+    "numero": 3,
+    "fruit": "La vérité dans le silence",
+    "clausule_et_jesus": "condamné injustement par le Sanhédrin",
+    "auteur": "Matthieu",
+    "chapitre": 26,
+    "premier_verset": 65,
+    "verset_fin": 66,
+    "traduction": "Crampon 1923",
+    "texte": "Alors le grand prêtre déchira ses vêtements, en disant : « Il a blasphémé, qu’avons-nous encore besoin de témoins ? Vous venez d’entendre son blasphème : que vous en semble ? » Ils répondirent : « Il mérite la mort. »"
+  },
+  {
+    "id": "chemin_croix_4",
+    "nom": "IV. Jésus est renié par Pierre",
+    "type": "Chemin de Croix biblique",
+    "numero": 4,
+    "fruit": "La contrition et le retour",
+    "clausule_et_jesus": "dont le regard relève Pierre",
+    "auteur": "Luc",
+    "chapitre": 22,
+    "premier_verset": 61,
+    "verset_fin": 62,
+    "traduction": "Crampon 1923",
+    "texte": "Et le Seigneur, s’étant retourné, regarda Pierre, et Pierre se souvint de la parole que le Seigneur lui avait dite : « Avant que le coq chante, tu me renieras trois fois. » Et étant sorti de la maison, Pierre pleura amèrement."
+  },
+  {
+    "id": "chemin_croix_5",
+    "nom": "V. Jésus est jugé par Pilate",
+    "type": "Chemin de Croix biblique",
+    "numero": 5,
+    "fruit": "Le courage de la justice",
+    "clausule_et_jesus": "livré après avoir été flagellé",
+    "auteur": "Matthieu",
+    "chapitre": 27,
+    "premier_verset": 24,
+    "verset_fin": 26,
+    "traduction": "Crampon 1923",
+    "texte": "Pilate, voyant qu’il ne gagnait rien, mais que le tumulte allait croissant, prit de l’eau et se lava les mains devant le peuple, en disant : « Je suis innocent du sang de ce juste ; à vous d’en répondre. » Et tout le peuple dit : « Que son sang soit sur nous et sur nos enfants ! » Alors il leur relâcha Barabbas ; et, après avoir fait battre de verges Jésus, il le livra pour être crucifié."
+  },
+  {
+    "id": "chemin_croix_6",
+    "nom": "VI. Jésus est flagellé et couronné d’épines",
+    "type": "Chemin de Croix biblique",
+    "numero": 6,
+    "fruit": "L’humilité véritable",
+    "clausule_et_jesus": "flagellé et couronné d’épines",
+    "auteur": "Jean",
+    "chapitre": 19,
+    "premier_verset": 1,
+    "verset_fin": 3,
+    "traduction": "Crampon 1923",
+    "texte": "Alors Pilate prit Jésus et le fit flageller. Et les soldats ayant tressé une couronne d’épines, la mirent sur sa tête, et le revêtirent d’un manteau de pourpre ; puis, s’approchant de lui, ils disaient : « Salut, roi des Juifs ! » et ils le souffletaient."
+  },
+  {
+    "id": "chemin_croix_7",
+    "nom": "VII. Jésus est chargé de la Croix",
+    "type": "Chemin de Croix biblique",
+    "numero": 7,
+    "fruit": "La patience dans l’épreuve",
+    "clausule_et_jesus": "portant sa croix vers le Golgotha",
+    "auteur": "Jean",
+    "chapitre": 19,
+    "premier_verset": 16,
+    "verset_fin": 17,
+    "traduction": "Crampon 1923",
+    "texte": "Alors il le leur livra pour être crucifié. Jésus, portant sa croix, arriva hors de la ville au lieu nommé Calvaire, en Hébreu Golgotha."
+  },
+  {
+    "id": "chemin_croix_8",
+    "nom": "VIII. Simon de Cyrène aide Jésus",
+    "type": "Chemin de Croix biblique",
+    "numero": 8,
+    "fruit": "La charité fraternelle",
+    "clausule_et_jesus": "aidé par Simon de Cyrène",
+    "auteur": "Matthieu",
+    "chapitre": 27,
+    "premier_verset": 32,
+    "verset_fin": 32,
+    "traduction": "Crampon 1923",
+    "texte": "Comme ils sortaient, ils rencontrèrent un homme de Cyrène, nommé Simon, qu’ils réquisitionnèrent pour porter la croix de Jésus."
+  },
+  {
+    "id": "chemin_croix_9",
+    "nom": "IX. Jésus rencontre les femmes de Jérusalem",
+    "type": "Chemin de Croix biblique",
+    "numero": 9,
+    "fruit": "La compassion sincère",
+    "clausule_et_jesus": "réconfortant les filles de Jérusalem",
+    "auteur": "Luc",
+    "chapitre": 23,
+    "premier_verset": 27,
+    "verset_fin": 28,
+    "traduction": "Crampon 1923",
+    "texte": "Or, il était suivi d’une grande foule de peuple et de femmes qui se frappaient la poitrine et se lamentaient sur lui. Se tournant vers elles, Jésus dit : « Filles de Jérusalem, ne pleurez pas sur moi, mais pleurez sur vous-mêmes et sur vos enfants. »"
+  },
+  {
+    "id": "chemin_croix_10",
+    "nom": "X. Jésus est crucifié",
+    "type": "Chemin de Croix biblique",
+    "numero": 10,
+    "fruit": "Le pardon des offenses",
+    "clausule_et_jesus": "pardonnant à ses bourreaux",
+    "auteur": "Luc",
+    "chapitre": 23,
+    "premier_verset": 33,
+    "verset_fin": 34,
+    "traduction": "Crampon 1923",
+    "texte": "Lorsqu’ils furent arrivés au lieu appelé Calvaire, ils l’y crucifièrent, ainsi que les malfaiteurs, l’un à droite, l’autre à gauche. Mais Jésus disait : « Père, pardonnez-leur, car ils ne savent ce qu’ils font. » Se partageant ensuite ses vêtements, ils les tirèrent au sort."
+  },
+  {
+    "id": "chemin_croix_11",
+    "nom": "XI. Jésus promet son Royaume au bon larron",
+    "type": "Chemin de Croix biblique",
+    "numero": 11,
+    "fruit": "L’espérance en la miséricorde",
+    "clausule_et_jesus": "ouvrant le paradis au bon larron",
+    "auteur": "Luc",
+    "chapitre": 23,
+    "premier_verset": 42,
+    "verset_fin": 43,
+    "traduction": "Crampon 1923",
+    "texte": "Et il dit à Jésus : « Seigneur, souvenez-vous de moi, quand vous serez parvenu dans votre royaume. » Jésus lui répondit : « Je te le dis en vérité, aujourd’hui tu seras avec moi dans le Paradis. »"
+  },
+  {
+    "id": "chemin_croix_12",
+    "nom": "XII. Jésus, sa Mère et le disciple",
+    "type": "Chemin de Croix biblique",
+    "numero": 12,
+    "fruit": "La confiance filiale en Marie",
+    "clausule_et_jesus": "nous confiant à sa Mère",
+    "auteur": "Jean",
+    "chapitre": 19,
+    "premier_verset": 26,
+    "verset_fin": 27,
+    "traduction": "Crampon 1923",
+    "texte": "Jésus, ayant vu sa mère, et auprès d’elle le disciple qu’il aimait, dit à sa mère : « Femme, voilà votre fils. » Ensuite il dit au disciple : « Voilà votre mère. » Et depuis cette heure-là, le disciple la prit chez lui."
+  },
+  {
+    "id": "chemin_croix_13",
+    "nom": "XIII. Jésus meurt sur la Croix",
+    "type": "Chemin de Croix biblique",
+    "numero": 13,
+    "fruit": "L’offrande totale par amour",
+    "clausule_et_jesus": "remettant son esprit au Père",
+    "auteur": "Luc",
+    "chapitre": 23,
+    "premier_verset": 46,
+    "verset_fin": 46,
+    "traduction": "Crampon 1923",
+    "texte": "Et Jésus s’écria d’une voix forte : « Père, je remets mon esprit entre vos mains. » En disant ces mots, il expira."
+  },
+  {
+    "id": "chemin_croix_14",
+    "nom": "XIV. Jésus est déposé dans le tombeau",
+    "type": "Chemin de Croix biblique",
+    "numero": 14,
+    "fruit": "La veille silencieuse dans l’espérance",
+    "clausule_et_jesus": "déposé dans le sépulcre neuf",
+    "auteur": "Jean",
+    "chapitre": 19,
+    "premier_verset": 41,
+    "verset_fin": 42,
+    "traduction": "Crampon 1923",
+    "texte": "Or, au lieu où Jésus avait été crucifié, il y avait un jardin, et dans le jardin un sépulcre neuf, où personne n’avait encore été mis. C’est là, à cause de la Préparation des Juifs, qu’ils déposèrent Jésus, parce que le sépulcre était proche."
+  }
+]

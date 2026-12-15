@@ -1,0 +1,145 @@
+[
+  {
+    "id": "careme3_1",
+    "nom_serie": "Carême (3/6) · L’Eau vive",
+    "temps_liturgique": "Temps du Carême",
+    "periode": {
+      "debut": "02-27",
+      "fin": "03-07"
+    },
+    "commands": [
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.16
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.32,
+        "y1": 0.42,
+        "x2": 0.32,
+        "y2": 0.64,
+        "x": 0.5,
+        "y": 0.64
+      },
+      {
+        "op": "cubicTo",
+        "x1": 0.68,
+        "y1": 0.64,
+        "x2": 0.68,
+        "y2": 0.42,
+        "x": 0.5,
+        "y": 0.16
+      },
+      {
+        "op": "close"
+      },
+      {
+        "op": "stroke"
+      },
+      {
+        "op": "moveTo",
+        "x": 0.2,
+        "y": 0.76
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.35,
+        "y1": 0.7,
+        "x": 0.5,
+        "y": 0.76
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.65,
+        "y1": 0.82,
+        "x": 0.8,
+        "y": 0.76
+      },
+      {
+        "op": "moveTo",
+        "x": 0.26,
+        "y": 0.86
+      },
+      {
+        "op": "quadraticBezierTo",
+        "x1": 0.5,
+        "y1": 0.8,
+        "x": 0.74,
+        "y": 0.86
+      },
+      {
+        "op": "stroke",
+        "trait": "fin"
+      }
+    ],
+    "nom": "La Source d’eau vive",
+    "type": "Carême (3/6) · L’Eau vive",
+    "numero": 1,
+    "fruit": "La soif de la grâce divine",
+    "clausule_et_jesus": "source d’eau pour la vie éternelle",
+    "auteur": "Jean",
+    "chapitre": 4,
+    "premier_verset": 13,
+    "verset_fin": 14,
+    "traduction": "Crampon 1923",
+    "texte": "Jésus lui répondit : « Quiconque boit de cette eau aura encore soif ; mais celui qui boira de l’eau que je lui donnerai, n’aura plus jamais soif ; au contraire l’eau que je lui donnerai deviendra en lui une source d’eau jaillissant jusqu’à la vie éternelle. »",
+    "categorie": "liturgique"
+  },
+  {
+    "id": "careme3_2",
+    "nom": "Adorer en esprit et en vérité",
+    "type": "Carême (3/6) · L’Eau vive",
+    "numero": 2,
+    "fruit": "La vérité du cœur dans l’oraison",
+    "clausule_et_jesus": "qui nous apprend à adorer le Père",
+    "auteur": "Jean",
+    "chapitre": 4,
+    "premier_verset": 23,
+    "verset_fin": 24,
+    "traduction": "Crampon 1923",
+    "texte": "Mais l’heure approche, et elle est déjà venue, où les vrais adorateurs adoreront le Père en esprit et en vérité ; ce sont de tels adorateurs que le Père demande. Dieu est esprit, et ceux qui l’adorent, doivent l’adorer en esprit et en vérité."
+  },
+  {
+    "id": "careme3_3",
+    "nom": "Si quelqu’un a soif",
+    "type": "Carême (3/6) · L’Eau vive",
+    "numero": 3,
+    "fruit": "L’accueil de l’Esprit Saint",
+    "clausule_et_jesus": "qui abreuve nos âmes",
+    "auteur": "Jean",
+    "chapitre": 7,
+    "premier_verset": 37,
+    "verset_fin": 38,
+    "traduction": "Crampon 1923",
+    "texte": "Le dernier jour de la fête, qui en est le jour le plus solennel, Jésus debout, dit à haute voix : « Si quelqu’un a soif, qu’il vienne à moi, et qu’il boive. Celui qui croit en moi, de son sein, comme dit l’Écriture, couleront des fleuves d’eau vive. »"
+  },
+  {
+    "id": "careme3_4",
+    "nom": "Convertissez-vous et croyez",
+    "type": "Carême (3/6) · L’Eau vive",
+    "numero": 4,
+    "fruit": "La fidélité à l’Évangile",
+    "clausule_et_jesus": "annonçant la Bonne Nouvelle",
+    "auteur": "Marc",
+    "chapitre": 1,
+    "premier_verset": 14,
+    "verset_fin": 15,
+    "traduction": "Crampon 1923",
+    "texte": "Après que Jean eut été mis en prison, Jésus vint en Galilée, prêchant l’Évangile du royaume de Dieu. Il disait : « Le temps est accompli, et le royaume de Dieu est proche ; repentez-vous et croyez à l’Évangile. »"
+  },
+  {
+    "id": "careme3_5",
+    "nom": "La Réconciliation fraternelle",
+    "type": "Carême (3/6) · L’Eau vive",
+    "numero": 5,
+    "fruit": "La paix avec nos frères",
+    "clausule_et_jesus": "qui nous réconcilie",
+    "auteur": "Matthieu",
+    "chapitre": 5,
+    "premier_verset": 23,
+    "verset_fin": 24,
+    "traduction": "Crampon 1923",
+    "texte": "Si donc, lorsque tu présentes ton offrande à l’autel, tu te souviens que ton frère a quelque chose contre toi, laisse là ton offrande devant l’autel, et va d’abord te réconcilier avec ton frère ; puis viens présenter ton offrande."
+  }
+]

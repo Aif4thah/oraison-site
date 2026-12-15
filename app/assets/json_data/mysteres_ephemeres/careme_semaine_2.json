@@ -1,0 +1,140 @@
+[
+  {
+    "id": "careme2_1",
+    "nom_serie": "Carême (2/6) · La Lumière",
+    "temps_liturgique": "Temps du Carême",
+    "periode": {
+      "debut": "02-20",
+      "fin": "02-28"
+    },
+    "commands": [
+      {
+        "op": "moveTo",
+        "x": 0.14,
+        "y": 0.82
+      },
+      {
+        "op": "lineTo",
+        "x": 0.5,
+        "y": 0.36
+      },
+      {
+        "op": "lineTo",
+        "x": 0.86,
+        "y": 0.82
+      },
+      {
+        "op": "stroke"
+      },
+      {
+        "op": "circle",
+        "cx": 0.5,
+        "cy": 0.24,
+        "r": 0.08,
+        "trait": "fin"
+      },
+      {
+        "op": "moveTo",
+        "x": 0.5,
+        "y": 0.1
+      },
+      {
+        "op": "lineTo",
+        "x": 0.5,
+        "y": 0.14
+      },
+      {
+        "op": "moveTo",
+        "x": 0.34,
+        "y": 0.2
+      },
+      {
+        "op": "lineTo",
+        "x": 0.39,
+        "y": 0.22
+      },
+      {
+        "op": "moveTo",
+        "x": 0.66,
+        "y": 0.2
+      },
+      {
+        "op": "lineTo",
+        "x": 0.61,
+        "y": 0.22
+      },
+      {
+        "op": "stroke",
+        "trait": "fin"
+      }
+    ],
+    "nom": "La Transfiguration sur la montagne",
+    "type": "Carême (2/6) · La Lumière",
+    "numero": 1,
+    "fruit": "La contemplation du visage du Christ",
+    "clausule_et_jesus": "transfiguré sur la montagne",
+    "auteur": "Matthieu",
+    "chapitre": 17,
+    "premier_verset": 1,
+    "verset_fin": 2,
+    "traduction": "Crampon 1923",
+    "texte": "Six jours après, Jésus prit avec lui Pierre, Jacques et Jean son frère, et les conduisit à l’écart sur une haute montagne. Et il fut transfiguré devant eux : son visage resplendit comme le soleil, et ses vêtements devinrent blancs comme la lumière.",
+    "categorie": "liturgique"
+  },
+  {
+    "id": "careme2_2",
+    "nom": "La Voix du Père : Écoutez-le",
+    "type": "Carême (2/6) · La Lumière",
+    "numero": 2,
+    "fruit": "L’écoute docile de la Parole",
+    "clausule_et_jesus": "Fils bien-aimé du Père",
+    "auteur": "Luc",
+    "chapitre": 9,
+    "premier_verset": 34,
+    "verset_fin": 35,
+    "traduction": "Crampon 1923",
+    "texte": "Comme il parlait ainsi, une nuée vint les couvrir de son ombre et les disciples furent saisis de frayeur tandis qu’ils entraient dans la nuée. Et de la nuée sortit une voix qui disait : « Celui-ci est mon Fils bien-aimé, écoutez-le. »"
+  },
+  {
+    "id": "careme2_3",
+    "nom": "Jésus seul devant nos yeux",
+    "type": "Carême (2/6) · La Lumière",
+    "numero": 3,
+    "fruit": "La paix dans le dépouillement",
+    "clausule_et_jesus": "qui nous relève sans crainte",
+    "auteur": "Matthieu",
+    "chapitre": 17,
+    "premier_verset": 6,
+    "verset_fin": 8,
+    "traduction": "Crampon 1923",
+    "texte": "En entendant cette voix, les disciples tombèrent la face contre terre, et furent saisis d’une grande frayeur. Mais Jésus, s’approchant, les toucha et leur dit : « Levez-vous, ne craignez point. » Alors, levant les yeux, ils ne virent plus que Jésus seul."
+  },
+  {
+    "id": "careme2_4",
+    "nom": "L’Aumône dans le secret",
+    "type": "Carême (2/6) · La Lumière",
+    "numero": 4,
+    "fruit": "La charité discrète",
+    "clausule_et_jesus": "qui enseigne la charité dans le secret",
+    "auteur": "Matthieu",
+    "chapitre": 6,
+    "premier_verset": 3,
+    "verset_fin": 4,
+    "traduction": "Crampon 1923",
+    "texte": "Pour toi, quand tu fais l’aumône, que ta main gauche ne sache pas ce que fait ta main droite, afin que ton aumône soit dans le secret ; et ton Père, qui voit dans le secret, te le rendra."
+  },
+  {
+    "id": "careme2_5",
+    "nom": "Chercher d’abord le Royaume",
+    "type": "Carême (2/6) · La Lumière",
+    "numero": 5,
+    "fruit": "La confiance en la Providence",
+    "clausule_et_jesus": "notre unique trésor",
+    "auteur": "Matthieu",
+    "chapitre": 6,
+    "premier_verset": 31,
+    "verset_fin": 33,
+    "traduction": "Crampon 1923",
+    "texte": "Ne vous mettez donc point en peine, disant : « Que mangerons-nous, ou que boirons-nous, ou de quoi nous vêtirons-nous ? » Car ce sont les Gentils qui recherchent toutes ces choses, et votre Père céleste sait que vous en avez besoin. Cherchez premièrement le royaume de Dieu et sa justice, et tout cela vous sera donné par-dessus."
+  }
+]
