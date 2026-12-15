@@ -81810,7 +81810,7 @@ r=A.ih(a)
 q=A.hD(a)
 p=A.a0p(a)
 o=A.hC(a)
-n=A.c([new A.a0(B.T8,"Les 36 s\xe9ries toute l\u2019ann\xe9e \u2014 m\xe9ditez l\u2019Avent, le Car\xeame, P\xe2ques, les f\xeates mariales et les saints librement hors calendrier."),new A.a0(B.vi,"Traductions bibliques & Catena Aurea \u2014 parcourez d\u2019un geste (via les chevrons \u2039 \u203a) Crampon 1923, Sacy (XVIIe s.), Glaire & Vigouroux (1871\u20131905), la Catena Aurea de saint Thomas d\u2019Aquin (versets et voix des P\xe8res, trad. P\xe9ronne) et Segond 1910."),new A.a0(B.T5,"Soutenir le projet \u2014 votre geste finance le d\xe9veloppement d\u2019Oraison et pr\xe9serve un chapelet gratuit et sans publicit\xe9 pour tous.")],t.VU)
+n=A.c([new A.a0(B.T8,"Les 42 s\xe9ries toute l\u2019ann\xe9e \u2014 m\xe9ditez l\u2019Avent, le Car\xeame, P\xe2ques, les f\xeates mariales et les saints librement hors calendrier."),new A.a0(B.vi,"Traductions bibliques & Catena Aurea \u2014 parcourez d\u2019un geste (via les chevrons \u2039 \u203a) Crampon 1923, Sacy (XVIIe s.), Glaire & Vigouroux (1871\u20131905), la Catena Aurea de saint Thomas d\u2019Aquin (versets et voix des P\xe8res, trad. P\xe9ronne) et Segond 1910."),new A.a0(B.T5,"Soutenir le projet \u2014 votre geste finance le d\xe9veloppement d\u2019Oraison et pr\xe9serve un chapelet gratuit et sans publicit\xe9 pour tous.")],t.VU)
 return new A.fh($.ds().c,new A.alq(this,m,s,r,p,n,q,o),null,null,t.TV)}}
 A.aly.prototype={
 $1(a){var s=this.a
