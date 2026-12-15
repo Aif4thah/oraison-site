@@ -10,6 +10,8 @@ desktop.ini
 .env
 .env.*
 
-# Traductions bibliques accessibles uniquement en Accès bienfaiteur (Android uniquement) :
-# cet accès n'existe pas en PWA, ces fichiers ne doivent pas être versionnés sur oraison-site
-app/assets/json_data/traductions/
+# Traductions bibliques réservées à l'Accès bienfaiteur (Android uniquement) :
+# seule la traduction offerte temporairement après un partage (sacy/) est publiée
+# sur la PWA ; les autres dossiers restent exclus d'oraison-site.
+app/assets/json_data/traductions/*
+!app/assets/json_data/traductions/sacy/
