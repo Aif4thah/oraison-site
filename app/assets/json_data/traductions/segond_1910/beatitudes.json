@@ -1,0 +1,51 @@
+{
+  "traduction": "Louis Segond 1910",
+  "versets": {
+    "beatitude_1": {
+      "texte": "Heureux les pauvres en esprit, car le royaume des cieux est à eux !"
+    },
+    "beatitude_2": {
+      "texte": "Heureux les débonnaires, car ils hériteront la terre !",
+      "premier_verset": 5,
+      "verset_fin": 5
+    },
+    "beatitude_3": {
+      "texte": "Heureux les affligés, car ils seront consolés !",
+      "premier_verset": 4,
+      "verset_fin": 4
+    },
+    "beatitude_4": {
+      "texte": "Heureux ceux qui ont faim et soif de la justice, car ils seront rassasiés !"
+    },
+    "beatitude_5": {
+      "texte": "Heureux les miséricordieux, car ils obtiendront miséricorde !"
+    },
+    "beatitude_6": {
+      "texte": "Heureux ceux qui ont le cœur pur, car ils verront Dieu !"
+    },
+    "beatitude_7": {
+      "texte": "Heureux ceux qui procurent la paix, car ils seront appelés fils de Dieu !"
+    },
+    "beatitude_8": {
+      "texte": "Heureux ceux qui sont persécutés pour la justice, car le royaume des cieux est à eux !"
+    },
+    "beatitude_8b": {
+      "texte": "Heureux serez-vous, lorsqu’on vous outragera, qu’on vous persécutera et qu’on dira faussement de vous toute sorte de mal, à cause de moi. Réjouissez-vous et soyez dans l’allégresse, parce que votre récompense sera grande dans les cieux ; car c’est ainsi qu’on a persécuté les prophètes qui ont été avant vous."
+    },
+    "beatitude_9": {
+      "texte": "Alors Jésus, levant les yeux sur ses disciples, dit : Heureux vous qui êtes pauvres, car le royaume de Dieu est à vous !"
+    },
+    "beatitude_10": {
+      "texte": "Heureux vous qui avez faim maintenant, car vous serez rassasiés !"
+    },
+    "beatitude_11": {
+      "texte": "Heureux vous qui pleurez maintenant, car vous serez dans la joie !"
+    },
+    "beatitude_12": {
+      "texte": "Heureux serez-vous, lorsque les hommes vous haïront, lorsqu’on vous chassera, vous outragera, et qu’on rejettera votre nom comme infâme, à cause du Fils de l’homme !"
+    },
+    "beatitude_12b": {
+      "texte": "Réjouissez-vous en ce jour-là et tressaillez d’allégresse, parce que votre récompense sera grande dans le ciel ; car c’est ainsi que leurs pères traitaient les prophètes."
+    }
+  }
+}
