@@ -180,6 +180,26 @@
     "texte": "Sancte Michael Archangele, defende nos in proelio; contra nequitiam et insidias diaboli esto praesidium.\nImperet illi Deus, supplices deprecamur: tuque, Princeps militiae caelestis, Satanam aliosque spiritus malignos, qui ad perditionem animarum pervagantur in mundo, divina virtute in infernum detrude. Amen."
   },
   {
+    "id": "saint_joseph_fr",
+    "code": "saint_joseph",
+    "nom": "Prière à saint Joseph",
+    "langue": "Français",
+    "code_langue": "fr",
+    "categorie": "fin_dizaine",
+    "traduction": "Traduction traditionnelle (Léon XIII, 1889)",
+    "texte": "Nous recourons à vous dans notre tribulation, bienheureux Joseph, et, après avoir imploré le secours de votre très sainte Épouse, nous sollicitons aussi avec confiance votre patronage.\nPar l'affection qui vous a uni à la Vierge Immaculée, Mère de Dieu ; par l'amour paternel dont vous avez entouré l'Enfant Jésus, nous vous supplions de regarder avec bonté l'héritage que Jésus-Christ a acquis de son sang, et de nous assister de votre puissance et de votre secours dans nos besoins.\nProtégez, ô très sage gardien de la divine Famille, la race élue de Jésus-Christ ; préservez-nous, ô Père très aimant, de toute souillure d'erreur et de corruption ; soyez-nous propice et assistez-nous, du haut du ciel, ô notre très puissant libérateur, dans le combat que nous livrons à la puissance des ténèbres ; et de même que vous avez arraché autrefois l'Enfant Jésus au péril de la mort, défendez aujourd'hui la sainte Église de Dieu des embûches de l'ennemi et de toute adversité.\nCouvrez-nous tous de votre perpétuel patronage, afin que, soutenus par la puissance de votre exemple et de votre secours, nous puissions vivre saintement, pieusement mourir et obtenir la béatitude éternelle du ciel. Amen."
+  },
+  {
+    "id": "saint_joseph_la",
+    "code": "saint_joseph",
+    "nom": "Oratio ad Sanctum Ioseph",
+    "langue": "Latin",
+    "code_langue": "la",
+    "categorie": "fin_dizaine",
+    "traduction": "Léon XIII (1889, Quamquam pluries / Raccolta)",
+    "texte": "Ad te, beate Ioseph, in tribulatione nostra confugimus, atque, implorato Sponsae tuae sanctissimae auxilio, patrocinium quoque tuum fidenter exposcimus.\nPer eam, quaesumus, quae te cum immaculata Virgine Dei Genitrice coniunxit, caritatem, perque paternum, quo Puerum Iesum amplexus es, amorem, supplices deprecamur, ut ad hereditatem, quam Iesus Christus acquisivit Sanguine suo, benignus respicias, ac necessitatibus nostris tua virtute et ope succurras.\nTuere, o Custos providentissime divinae Familiae, Iesu Christi subolem electam; prohibe a nobis, amantissime Pater, omnem errorum ac corruptelarum luem; propitius nobis, sospitator noster fortissime, in hoc cum potestate tenebrarum certamine e caelo adesto; et sicut olim Puerum Iesum e summo eripuisti vitae discrimine, ita nunc Ecclesiam sanctam Dei ab hostilibus insidiis atque ab omni adversitate defende: nosque singulos perpetuo tege patrocinio, ut, ad tui exemplar et ope tua suffulti, sancte vivere, pie emori, sempiternamque in caelis beatitudinem assequi possimus. Amen."
+  },
+  {
     "id": "sainte_rita_fr",
     "code": "sainte_rita",
     "nom": "Prière à sainte Rita",
