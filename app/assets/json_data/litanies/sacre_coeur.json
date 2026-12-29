@@ -1,0 +1,482 @@
+[
+  {
+    "id": "sacre_coeur_01",
+    "numero": 1,
+    "categorie": "kyrie",
+    "fr_invocation": "Seigneur, ayez pitié de nous.",
+    "fr_repons": "",
+    "la_invocation": "Kyrie, eleison.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_02",
+    "numero": 2,
+    "categorie": "kyrie",
+    "fr_invocation": "Jésus-Christ, ayez pitié de nous.",
+    "fr_repons": "",
+    "la_invocation": "Christe, eleison.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_03",
+    "numero": 3,
+    "categorie": "kyrie",
+    "fr_invocation": "Seigneur, ayez pitié de nous.",
+    "fr_repons": "",
+    "la_invocation": "Kyrie, eleison.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_04",
+    "numero": 4,
+    "categorie": "kyrie",
+    "fr_invocation": "Jésus-Christ, écoutez-nous.",
+    "fr_repons": "",
+    "la_invocation": "Christe, audi nos.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_05",
+    "numero": 5,
+    "categorie": "kyrie",
+    "fr_invocation": "Jésus-Christ, exaucez-nous.",
+    "fr_repons": "",
+    "la_invocation": "Christe, exaudi nos.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_06",
+    "numero": 6,
+    "categorie": "trinite",
+    "fr_invocation": "Père céleste, qui êtes Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Pater de caelis, Deus,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_07",
+    "numero": 7,
+    "categorie": "trinite",
+    "fr_invocation": "Fils, Rédempteur du monde, qui êtes Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Fili, Redemptor mundi, Deus,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_08",
+    "numero": 8,
+    "categorie": "trinite",
+    "fr_invocation": "Esprit-Saint, qui êtes Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Spiritus Sancte, Deus,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_09",
+    "numero": 9,
+    "categorie": "trinite",
+    "fr_invocation": "Trinité sainte, qui êtes un seul Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Sancta Trinitas, unus Deus,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_10",
+    "numero": 10,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, Fils du Père éternel,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, Filii Patris aeterni,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_11",
+    "numero": 11,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, formé par le Saint-Esprit dans le sein de la Vierge Mère,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, in sinu Virginis Matris a Spiritu Sancto formatum,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_12",
+    "numero": 12,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, uni substantiellement au Verbe de Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, Verbo Dei substantialiter unitum,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_13",
+    "numero": 13,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, d'une majesté infinie,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, maiestatis infinitae,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_14",
+    "numero": 14,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, temple saint de Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, templum Dei sanctum,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_15",
+    "numero": 15,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, tabernacle du Très-Haut,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, tabernaculum Altissimi,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_16",
+    "numero": 16,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, maison de Dieu et porte du ciel,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, domus Dei et porta caeli,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_17",
+    "numero": 17,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, fournaise ardente de charité,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, fornax ardens caritatis,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_18",
+    "numero": 18,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, sanctuaire de la justice et de l'amour,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, iustitiae et amoris receptaculum,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_19",
+    "numero": 19,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, plein de bonté et d'amour,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, bonitate et amore plenum,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_20",
+    "numero": 20,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, abîme de toutes les vertus,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, virtutum omnium abyssus,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_21",
+    "numero": 21,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, très digne de toute louange,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, omni laude dignissimum,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_22",
+    "numero": 22,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, roi et centre de tous les cœurs,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, rex et centrum omnium cordium,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_23",
+    "numero": 23,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, en qui sont tous les trésors de la sagesse et de la science,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, in quo sunt omnes thesauri sapientiae et scientiae,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_24",
+    "numero": 24,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, en qui habite toute la plénitude de la divinité,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, in quo habitat omnis plenitudo divinitatis,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_25",
+    "numero": 25,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, en qui le Père a mis toutes ses complaisances,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, in quo Pater sibi bene complacuit,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_26",
+    "numero": 26,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, de la plénitude duquel nous avons tous reçu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, de cuius plenitudine omnes nos accepimus,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_27",
+    "numero": 27,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, désir des collines éternelles,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, desiderium collium aeternorum,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_28",
+    "numero": 28,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, patient et d'une grande miséricorde,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, patiens et multae misericordiae,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_29",
+    "numero": 29,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, libéral envers tous ceux qui vous invoquent,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, dives in omnes qui invocant te,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_30",
+    "numero": 30,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, source de vie et de sainteté,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, fons vitae et sanctitatis,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_31",
+    "numero": 31,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, propitiation pour nos péchés,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, propitiatio pro peccatis nostris,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_32",
+    "numero": 32,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, rassasié d'opprobres,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, saturatum opprobriis,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_33",
+    "numero": 33,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, broyé à cause de nos crimes,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, attritum propter scelera nostra,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_34",
+    "numero": 34,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, rendu obéissant jusqu'à la mort,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, usque ad mortem oboediens factum,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_35",
+    "numero": 35,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, percé par la lance,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, lancea perforatum,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_36",
+    "numero": 36,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, source de toute consolation,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, fons totius consolationis,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_37",
+    "numero": 37,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, notre vie et notre résurrection,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, vita et resurrectio nostra,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_38",
+    "numero": 38,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, notre paix et notre réconciliation,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, pax et reconciliatio nostra,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_39",
+    "numero": 39,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, victime des pécheurs,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, victima peccatorum,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_40",
+    "numero": 40,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, salut de ceux qui espèrent en vous,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, salus in te sperantium,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_41",
+    "numero": 41,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, espérance de ceux qui meurent en vous,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, spes in te morientium,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_42",
+    "numero": 42,
+    "categorie": "sacre_coeur",
+    "fr_invocation": "Cœur de Jésus, délices de tous les saints,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Cor Iesu, deliciae Sanctorum omnium,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_43",
+    "numero": 43,
+    "categorie": "agnus",
+    "fr_invocation": "Agneau de Dieu, qui effacez les péchés du monde,",
+    "fr_repons": "pardonnez-nous, Seigneur.",
+    "la_invocation": "Agnus Dei, qui tollis peccata mundi,",
+    "la_repons": "parce nobis, Domine.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_44",
+    "numero": 44,
+    "categorie": "agnus",
+    "fr_invocation": "Agneau de Dieu, qui effacez les péchés du monde,",
+    "fr_repons": "exaucez-nous, Seigneur.",
+    "la_invocation": "Agnus Dei, qui tollis peccata mundi,",
+    "la_repons": "exaudi nos, Domine.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_45",
+    "numero": 45,
+    "categorie": "agnus",
+    "fr_invocation": "Agneau de Dieu, qui effacez les péchés du monde,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Agnus Dei, qui tollis peccata mundi,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_46",
+    "numero": 46,
+    "categorie": "verset",
+    "fr_invocation": "℣. Jésus, doux et humble de Cœur.",
+    "fr_repons": "",
+    "la_invocation": "℣. Iesu, mitis et humilis Corde.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_47",
+    "numero": 47,
+    "categorie": "verset",
+    "fr_invocation": "℟.",
+    "fr_repons": "Rendez notre cœur semblable au vôtre.",
+    "la_invocation": "℟.",
+    "la_repons": "Fac cor nostrum secundum Cor tuum.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  },
+  {
+    "id": "sacre_coeur_48",
+    "numero": 48,
+    "categorie": "oraison",
+    "fr_invocation": "Prions.",
+    "fr_repons": "Dieu tout-puissant et éternel, regardez le Cœur de votre Fils bien-aimé, ainsi que les louanges et les satisfactions qu'il vous a rendues au nom des pécheurs ; laissez-vous apaiser et accordez le pardon à ceux qui implorent votre miséricorde, au nom de ce même Jésus-Christ votre Fils, qui vit et règne avec vous dans l'unité du Saint-Esprit, Dieu, dans tous les siècles des siècles. Amen.",
+    "la_invocation": "Oremus.",
+    "la_repons": "Omnipotens sempiterne Deus, respice in Cor dilectissimi Filii tui, et in laudes et satisfactiones quas in nomine peccatorum tibi persolvit, iisque misericordiam tuam petentibus, tu veniam placatus concede in nomine eiusdem Filii tui Iesu Christi: qui tecum vivit et regnat in unitate Spiritus Sancti Deus, per omnia saecula saeculorum. Amen.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1899, domaine public)"
+  }
+]

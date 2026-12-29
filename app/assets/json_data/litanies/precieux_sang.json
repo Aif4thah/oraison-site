@@ -1,0 +1,392 @@
+[
+  {
+    "id": "precieux_sang_01",
+    "numero": 1,
+    "categorie": "kyrie",
+    "fr_invocation": "Seigneur, ayez pitié de nous.",
+    "fr_repons": "",
+    "la_invocation": "Kyrie, eleison.",
+    "la_repons": "",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_02",
+    "numero": 2,
+    "categorie": "kyrie",
+    "fr_invocation": "Jésus-Christ, ayez pitié de nous.",
+    "fr_repons": "",
+    "la_invocation": "Christe, eleison.",
+    "la_repons": "",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_03",
+    "numero": 3,
+    "categorie": "kyrie",
+    "fr_invocation": "Seigneur, ayez pitié de nous.",
+    "fr_repons": "",
+    "la_invocation": "Kyrie, eleison.",
+    "la_repons": "",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_04",
+    "numero": 4,
+    "categorie": "kyrie",
+    "fr_invocation": "Jésus-Christ, écoutez-nous.",
+    "fr_repons": "",
+    "la_invocation": "Christe, audi nos.",
+    "la_repons": "",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_05",
+    "numero": 5,
+    "categorie": "kyrie",
+    "fr_invocation": "Jésus-Christ, exaucez-nous.",
+    "fr_repons": "",
+    "la_invocation": "Christe, exaudi nos.",
+    "la_repons": "",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_06",
+    "numero": 6,
+    "categorie": "trinite",
+    "fr_invocation": "Père céleste, qui êtes Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Pater de caelis, Deus,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_07",
+    "numero": 7,
+    "categorie": "trinite",
+    "fr_invocation": "Fils, Rédempteur du monde, qui êtes Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Fili, Redemptor mundi, Deus,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_08",
+    "numero": 8,
+    "categorie": "trinite",
+    "fr_invocation": "Esprit-Saint, qui êtes Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Spiritus Sancte, Deus,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_09",
+    "numero": 9,
+    "categorie": "trinite",
+    "fr_invocation": "Trinité sainte, qui êtes un seul Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Sancta Trinitas, unus Deus,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_10",
+    "numero": 10,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, Fils unique du Père éternel,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, Unigeniti Patris aeterni,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_11",
+    "numero": 11,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, Verbe de Dieu incarné,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, Verbi Dei incarnati,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_12",
+    "numero": 12,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, de l'Alliance nouvelle et éternelle,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, Novi et Aeterni Testamenti,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_13",
+    "numero": 13,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, coulant jusqu'à terre dans l'agonie,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, in agonia decurrens in terram,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_14",
+    "numero": 14,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, répandu dans la flagellation,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, in flagellatione profluens,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_15",
+    "numero": 15,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, jaillissant au couronnement d'épines,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, in coronatione spinarum emanans,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_16",
+    "numero": 16,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, versé sur la Croix,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, in Cruce effusus,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_17",
+    "numero": 17,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, prix de notre salut,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, pretium nostrae salutis,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_18",
+    "numero": 18,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, sans lequel il n'y a point de rémission,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, sine quo non fit remissio,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_19",
+    "numero": 19,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, breuvage et bain des âmes dans l'Eucharistie,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, in Eucharistia potus et lavacrum animarum,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_20",
+    "numero": 20,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, fleuve de miséricorde,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, flumen misericordiae,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_21",
+    "numero": 21,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, vainqueur des démons,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, victor daemonum,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_22",
+    "numero": 22,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, force des martyrs,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, fortitudo martyrum,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_23",
+    "numero": 23,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, vertu des confesseurs,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, virtus confessorum,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_24",
+    "numero": 24,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, qui faites germer les vierges,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, germinans virgines,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_25",
+    "numero": 25,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, fermeté de ceux qui sont dans le péril,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, robur periclitantium,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_26",
+    "numero": 26,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, soulagement de ceux qui peinent,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, levamen laborantium,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_27",
+    "numero": 27,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, consolation dans les larmes,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, in fletu solatium,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_28",
+    "numero": 28,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, espérance des pénitents,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, spes paenitentium,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_29",
+    "numero": 29,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, réconfort des mourants,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, solamen morientium,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_30",
+    "numero": 30,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, paix et douceur des cœurs,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, pax et dulcedo cordium,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_31",
+    "numero": 31,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, gage de vie éternelle,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, pignus vitae aeternae,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_32",
+    "numero": 32,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, qui délivrez les âmes de l'abîme du purgatoire,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, animas liberans de lacu Purgatorii,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_33",
+    "numero": 33,
+    "categorie": "precieux_sang",
+    "fr_invocation": "Sang du Christ, très digne de toute gloire et de tout honneur,",
+    "fr_repons": "sauvez-nous.",
+    "la_invocation": "Sanguis Christi, omni gloria et honore dignissimus,",
+    "la_repons": "salva nos.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_34",
+    "numero": 34,
+    "categorie": "agnus",
+    "fr_invocation": "Agneau de Dieu, qui effacez les péchés du monde,",
+    "fr_repons": "pardonnez-nous, Seigneur.",
+    "la_invocation": "Agnus Dei, qui tollis peccata mundi,",
+    "la_repons": "parce nobis, Domine.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_35",
+    "numero": 35,
+    "categorie": "agnus",
+    "fr_invocation": "Agneau de Dieu, qui effacez les péchés du monde,",
+    "fr_repons": "exaucez-nous, Seigneur.",
+    "la_invocation": "Agnus Dei, qui tollis peccata mundi,",
+    "la_repons": "exaudi nos, Domine.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_36",
+    "numero": 36,
+    "categorie": "agnus",
+    "fr_invocation": "Agneau de Dieu, qui effacez les péchés du monde,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Agnus Dei, qui tollis peccata mundi,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_37",
+    "numero": 37,
+    "categorie": "verset",
+    "fr_invocation": "℣. Vous nous avez rachetés, Seigneur, dans votre Sang.",
+    "fr_repons": "",
+    "la_invocation": "℣. Redemisti nos, Domine, in Sanguine tuo.",
+    "la_repons": "",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_38",
+    "numero": 38,
+    "categorie": "verset",
+    "fr_invocation": "℟.",
+    "fr_repons": "Et vous avez fait de nous un royaume pour notre Dieu.",
+    "la_invocation": "℟.",
+    "la_repons": "Et fecisti nos Deo nostro regnum.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  },
+  {
+    "id": "precieux_sang_39",
+    "numero": 39,
+    "categorie": "oraison",
+    "fr_invocation": "Prions.",
+    "fr_repons": "Dieu tout-puissant et éternel, qui avez établi votre Fils unique Rédempteur du monde et avez voulu être apaisé par son Sang, accordez-nous, nous vous en supplions, de vénérer ainsi le prix de notre salut et d'être défendus par sa vertu contre les maux de la vie présente sur la terre, afin que nous jouissions de son fruit éternel dans le ciel. Par le même Christ notre Seigneur. Amen.",
+    "la_invocation": "Oremus.",
+    "la_repons": "Omnipotens sempiterne Deus, qui unigenitum Filium tuum mundi Redemptorem constituisti, ac eius sanguine placari voluisti: concede, quaesumus, salutis nostrae pretium ita venerari, atque a praesentis vitae malis eius virtute defendi in terris, ut fructu perpetuo laetemur in caelis. Per eundem Christum Dominum nostrum. Amen.",
+    "traduction": "Traduction littérale du Rituel romain (décret du 24 février 1960)"
+  }
+]

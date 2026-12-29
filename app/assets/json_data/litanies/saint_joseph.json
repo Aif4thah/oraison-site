@@ -1,0 +1,482 @@
+[
+  {
+    "id": "saint_joseph_01",
+    "numero": 1,
+    "categorie": "kyrie",
+    "fr_invocation": "Seigneur, ayez pitié de nous.",
+    "fr_repons": "",
+    "la_invocation": "Kyrie, eleison.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_02",
+    "numero": 2,
+    "categorie": "kyrie",
+    "fr_invocation": "Jésus-Christ, ayez pitié de nous.",
+    "fr_repons": "",
+    "la_invocation": "Christe, eleison.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_03",
+    "numero": 3,
+    "categorie": "kyrie",
+    "fr_invocation": "Seigneur, ayez pitié de nous.",
+    "fr_repons": "",
+    "la_invocation": "Kyrie, eleison.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_04",
+    "numero": 4,
+    "categorie": "kyrie",
+    "fr_invocation": "Jésus-Christ, écoutez-nous.",
+    "fr_repons": "",
+    "la_invocation": "Christe, audi nos.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_05",
+    "numero": 5,
+    "categorie": "kyrie",
+    "fr_invocation": "Jésus-Christ, exaucez-nous.",
+    "fr_repons": "",
+    "la_invocation": "Christe, exaudi nos.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_06",
+    "numero": 6,
+    "categorie": "trinite",
+    "fr_invocation": "Père céleste, qui êtes Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Pater de caelis, Deus,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_07",
+    "numero": 7,
+    "categorie": "trinite",
+    "fr_invocation": "Fils, Rédempteur du monde, qui êtes Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Fili, Redemptor mundi, Deus,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_08",
+    "numero": 8,
+    "categorie": "trinite",
+    "fr_invocation": "Esprit-Saint, qui êtes Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Spiritus Sancte, Deus,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_09",
+    "numero": 9,
+    "categorie": "trinite",
+    "fr_invocation": "Trinité sainte, qui êtes un seul Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Sancta Trinitas, unus Deus,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_10",
+    "numero": 10,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Sainte Marie,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancta Maria,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_11",
+    "numero": 11,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Saint Joseph,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancte Ioseph,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_12",
+    "numero": 12,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Illustre descendant de David,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Proles David inclita,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_13",
+    "numero": 13,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Lumière des Patriarches,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Lumen Patriarcharum,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_14",
+    "numero": 14,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Époux de la Mère de Dieu,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Dei Genetricis Sponse,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_15",
+    "numero": 15,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Gardien du Rédempteur,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Custos Redemptoris,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Décret romain du 1er mai 2021 / Traduction littérale du Rituel romain"
+  },
+  {
+    "id": "saint_joseph_16",
+    "numero": 16,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Chaste gardien de la Vierge,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Custos pudice Virginis,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_17",
+    "numero": 17,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Nourricier du Fils de Dieu,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Filii Dei nutricie,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_18",
+    "numero": 18,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Zélé défenseur du Christ,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Christi defensor sedule,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_19",
+    "numero": 19,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Serviteur du Christ,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Serve Christi,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Décret romain du 1er mai 2021 / Traduction littérale du Rituel romain"
+  },
+  {
+    "id": "saint_joseph_20",
+    "numero": 20,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Ministre du salut,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Minister salutis,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Décret romain du 1er mai 2021 / Traduction littérale du Rituel romain"
+  },
+  {
+    "id": "saint_joseph_21",
+    "numero": 21,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Chef de la Sainte Famille,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Almae Familiae praeses,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_22",
+    "numero": 22,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Joseph très juste,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Ioseph iustissime,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_23",
+    "numero": 23,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Joseph très chaste,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Ioseph castissime,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_24",
+    "numero": 24,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Joseph très prudent,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Ioseph prudentissime,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_25",
+    "numero": 25,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Joseph très courageux,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Ioseph fortissime,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_26",
+    "numero": 26,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Joseph très obéissant,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Ioseph oboedientissime,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_27",
+    "numero": 27,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Joseph très fidèle,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Ioseph fidelissime,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_28",
+    "numero": 28,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Miroir de patience,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Speculum patientiae,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_29",
+    "numero": 29,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Ami de la pauvreté,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Amator paupertatis,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_30",
+    "numero": 30,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Modèle des travailleurs,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Exemplar opificum,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_31",
+    "numero": 31,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Gloire de la vie de famille,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Domesticae vitae decus,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_32",
+    "numero": 32,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Gardien des vierges,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Custos virginum,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_33",
+    "numero": 33,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Soutien des familles,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Familiarum columen,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_34",
+    "numero": 34,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Soutien dans les difficultés,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Fulcimen in difficultatibus,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Décret romain du 1er mai 2021 / Traduction littérale du Rituel romain"
+  },
+  {
+    "id": "saint_joseph_35",
+    "numero": 35,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Consolation des malheureux,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Solacium miserorum,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_36",
+    "numero": 36,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Espérance des malades,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Spes aegrotantium,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_37",
+    "numero": 37,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Patron des exilés,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Patrone exsulum,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Décret romain du 1er mai 2021 / Traduction littérale du Rituel romain"
+  },
+  {
+    "id": "saint_joseph_38",
+    "numero": 38,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Patron des affligés,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Patrone afflictorum,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Décret romain du 1er mai 2021 / Traduction littérale du Rituel romain"
+  },
+  {
+    "id": "saint_joseph_39",
+    "numero": 39,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Patron des pauvres,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Patrone pauperum,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Décret romain du 1er mai 2021 / Traduction littérale du Rituel romain"
+  },
+  {
+    "id": "saint_joseph_40",
+    "numero": 40,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Patron des mourants,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Patrone morientium,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_41",
+    "numero": 41,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Terreur des démons,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Terror daemonum,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_42",
+    "numero": 42,
+    "categorie": "saint_joseph",
+    "fr_invocation": "Protecteur de la sainte Église,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Protector sanctae Ecclesiae,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_43",
+    "numero": 43,
+    "categorie": "agnus",
+    "fr_invocation": "Agneau de Dieu, qui effacez les péchés du monde,",
+    "fr_repons": "pardonnez-nous, Seigneur.",
+    "la_invocation": "Agnus Dei, qui tollis peccata mundi,",
+    "la_repons": "parce nobis, Domine.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_44",
+    "numero": 44,
+    "categorie": "agnus",
+    "fr_invocation": "Agneau de Dieu, qui effacez les péchés du monde,",
+    "fr_repons": "exaucez-nous, Seigneur.",
+    "la_invocation": "Agnus Dei, qui tollis peccata mundi,",
+    "la_repons": "exaudi nos, Domine.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_45",
+    "numero": 45,
+    "categorie": "agnus",
+    "fr_invocation": "Agneau de Dieu, qui effacez les péchés du monde,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Agnus Dei, qui tollis peccata mundi,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_46",
+    "numero": 46,
+    "categorie": "verset",
+    "fr_invocation": "℣. Il l'a établi maître de sa maison.",
+    "fr_repons": "",
+    "la_invocation": "℣. Constituit eum dominum domus suae.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_47",
+    "numero": 47,
+    "categorie": "verset",
+    "fr_invocation": "℟.",
+    "fr_repons": "Et prince de tous ses biens.",
+    "la_invocation": "℟.",
+    "la_repons": "Et principem omnis possessionis suae.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  },
+  {
+    "id": "saint_joseph_48",
+    "numero": 48,
+    "categorie": "oraison",
+    "fr_invocation": "Prions.",
+    "fr_repons": "Ô Dieu, qui, par une providence ineffable, avez daigné choisir le bienheureux Joseph pour époux de votre très sainte Mère, accordez-nous, nous vous en supplions, que celui que nous vénérons sur la terre comme protecteur, nous méritions de l'avoir pour intercesseur dans le ciel. Vous qui vivez et régnez dans les siècles des siècles. Amen.",
+    "la_invocation": "Oremus.",
+    "la_repons": "Deus, qui ineffabili providentia beatum Ioseph sanctissimae Genetricis tuae sponsum eligere dignatus es: praesta, quaesumus; ut quem protectorem veneramur in terris, intercessorem habere mereamur in caelis. Qui vivis et regnas in saecula saeculorum. Amen.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1909, domaine public)"
+  }
+]

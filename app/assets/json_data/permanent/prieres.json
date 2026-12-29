@@ -338,5 +338,65 @@
     "categorie": "fin_dizaine",
     "traduction": "Adaptation latine de dévotion",
     "texte": "Sub pondere doloris ad te confugio, sancta Rita, apud Deum tam potens, humili spe gratiae impetrandae.\nLibera cor meum ab angustiis quae illud opprimunt, et redde pacem spiritui meo afflicto.\nTu quam Deus patronam causarum desperatarum elegit, impetra mihi gratiam quam fidenter deposco. Sancta Rita, ora pro nobis et succurre nobis. Amen."
+  },
+  {
+    "id": "requiem_fr",
+    "code": "requiem",
+    "nom": "Prière pour les fidèles défunts (Requiem)",
+    "langue": "Français",
+    "code_langue": "fr",
+    "categorie": "fin_dizaine",
+    "traduction": "Traduction traditionnelle / Missel romain (domaine public)",
+    "texte": "Donnez-leur, Seigneur, le repos éternel, et que la lumière perpétuelle brille sur eux. Qu'ils reposent en paix. Amen.\nÔ Dieu, Créateur et Rédempteur de tous les fidèles, accordez aux âmes de vos serviteurs et de vos servantes la rémission de tous leurs péchés, afin qu'elles obtiennent, par nos pieuses supplications, le pardon qu'elles ont toujours désiré. Vous qui vivez et régnez dans les siècles des siècles. Amen."
+  },
+  {
+    "id": "requiem_la",
+    "code": "requiem",
+    "nom": "Requiem aeternam",
+    "langue": "Latin",
+    "code_langue": "la",
+    "categorie": "fin_dizaine",
+    "traduction": "Missel et Rituel romain",
+    "texte": "Requiem aeternam dona eis, Domine, et lux perpetua luceat eis. Requiescant in pace. Amen.\nFidelium, Deus, omnium conditor et redemptor, animabus famulorum famularumque tuarum remissionem cunctorum tribue peccatorum: ut indulgentiam, quam semper optaverunt, piis supplicationibus consequantur. Qui vivis et regnas in saecula saeculorum. Amen."
+  },
+  {
+    "id": "sacre_coeur_fr",
+    "code": "sacre_coeur",
+    "nom": "Prière au Sacré-Cœur de Jésus",
+    "langue": "Français",
+    "code_langue": "fr",
+    "categorie": "fin_dizaine",
+    "traduction": "Traduction traditionnelle / Missel romain (domaine public)",
+    "texte": "Cœur Sacré de Jésus, j'ai confiance en vous. Jésus, doux et humble de Cœur, rendez notre cœur semblable au vôtre.\nÔ Dieu, qui dans le Cœur de votre Fils, blessé par nos péchés, daignez nous prodiguer avec miséricorde les trésors infinis de votre amour, accordez-nous, nous vous en supplions, qu'en lui offrant le pieux hommage de notre dévotion, nous nous acquittions aussi d'un digne devoir de réparation. Par le même Christ notre Seigneur. Amen."
+  },
+  {
+    "id": "sacre_coeur_la",
+    "code": "sacre_coeur",
+    "nom": "Oratio ad Sacratissimum Cor Iesu",
+    "langue": "Latin",
+    "code_langue": "la",
+    "categorie": "fin_dizaine",
+    "traduction": "Missel romain et Raccolta",
+    "texte": "Cor Iesu sacratissimum, confido in te. Iesu, mitis et humilis corde, fac cor nostrum secundum cor tuum.\nDeus, qui nobis in Corde Filii tui, nostris vulnerato peccatis, infinitos dilectionis thesauros misericorditer largiri dignaris; concede, quaesumus, ut illi devotum pietatis nostrae praestantes obsequium, dignae quoque satisfactionis exhibeamus officium. Per eumdem Christum Dominum nostrum. Amen."
+  },
+  {
+    "id": "saint_nom_fr",
+    "code": "saint_nom",
+    "nom": "Prière au Saint Nom de Jésus",
+    "langue": "Français",
+    "code_langue": "fr",
+    "categorie": "fin_dizaine",
+    "traduction": "Traduction traditionnelle / Missel romain (domaine public)",
+    "texte": "Ô Dieu, qui avez établi votre Fils unique Sauveur du genre humain, et qui avez voulu qu'il fût appelé Jésus, accordez-nous, dans votre miséricorde, que vénérant sur la terre son saint Nom, nous jouissions aussi de sa vue dans le ciel. Par le même Jésus-Christ notre Seigneur. Amen."
+  },
+  {
+    "id": "saint_nom_la",
+    "code": "saint_nom",
+    "nom": "Oratio ad Sanctissimum Nomen Iesu",
+    "langue": "Latin",
+    "code_langue": "la",
+    "categorie": "fin_dizaine",
+    "traduction": "Missel romain",
+    "texte": "Deus, qui unigenitum Filium tuum constituisti humani generis Salvatorem, et Iesum vocari iussisti: concede propitius; ut, cuius sanctum nomen veneramur in terris, eius quoque aspectu perfruamur in caelis. Per eumdem Dominum nostrum Iesum Christum. Amen."
   }
 ]

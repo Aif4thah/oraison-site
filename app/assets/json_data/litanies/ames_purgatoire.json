@@ -1,0 +1,562 @@
+[
+  {
+    "id": "ames_purgatoire_01",
+    "numero": 1,
+    "categorie": "kyrie",
+    "fr_invocation": "Seigneur, ayez pitié de nous.",
+    "fr_repons": "",
+    "la_invocation": "Kyrie, eleison.",
+    "la_repons": "",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_02",
+    "numero": 2,
+    "categorie": "kyrie",
+    "fr_invocation": "Jésus-Christ, ayez pitié de nous.",
+    "fr_repons": "",
+    "la_invocation": "Christe, eleison.",
+    "la_repons": "",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_03",
+    "numero": 3,
+    "categorie": "kyrie",
+    "fr_invocation": "Seigneur, ayez pitié de nous.",
+    "fr_repons": "",
+    "la_invocation": "Kyrie, eleison.",
+    "la_repons": "",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_04",
+    "numero": 4,
+    "categorie": "kyrie",
+    "fr_invocation": "Jésus-Christ, écoutez-nous.",
+    "fr_repons": "",
+    "la_invocation": "Christe, audi nos.",
+    "la_repons": "",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_05",
+    "numero": 5,
+    "categorie": "kyrie",
+    "fr_invocation": "Jésus-Christ, exaucez-nous.",
+    "fr_repons": "",
+    "la_invocation": "Christe, exaudi nos.",
+    "la_repons": "",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_06",
+    "numero": 6,
+    "categorie": "trinite",
+    "fr_invocation": "Père céleste, qui êtes Dieu,",
+    "fr_repons": "ayez pitié des âmes du purgatoire.",
+    "la_invocation": "Pater de caelis, Deus,",
+    "la_repons": "miserere animabus fidelium defunctorum.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_07",
+    "numero": 7,
+    "categorie": "trinite",
+    "fr_invocation": "Fils, Rédempteur du monde, qui êtes Dieu,",
+    "fr_repons": "ayez pitié des âmes du purgatoire.",
+    "la_invocation": "Fili, Redemptor mundi, Deus,",
+    "la_repons": "miserere animabus fidelium defunctorum.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_08",
+    "numero": 8,
+    "categorie": "trinite",
+    "fr_invocation": "Esprit-Saint, qui êtes Dieu,",
+    "fr_repons": "ayez pitié des âmes du purgatoire.",
+    "la_invocation": "Spiritus Sancte, Deus,",
+    "la_repons": "miserere animabus fidelium defunctorum.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_09",
+    "numero": 9,
+    "categorie": "trinite",
+    "fr_invocation": "Trinité sainte, qui êtes un seul Dieu,",
+    "fr_repons": "ayez pitié des âmes du purgatoire.",
+    "la_invocation": "Sancta Trinitas, unus Deus,",
+    "la_repons": "miserere animabus fidelium defunctorum.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_10",
+    "numero": 10,
+    "categorie": "ames_purgatoire",
+    "fr_invocation": "Sainte Marie,",
+    "fr_repons": "priez pour les âmes du purgatoire.",
+    "la_invocation": "Sancta Maria,",
+    "la_repons": "ora pro eis.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_11",
+    "numero": 11,
+    "categorie": "ames_purgatoire",
+    "fr_invocation": "Sainte Mère de Dieu,",
+    "fr_repons": "priez pour les âmes du purgatoire.",
+    "la_invocation": "Sancta Dei Genetrix,",
+    "la_repons": "ora pro eis.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_12",
+    "numero": 12,
+    "categorie": "ames_purgatoire",
+    "fr_invocation": "Sainte Vierge des vierges,",
+    "fr_repons": "priez pour les âmes du purgatoire.",
+    "la_invocation": "Sancta Virgo virginum,",
+    "la_repons": "ora pro eis.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_13",
+    "numero": 13,
+    "categorie": "ames_purgatoire",
+    "fr_invocation": "Saint Michel,",
+    "fr_repons": "priez pour les âmes du purgatoire.",
+    "la_invocation": "Sancte Michael,",
+    "la_repons": "ora pro eis.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_14",
+    "numero": 14,
+    "categorie": "ames_purgatoire",
+    "fr_invocation": "Tous les saints Anges et Archanges,",
+    "fr_repons": "priez pour les âmes du purgatoire.",
+    "la_invocation": "Omnes sancti Angeli et Archangeli,",
+    "la_repons": "orate pro eis.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_15",
+    "numero": 15,
+    "categorie": "ames_purgatoire",
+    "fr_invocation": "Tous les chœurs des Esprits bienheureux,",
+    "fr_repons": "priez pour les âmes du purgatoire.",
+    "la_invocation": "Omnes sancti beatorum Spirituum ordines,",
+    "la_repons": "orate pro eis.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_16",
+    "numero": 16,
+    "categorie": "ames_purgatoire",
+    "fr_invocation": "Saint Jean-Baptiste,",
+    "fr_repons": "priez pour les âmes du purgatoire.",
+    "la_invocation": "Sancte Ioannes Baptista,",
+    "la_repons": "ora pro eis.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_17",
+    "numero": 17,
+    "categorie": "ames_purgatoire",
+    "fr_invocation": "Saint Joseph,",
+    "fr_repons": "priez pour les âmes du purgatoire.",
+    "la_invocation": "Sancte Ioseph,",
+    "la_repons": "ora pro eis.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_18",
+    "numero": 18,
+    "categorie": "ames_purgatoire",
+    "fr_invocation": "Tous les saints Patriarches et Prophètes,",
+    "fr_repons": "priez pour les âmes du purgatoire.",
+    "la_invocation": "Omnes sancti Patriarchae et Prophetae,",
+    "la_repons": "orate pro eis.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_19",
+    "numero": 19,
+    "categorie": "ames_purgatoire",
+    "fr_invocation": "Saints Pierre et Paul,",
+    "fr_repons": "priez pour les âmes du purgatoire.",
+    "la_invocation": "Sancti Petre et Paule,",
+    "la_repons": "orate pro eis.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_20",
+    "numero": 20,
+    "categorie": "ames_purgatoire",
+    "fr_invocation": "Tous les saints Apôtres et Évangélistes,",
+    "fr_repons": "priez pour les âmes du purgatoire.",
+    "la_invocation": "Omnes sancti Apostoli et Evangelistae,",
+    "la_repons": "orate pro eis.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_21",
+    "numero": 21,
+    "categorie": "ames_purgatoire",
+    "fr_invocation": "Tous les saints Martyrs,",
+    "fr_repons": "priez pour les âmes du purgatoire.",
+    "la_invocation": "Omnes sancti Martyres,",
+    "la_repons": "orate pro eis.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_22",
+    "numero": 22,
+    "categorie": "ames_purgatoire",
+    "fr_invocation": "Tous les saints Pontifes et Confesseurs,",
+    "fr_repons": "priez pour les âmes du purgatoire.",
+    "la_invocation": "Omnes sancti Pontifices et Confessores,",
+    "la_repons": "orate pro eis.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_23",
+    "numero": 23,
+    "categorie": "ames_purgatoire",
+    "fr_invocation": "Tous les saints Docteurs,",
+    "fr_repons": "priez pour les âmes du purgatoire.",
+    "la_invocation": "Omnes sancti Doctores,",
+    "la_repons": "orate pro eis.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_24",
+    "numero": 24,
+    "categorie": "ames_purgatoire",
+    "fr_invocation": "Tous les saints Prêtres, Moines et Ermites,",
+    "fr_repons": "priez pour les âmes du purgatoire.",
+    "la_invocation": "Omnes sancti Sacerdotes, Monachi et Eremitae,",
+    "la_repons": "orate pro eis.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_25",
+    "numero": 25,
+    "categorie": "ames_purgatoire",
+    "fr_invocation": "Toutes les saintes Vierges et Veuves,",
+    "fr_repons": "priez pour les âmes du purgatoire.",
+    "la_invocation": "Omnes sanctae Virgines et Viduae,",
+    "la_repons": "orate pro eis.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_26",
+    "numero": 26,
+    "categorie": "ames_purgatoire",
+    "fr_invocation": "Tous les Saints et Saintes de Dieu,",
+    "fr_repons": "priez pour les âmes du purgatoire.",
+    "la_invocation": "Omnes Sancti et Sanctae Dei,",
+    "la_repons": "intercedite pro eis.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_27",
+    "numero": 27,
+    "categorie": "propitius",
+    "fr_invocation": "Soyez-leur propice,",
+    "fr_repons": "pardonnez-leur, Seigneur.",
+    "la_invocation": "Propitius esto,",
+    "la_repons": "parce eis, Domine.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_28",
+    "numero": 28,
+    "categorie": "propitius",
+    "fr_invocation": "Soyez-leur propice,",
+    "fr_repons": "exaucez-nous, Seigneur.",
+    "la_invocation": "Propitius esto,",
+    "la_repons": "exaudi nos, Domine.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_29",
+    "numero": 29,
+    "categorie": "delivrance",
+    "fr_invocation": "De tout mal,",
+    "fr_repons": "délivrez-les, Seigneur.",
+    "la_invocation": "Ab omni malo,",
+    "la_repons": "libera eas, Domine.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_30",
+    "numero": 30,
+    "categorie": "delivrance",
+    "fr_invocation": "De votre colère,",
+    "fr_repons": "délivrez-les, Seigneur.",
+    "la_invocation": "Ab ira tua,",
+    "la_repons": "libera eas, Domine.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_31",
+    "numero": 31,
+    "categorie": "delivrance",
+    "fr_invocation": "De la rigueur de votre justice,",
+    "fr_repons": "délivrez-les, Seigneur.",
+    "la_invocation": "A severitate iustitiae tuae,",
+    "la_repons": "libera eas, Domine.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_32",
+    "numero": 32,
+    "categorie": "delivrance",
+    "fr_invocation": "De leurs peines et de leurs gémissements,",
+    "fr_repons": "délivrez-les, Seigneur.",
+    "la_invocation": "A fletu et gemitu suo,",
+    "la_repons": "libera eas, Domine.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_33",
+    "numero": 33,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre sainte Incarnation,",
+    "fr_repons": "délivrez-les, Seigneur.",
+    "la_invocation": "Per sanctam Incarnationem tuam,",
+    "la_repons": "libera eas, Domine.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_34",
+    "numero": 34,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre sainte Nativité,",
+    "fr_repons": "délivrez-les, Seigneur.",
+    "la_invocation": "Per sanctam Nativitatem tuam,",
+    "la_repons": "libera eas, Domine.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_35",
+    "numero": 35,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre très doux Nom,",
+    "fr_repons": "délivrez-les, Seigneur.",
+    "la_invocation": "Per dulcissimum Nomen tuum,",
+    "la_repons": "libera eas, Domine.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_36",
+    "numero": 36,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre Baptême et votre saint jeûne,",
+    "fr_repons": "délivrez-les, Seigneur.",
+    "la_invocation": "Per Baptismum et sanctum ieiunium tuum,",
+    "la_repons": "libera eas, Domine.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_37",
+    "numero": 37,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre profonde humilité,",
+    "fr_repons": "délivrez-les, Seigneur.",
+    "la_invocation": "Per profundam humilitatem tuam,",
+    "la_repons": "libera eas, Domine.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_38",
+    "numero": 38,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre grande obéissance,",
+    "fr_repons": "délivrez-les, Seigneur.",
+    "la_invocation": "Per magnam oboedientiam tuam,",
+    "la_repons": "libera eas, Domine.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_39",
+    "numero": 39,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre amour infini,",
+    "fr_repons": "délivrez-les, Seigneur.",
+    "la_invocation": "Per infinitam caritatem tuam,",
+    "la_repons": "libera eas, Domine.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_40",
+    "numero": 40,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre agonie et votre Passion,",
+    "fr_repons": "délivrez-les, Seigneur.",
+    "la_invocation": "Per agoniam et passionem tuam,",
+    "la_repons": "libera eas, Domine.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_41",
+    "numero": 41,
+    "categorie": "delivrance",
+    "fr_invocation": "Par vos très saintes plaies,",
+    "fr_repons": "délivrez-les, Seigneur.",
+    "la_invocation": "Per sacratissima vulnera tua,",
+    "la_repons": "libera eas, Domine.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_42",
+    "numero": 42,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre Croix et votre mort,",
+    "fr_repons": "délivrez-les, Seigneur.",
+    "la_invocation": "Per crucem et mortem tuam,",
+    "la_repons": "libera eas, Domine.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_43",
+    "numero": 43,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre glorieuse Résurrection,",
+    "fr_repons": "délivrez-les, Seigneur.",
+    "la_invocation": "Per sanctam Resurrectionem tuam,",
+    "la_repons": "libera eas, Domine.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_44",
+    "numero": 44,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre admirable Ascension et la venue du Saint-Esprit,",
+    "fr_repons": "délivrez-les, Seigneur.",
+    "la_invocation": "Per admirabilem Ascensionem tuam et adventum Spiritus Sancti,",
+    "la_repons": "libera eas, Domine.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_45",
+    "numero": 45,
+    "categorie": "intercessions",
+    "fr_invocation": "Pécheurs que nous sommes,",
+    "fr_repons": "nous vous en prions, écoutez-nous.",
+    "la_invocation": "Peccatores,",
+    "la_repons": "te rogamus, audi nos.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_46",
+    "numero": 46,
+    "categorie": "intercessions",
+    "fr_invocation": "Vous qui avez pardonné à la pécheresse et exaucé le bon larron,",
+    "fr_repons": "nous vous en prions, écoutez-nous.",
+    "la_invocation": "Qui peccatrici pepercisti et latronem exaudisti,",
+    "la_repons": "te rogamus, audi nos.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_47",
+    "numero": 47,
+    "categorie": "intercessions",
+    "fr_invocation": "Daignez délivrer les âmes de nos parents, amis et bienfaiteurs,",
+    "fr_repons": "nous vous en prions, écoutez-nous.",
+    "la_invocation": "Ut animas parentum, propinquorum et benefactorum nostrorum liberes,",
+    "la_repons": "te rogamus, audi nos.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_48",
+    "numero": 48,
+    "categorie": "intercessions",
+    "fr_invocation": "Daignez accorder à tous les fidèles défunts le repos éternel,",
+    "fr_repons": "nous vous en prions, écoutez-nous.",
+    "la_invocation": "Ut omnibus fidelibus defunctis requiem aeternam donare digneris,",
+    "la_repons": "te rogamus, audi nos.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_49",
+    "numero": 49,
+    "categorie": "agnus",
+    "fr_invocation": "Agneau de Dieu, qui effacez les péchés du monde,",
+    "fr_repons": "donnez-leur le repos.",
+    "la_invocation": "Agnus Dei, qui tollis peccata mundi,",
+    "la_repons": "dona eis requiem.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_50",
+    "numero": 50,
+    "categorie": "agnus",
+    "fr_invocation": "Agneau de Dieu, qui effacez les péchés du monde,",
+    "fr_repons": "donnez-leur le repos.",
+    "la_invocation": "Agnus Dei, qui tollis peccata mundi,",
+    "la_repons": "dona eis requiem.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_51",
+    "numero": 51,
+    "categorie": "agnus",
+    "fr_invocation": "Agneau de Dieu, qui effacez les péchés du monde,",
+    "fr_repons": "donnez-leur le repos éternel.",
+    "la_invocation": "Agnus Dei, qui tollis peccata mundi,",
+    "la_repons": "dona eis requiem sempiternam.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_52",
+    "numero": 52,
+    "categorie": "verset",
+    "fr_invocation": "℣. Donnez-leur, Seigneur, le repos éternel.",
+    "fr_repons": "",
+    "la_invocation": "℣. Requiem aeternam dona eis, Domine.",
+    "la_repons": "",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_53",
+    "numero": 53,
+    "categorie": "verset",
+    "fr_invocation": "℟.",
+    "fr_repons": "Et que la lumière perpétuelle brille sur elles.",
+    "la_invocation": "℟.",
+    "la_repons": "Et lux perpetua luceat eis.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_54",
+    "numero": 54,
+    "categorie": "verset",
+    "fr_invocation": "℣. Qu'elles reposent en paix.",
+    "fr_repons": "",
+    "la_invocation": "℣. Requiescant in pace.",
+    "la_repons": "",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_55",
+    "numero": 55,
+    "categorie": "verset",
+    "fr_invocation": "℟.",
+    "fr_repons": "Amen.",
+    "la_invocation": "℟.",
+    "la_repons": "Amen.",
+    "traduction": "Prière traditionnelle de dévotion privée (XIXe s., domaine public)"
+  },
+  {
+    "id": "ames_purgatoire_56",
+    "numero": 56,
+    "categorie": "oraison",
+    "fr_invocation": "Prions.",
+    "fr_repons": "Ô Dieu, Créateur et Rédempteur de tous les fidèles, accordez aux âmes de vos serviteurs et de vos servantes la rémission de tous leurs péchés, afin qu'elles obtiennent, par nos pieuses supplications, le pardon qu'elles ont toujours désiré. Vous qui vivez et régnez dans les siècles des siècles. Amen.",
+    "la_invocation": "Oremus.",
+    "la_repons": "Fidelium, Deus, omnium conditor et redemptor, animabus famulorum famularumque tuarum remissionem cunctorum tribue peccatorum: ut indulgentiam, quam semper optaverunt, piis supplicationibus consequantur. Qui vivis et regnas in saecula saeculorum. Amen.",
+    "traduction": "Oraison du Missel romain (domaine public)"
+  }
+]

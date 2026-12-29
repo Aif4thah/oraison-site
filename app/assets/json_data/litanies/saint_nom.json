@@ -1,0 +1,762 @@
+[
+  {
+    "id": "saint_nom_01",
+    "numero": 1,
+    "categorie": "kyrie",
+    "fr_invocation": "Seigneur, ayez pitié de nous.",
+    "fr_repons": "",
+    "la_invocation": "Kyrie, eleison.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_02",
+    "numero": 2,
+    "categorie": "kyrie",
+    "fr_invocation": "Jésus-Christ, ayez pitié de nous.",
+    "fr_repons": "",
+    "la_invocation": "Christe, eleison.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_03",
+    "numero": 3,
+    "categorie": "kyrie",
+    "fr_invocation": "Seigneur, ayez pitié de nous.",
+    "fr_repons": "",
+    "la_invocation": "Kyrie, eleison.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_04",
+    "numero": 4,
+    "categorie": "kyrie",
+    "fr_invocation": "Jésus, écoutez-nous.",
+    "fr_repons": "",
+    "la_invocation": "Iesu, audi nos.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_05",
+    "numero": 5,
+    "categorie": "kyrie",
+    "fr_invocation": "Jésus, exaucez-nous.",
+    "fr_repons": "",
+    "la_invocation": "Iesu, exaudi nos.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_06",
+    "numero": 6,
+    "categorie": "trinite",
+    "fr_invocation": "Père céleste, qui êtes Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Pater de caelis, Deus,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_07",
+    "numero": 7,
+    "categorie": "trinite",
+    "fr_invocation": "Fils, Rédempteur du monde, qui êtes Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Fili, Redemptor mundi, Deus,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_08",
+    "numero": 8,
+    "categorie": "trinite",
+    "fr_invocation": "Esprit-Saint, qui êtes Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Spiritus Sancte, Deus,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_09",
+    "numero": 9,
+    "categorie": "trinite",
+    "fr_invocation": "Trinité sainte, qui êtes un seul Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Sancta Trinitas, unus Deus,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_10",
+    "numero": 10,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, Fils du Dieu vivant,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, Fili Dei vivi,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_11",
+    "numero": 11,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, splendeur du Père,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, splendor Patris,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_12",
+    "numero": 12,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, pur éclat de la lumière éternelle,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, candor lucis aeternae,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_13",
+    "numero": 13,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, roi de gloire,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, rex gloriae,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_14",
+    "numero": 14,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, soleil de justice,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, sol iustitiae,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_15",
+    "numero": 15,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, fils de la Vierge Marie,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, Fili Mariae Virginis,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_16",
+    "numero": 16,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus aimable,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu amabilis,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_17",
+    "numero": 17,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus admirable,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu admirabilis,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_18",
+    "numero": 18,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, Dieu fort,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, Deus fortis,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_19",
+    "numero": 19,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, Père du siècle à venir,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, pater futuri saeculi,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_20",
+    "numero": 20,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, Ange du grand conseil,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, magni consilii angele,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_21",
+    "numero": 21,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus très puissant,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu potentissime,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_22",
+    "numero": 22,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus très patient,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu patientissime,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_23",
+    "numero": 23,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus très obéissant,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu oboedientissime,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_24",
+    "numero": 24,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, doux et humble de cœur,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, mitis et humilis corde,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_25",
+    "numero": 25,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, qui chérissez la chasteté,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, amator castitatis,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_26",
+    "numero": 26,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, qui nous aimez,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, amator noster,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_27",
+    "numero": 27,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, Dieu de paix,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, Deus pacis,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_28",
+    "numero": 28,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, auteur de la vie,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, auctor vitae,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_29",
+    "numero": 29,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, modèle des vertus,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, exemplar virtutum,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_30",
+    "numero": 30,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, zélateur des âmes,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, zelator animarum,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_31",
+    "numero": 31,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, notre Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, Deus noster,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_32",
+    "numero": 32,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, notre refuge,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, refugium nostrum,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_33",
+    "numero": 33,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, père des pauvres,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, pater pauperum,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_34",
+    "numero": 34,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, trésor des fidèles,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, thesaurus fidelium,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_35",
+    "numero": 35,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, bon Pasteur,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, bone Pastor,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_36",
+    "numero": 36,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, vraie lumière,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, lux vera,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_37",
+    "numero": 37,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, sagesse éternelle,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, sapientia aeterna,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_38",
+    "numero": 38,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, bonté infinie,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, bonitas infinita,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_39",
+    "numero": 39,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, notre voie et notre vie,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, via et vita nostra,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_40",
+    "numero": 40,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, joie des Anges,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, gaudium Angelorum,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_41",
+    "numero": 41,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, roi des Patriarches,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, rex Patriarcharum,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_42",
+    "numero": 42,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, maître des Apôtres,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, magister Apostolorum,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_43",
+    "numero": 43,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, docteur des Évangélistes,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, doctor Evangelistarum,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_44",
+    "numero": 44,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, force des Martyrs,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, fortitudo Martyrum,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_45",
+    "numero": 45,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, lumière des Confesseurs,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, lumen Confessorum,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_46",
+    "numero": 46,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, pureté des Vierges,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, puritas Virginum,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_47",
+    "numero": 47,
+    "categorie": "saint_nom",
+    "fr_invocation": "Jésus, couronne de tous les saints,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Iesu, corona Sanctorum omnium,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_48",
+    "numero": 48,
+    "categorie": "propitius",
+    "fr_invocation": "Soyez-nous propice,",
+    "fr_repons": "pardonnez-nous, Jésus.",
+    "la_invocation": "Propitius esto,",
+    "la_repons": "parce nobis, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_49",
+    "numero": 49,
+    "categorie": "propitius",
+    "fr_invocation": "Soyez-nous propice,",
+    "fr_repons": "exaucez-nous, Jésus.",
+    "la_invocation": "Propitius esto,",
+    "la_repons": "exaudi nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_50",
+    "numero": 50,
+    "categorie": "delivrance",
+    "fr_invocation": "De tout mal,",
+    "fr_repons": "délivrez-nous, Jésus.",
+    "la_invocation": "Ab omni malo,",
+    "la_repons": "libera nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_51",
+    "numero": 51,
+    "categorie": "delivrance",
+    "fr_invocation": "De tout péché,",
+    "fr_repons": "délivrez-nous, Jésus.",
+    "la_invocation": "Ab omni peccato,",
+    "la_repons": "libera nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_52",
+    "numero": 52,
+    "categorie": "delivrance",
+    "fr_invocation": "De votre colère,",
+    "fr_repons": "délivrez-nous, Jésus.",
+    "la_invocation": "Ab ira tua,",
+    "la_repons": "libera nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_53",
+    "numero": 53,
+    "categorie": "delivrance",
+    "fr_invocation": "Des embûches du démon,",
+    "fr_repons": "délivrez-nous, Jésus.",
+    "la_invocation": "Ab insidiis diaboli,",
+    "la_repons": "libera nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_54",
+    "numero": 54,
+    "categorie": "delivrance",
+    "fr_invocation": "De l'esprit impur,",
+    "fr_repons": "délivrez-nous, Jésus.",
+    "la_invocation": "A spiritu fornicationis,",
+    "la_repons": "libera nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_55",
+    "numero": 55,
+    "categorie": "delivrance",
+    "fr_invocation": "De la mort éternelle,",
+    "fr_repons": "délivrez-nous, Jésus.",
+    "la_invocation": "A morte perpetua,",
+    "la_repons": "libera nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_56",
+    "numero": 56,
+    "categorie": "delivrance",
+    "fr_invocation": "Du mépris de vos inspirations,",
+    "fr_repons": "délivrez-nous, Jésus.",
+    "la_invocation": "A neglectu inspirationum tuarum,",
+    "la_repons": "libera nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_57",
+    "numero": 57,
+    "categorie": "delivrance",
+    "fr_invocation": "Par le mystère de votre sainte Incarnation,",
+    "fr_repons": "délivrez-nous, Jésus.",
+    "la_invocation": "Per mysterium sanctae Incarnationis tuae,",
+    "la_repons": "libera nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_58",
+    "numero": 58,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre naissance,",
+    "fr_repons": "délivrez-nous, Jésus.",
+    "la_invocation": "Per nativitatem tuam,",
+    "la_repons": "libera nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_59",
+    "numero": 59,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre enfance,",
+    "fr_repons": "délivrez-nous, Jésus.",
+    "la_invocation": "Per infantiam tuam,",
+    "la_repons": "libera nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_60",
+    "numero": 60,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre vie toute divine,",
+    "fr_repons": "délivrez-nous, Jésus.",
+    "la_invocation": "Per divinissimam vitam tuam,",
+    "la_repons": "libera nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_61",
+    "numero": 61,
+    "categorie": "delivrance",
+    "fr_invocation": "Par vos travaux,",
+    "fr_repons": "délivrez-nous, Jésus.",
+    "la_invocation": "Per labores tuos,",
+    "la_repons": "libera nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_62",
+    "numero": 62,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre agonie et votre Passion,",
+    "fr_repons": "délivrez-nous, Jésus.",
+    "la_invocation": "Per agoniam et passionem tuam,",
+    "la_repons": "libera nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_63",
+    "numero": 63,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre Croix et votre délaissement,",
+    "fr_repons": "délivrez-nous, Jésus.",
+    "la_invocation": "Per crucem et derelictionem tuam,",
+    "la_repons": "libera nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_64",
+    "numero": 64,
+    "categorie": "delivrance",
+    "fr_invocation": "Par vos langueurs,",
+    "fr_repons": "délivrez-nous, Jésus.",
+    "la_invocation": "Per languescentias tuas,",
+    "la_repons": "libera nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_65",
+    "numero": 65,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre mort et votre sépulture,",
+    "fr_repons": "délivrez-nous, Jésus.",
+    "la_invocation": "Per mortem et sepulturam tuam,",
+    "la_repons": "libera nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_66",
+    "numero": 66,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre Résurrection,",
+    "fr_repons": "délivrez-nous, Jésus.",
+    "la_invocation": "Per resurrectionem tuam,",
+    "la_repons": "libera nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_67",
+    "numero": 67,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre Ascension,",
+    "fr_repons": "délivrez-nous, Jésus.",
+    "la_invocation": "Per ascensionem tuam,",
+    "la_repons": "libera nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_68",
+    "numero": 68,
+    "categorie": "delivrance",
+    "fr_invocation": "Par l'institution de la très sainte Eucharistie,",
+    "fr_repons": "délivrez-nous, Jésus.",
+    "la_invocation": "Per institutionem sanctissimae Eucharistiae tuae,",
+    "la_repons": "libera nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_69",
+    "numero": 69,
+    "categorie": "delivrance",
+    "fr_invocation": "Par vos joies,",
+    "fr_repons": "délivrez-nous, Jésus.",
+    "la_invocation": "Per gaudia tua,",
+    "la_repons": "libera nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_70",
+    "numero": 70,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre gloire,",
+    "fr_repons": "délivrez-nous, Jésus.",
+    "la_invocation": "Per gloriam tuam,",
+    "la_repons": "libera nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_71",
+    "numero": 71,
+    "categorie": "agnus",
+    "fr_invocation": "Agneau de Dieu, qui effacez les péchés du monde,",
+    "fr_repons": "pardonnez-nous, Jésus.",
+    "la_invocation": "Agnus Dei, qui tollis peccata mundi,",
+    "la_repons": "parce nobis, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_72",
+    "numero": 72,
+    "categorie": "agnus",
+    "fr_invocation": "Agneau de Dieu, qui effacez les péchés du monde,",
+    "fr_repons": "exaucez-nous, Jésus.",
+    "la_invocation": "Agnus Dei, qui tollis peccata mundi,",
+    "la_repons": "exaudi nos, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_73",
+    "numero": 73,
+    "categorie": "agnus",
+    "fr_invocation": "Agneau de Dieu, qui effacez les péchés du monde,",
+    "fr_repons": "ayez pitié de nous, Jésus.",
+    "la_invocation": "Agnus Dei, qui tollis peccata mundi,",
+    "la_repons": "miserere nobis, Iesu.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_74",
+    "numero": 74,
+    "categorie": "verset",
+    "fr_invocation": "℣. Jésus, écoutez-nous.",
+    "fr_repons": "",
+    "la_invocation": "℣. Iesu, audi nos.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_75",
+    "numero": 75,
+    "categorie": "verset",
+    "fr_invocation": "℟.",
+    "fr_repons": "Jésus, exaucez-nous.",
+    "la_invocation": "℟.",
+    "la_repons": "Iesu, exaudi nos.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  },
+  {
+    "id": "saint_nom_76",
+    "numero": 76,
+    "categorie": "oraison",
+    "fr_invocation": "Prions.",
+    "fr_repons": "Seigneur Jésus-Christ, qui avez dit : « Demandez et vous recevrez, cherchez et vous trouverez, frappez et l'on vous ouvrira » ; nous vous en supplions, donnez-nous de ressentir votre divin amour, afin que nous vous aimions de tout notre cœur, de notre bouche et de nos œuvres, et que nous ne cessions jamais de vous louer. Donnez-nous, Seigneur, une crainte et un amour perpétuels de votre saint Nom, car vous ne cessez jamais de gouverner ceux que vous établissez dans la fermeté de votre amour. Vous qui vivez et régnez dans les siècles des siècles. Amen.",
+    "la_invocation": "Oremus.",
+    "la_repons": "Domine Iesu Christe, qui dixisti: Petite, et accipietis; quaerite, et invenietis; pulsate, et aperietur vobis; quaesumus, da nobis petentibus divinissimi tui amoris affectum, ut te toto corde, ore et opere diligamus, et a tua numquam laude cessemus. Sancti Nominis tui, Domine, timorem pariter et amorem fac nos habere perpetuum: quia numquam tua gubernatione destituis, quos in soliditate tuae dilectionis instituis. Qui vivis et regnas in saecula saeculorum. Amen.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1886, domaine public)"
+  }
+]

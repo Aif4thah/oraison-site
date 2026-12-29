@@ -1,0 +1,812 @@
+[
+  {
+    "id": "saints_01",
+    "numero": 1,
+    "categorie": "kyrie",
+    "fr_invocation": "Seigneur, ayez pitié de nous.",
+    "fr_repons": "",
+    "la_invocation": "Kyrie, eleison.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_02",
+    "numero": 2,
+    "categorie": "kyrie",
+    "fr_invocation": "Jésus-Christ, ayez pitié de nous.",
+    "fr_repons": "",
+    "la_invocation": "Christe, eleison.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_03",
+    "numero": 3,
+    "categorie": "kyrie",
+    "fr_invocation": "Seigneur, ayez pitié de nous.",
+    "fr_repons": "",
+    "la_invocation": "Kyrie, eleison.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_04",
+    "numero": 4,
+    "categorie": "kyrie",
+    "fr_invocation": "Jésus-Christ, écoutez-nous.",
+    "fr_repons": "",
+    "la_invocation": "Christe, audi nos.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_05",
+    "numero": 5,
+    "categorie": "kyrie",
+    "fr_invocation": "Jésus-Christ, exaucez-nous.",
+    "fr_repons": "",
+    "la_invocation": "Christe, exaudi nos.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_06",
+    "numero": 6,
+    "categorie": "trinite",
+    "fr_invocation": "Père céleste, qui êtes Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Pater de caelis, Deus,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_07",
+    "numero": 7,
+    "categorie": "trinite",
+    "fr_invocation": "Fils, Rédempteur du monde, qui êtes Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Fili, Redemptor mundi, Deus,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_08",
+    "numero": 8,
+    "categorie": "trinite",
+    "fr_invocation": "Esprit-Saint, qui êtes Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Spiritus Sancte, Deus,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_09",
+    "numero": 9,
+    "categorie": "trinite",
+    "fr_invocation": "Trinité sainte, qui êtes un seul Dieu,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Sancta Trinitas, unus Deus,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_10",
+    "numero": 10,
+    "categorie": "saints",
+    "fr_invocation": "Sainte Marie,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancta Maria,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_11",
+    "numero": 11,
+    "categorie": "saints",
+    "fr_invocation": "Sainte Mère de Dieu,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancta Dei Genetrix,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_12",
+    "numero": 12,
+    "categorie": "saints",
+    "fr_invocation": "Sainte Vierge des vierges,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancta Virgo virginum,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_13",
+    "numero": 13,
+    "categorie": "saints",
+    "fr_invocation": "Saint Michel,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancte Michael,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_14",
+    "numero": 14,
+    "categorie": "saints",
+    "fr_invocation": "Saint Gabriel,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancte Gabriel,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_15",
+    "numero": 15,
+    "categorie": "saints",
+    "fr_invocation": "Saint Raphaël,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancte Raphael,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_16",
+    "numero": 16,
+    "categorie": "saints",
+    "fr_invocation": "Tous les saints Anges et Archanges,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Omnes sancti Angeli et Archangeli,",
+    "la_repons": "orate pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_17",
+    "numero": 17,
+    "categorie": "saints",
+    "fr_invocation": "Tous les saints ordres des Esprits bienheureux,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Omnes sancti beatorum Spirituum ordines,",
+    "la_repons": "orate pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_18",
+    "numero": 18,
+    "categorie": "saints",
+    "fr_invocation": "Saint Jean-Baptiste,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancte Ioannes Baptista,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_19",
+    "numero": 19,
+    "categorie": "saints",
+    "fr_invocation": "Saint Joseph,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancte Ioseph,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_20",
+    "numero": 20,
+    "categorie": "saints",
+    "fr_invocation": "Tous les saints Patriarches et Prophètes,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Omnes sancti Patriarchae et Prophetae,",
+    "la_repons": "orate pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_21",
+    "numero": 21,
+    "categorie": "saints",
+    "fr_invocation": "Saint Pierre,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancte Petre,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_22",
+    "numero": 22,
+    "categorie": "saints",
+    "fr_invocation": "Saint Paul,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancte Paule,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_23",
+    "numero": 23,
+    "categorie": "saints",
+    "fr_invocation": "Saint André,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancte Andrea,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_24",
+    "numero": 24,
+    "categorie": "saints",
+    "fr_invocation": "Saint Jean,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancte Ioannes,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_25",
+    "numero": 25,
+    "categorie": "saints",
+    "fr_invocation": "Tous les saints Apôtres et Évangélistes,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Omnes sancti Apostoli et Evangelistae,",
+    "la_repons": "orate pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_26",
+    "numero": 26,
+    "categorie": "saints",
+    "fr_invocation": "Tous les saints Disciples du Seigneur,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Omnes sancti Discipuli Domini,",
+    "la_repons": "orate pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_27",
+    "numero": 27,
+    "categorie": "saints",
+    "fr_invocation": "Saint Étienne,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancte Stephane,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_28",
+    "numero": 28,
+    "categorie": "saints",
+    "fr_invocation": "Saint Laurent,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancte Laurenti,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_29",
+    "numero": 29,
+    "categorie": "saints",
+    "fr_invocation": "Saint Vincent,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancte Vincenti,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_30",
+    "numero": 30,
+    "categorie": "saints",
+    "fr_invocation": "Tous les saints Martyrs,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Omnes sancti Martyres,",
+    "la_repons": "orate pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_31",
+    "numero": 31,
+    "categorie": "saints",
+    "fr_invocation": "Saint Sylvestre,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancte Silvester,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_32",
+    "numero": 32,
+    "categorie": "saints",
+    "fr_invocation": "Saint Grégoire,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancte Gregori,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_33",
+    "numero": 33,
+    "categorie": "saints",
+    "fr_invocation": "Saint Ambroise,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancte Ambrosi,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_34",
+    "numero": 34,
+    "categorie": "saints",
+    "fr_invocation": "Saint Augustin,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancte Augustine,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_35",
+    "numero": 35,
+    "categorie": "saints",
+    "fr_invocation": "Tous les saints Pontifes et Confesseurs,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Omnes sancti Pontifices et Confessores,",
+    "la_repons": "orate pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_36",
+    "numero": 36,
+    "categorie": "saints",
+    "fr_invocation": "Tous les saints Docteurs,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Omnes sancti Doctores,",
+    "la_repons": "orate pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_37",
+    "numero": 37,
+    "categorie": "saints",
+    "fr_invocation": "Saint Antoine,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancte Antoni,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_38",
+    "numero": 38,
+    "categorie": "saints",
+    "fr_invocation": "Saint Benoît,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancte Benedicte,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_39",
+    "numero": 39,
+    "categorie": "saints",
+    "fr_invocation": "Saint Dominique,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancte Dominice,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_40",
+    "numero": 40,
+    "categorie": "saints",
+    "fr_invocation": "Saint François,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancte Francisce,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_41",
+    "numero": 41,
+    "categorie": "saints",
+    "fr_invocation": "Tous les saints Prêtres et Lévites,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Omnes sancti Sacerdotes et Levitae,",
+    "la_repons": "orate pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_42",
+    "numero": 42,
+    "categorie": "saints",
+    "fr_invocation": "Tous les saints Moines et Ermites,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Omnes sancti Monachi et Eremitae,",
+    "la_repons": "orate pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_43",
+    "numero": 43,
+    "categorie": "saints",
+    "fr_invocation": "Sainte Marie-Madeleine,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancta Maria Magdalena,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_44",
+    "numero": 44,
+    "categorie": "saints",
+    "fr_invocation": "Sainte Agathe,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancta Agatha,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_45",
+    "numero": 45,
+    "categorie": "saints",
+    "fr_invocation": "Sainte Lucie,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancta Lucia,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_46",
+    "numero": 46,
+    "categorie": "saints",
+    "fr_invocation": "Sainte Agnès,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancta Agnes,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_47",
+    "numero": 47,
+    "categorie": "saints",
+    "fr_invocation": "Sainte Cécile,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancta Caecilia,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_48",
+    "numero": 48,
+    "categorie": "saints",
+    "fr_invocation": "Sainte Catherine,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancta Catharina,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_49",
+    "numero": 49,
+    "categorie": "saints",
+    "fr_invocation": "Sainte Anastasie,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Sancta Anastasia,",
+    "la_repons": "ora pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_50",
+    "numero": 50,
+    "categorie": "saints",
+    "fr_invocation": "Toutes les saintes Vierges et Veuves,",
+    "fr_repons": "priez pour nous.",
+    "la_invocation": "Omnes sanctae Virgines et Viduae,",
+    "la_repons": "orate pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_51",
+    "numero": 51,
+    "categorie": "saints",
+    "fr_invocation": "Tous les Saints et Saintes de Dieu,",
+    "fr_repons": "intercédez pour nous.",
+    "la_invocation": "Omnes Sancti et Sanctae Dei,",
+    "la_repons": "intercedite pro nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_52",
+    "numero": 52,
+    "categorie": "propitius",
+    "fr_invocation": "Soyez-nous propice,",
+    "fr_repons": "pardonnez-nous, Seigneur.",
+    "la_invocation": "Propitius esto,",
+    "la_repons": "parce nobis, Domine.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_53",
+    "numero": 53,
+    "categorie": "propitius",
+    "fr_invocation": "Soyez-nous propice,",
+    "fr_repons": "exaucez-nous, Seigneur.",
+    "la_invocation": "Propitius esto,",
+    "la_repons": "exaudi nos, Domine.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_54",
+    "numero": 54,
+    "categorie": "delivrance",
+    "fr_invocation": "De tout mal,",
+    "fr_repons": "délivrez-nous, Seigneur.",
+    "la_invocation": "Ab omni malo,",
+    "la_repons": "libera nos, Domine.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_55",
+    "numero": 55,
+    "categorie": "delivrance",
+    "fr_invocation": "De tout péché,",
+    "fr_repons": "délivrez-nous, Seigneur.",
+    "la_invocation": "Ab omni peccato,",
+    "la_repons": "libera nos, Domine.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_56",
+    "numero": 56,
+    "categorie": "delivrance",
+    "fr_invocation": "De la mort éternelle,",
+    "fr_repons": "délivrez-nous, Seigneur.",
+    "la_invocation": "A morte perpetua,",
+    "la_repons": "libera nos, Domine.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_57",
+    "numero": 57,
+    "categorie": "delivrance",
+    "fr_invocation": "Par le mystère de votre sainte Incarnation,",
+    "fr_repons": "délivrez-nous, Seigneur.",
+    "la_invocation": "Per mysterium sanctae Incarnationis tuae,",
+    "la_repons": "libera nos, Domine.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_58",
+    "numero": 58,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre venue,",
+    "fr_repons": "délivrez-nous, Seigneur.",
+    "la_invocation": "Per adventum tuum,",
+    "la_repons": "libera nos, Domine.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_59",
+    "numero": 59,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre naissance,",
+    "fr_repons": "délivrez-nous, Seigneur.",
+    "la_invocation": "Per nativitatem tuam,",
+    "la_repons": "libera nos, Domine.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_60",
+    "numero": 60,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre baptême et votre saint jeûne,",
+    "fr_repons": "délivrez-nous, Seigneur.",
+    "la_invocation": "Per baptismum et sanctum ieiunium tuum,",
+    "la_repons": "libera nos, Domine.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_61",
+    "numero": 61,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre Croix et votre Passion,",
+    "fr_repons": "délivrez-nous, Seigneur.",
+    "la_invocation": "Per crucem et passionem tuam,",
+    "la_repons": "libera nos, Domine.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_62",
+    "numero": 62,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre mort et votre sépulture,",
+    "fr_repons": "délivrez-nous, Seigneur.",
+    "la_invocation": "Per mortem et sepulturam tuam,",
+    "la_repons": "libera nos, Domine.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_63",
+    "numero": 63,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre sainte Résurrection,",
+    "fr_repons": "délivrez-nous, Seigneur.",
+    "la_invocation": "Per sanctam resurrectionem tuam,",
+    "la_repons": "libera nos, Domine.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_64",
+    "numero": 64,
+    "categorie": "delivrance",
+    "fr_invocation": "Par votre admirable Ascension,",
+    "fr_repons": "délivrez-nous, Seigneur.",
+    "la_invocation": "Per admirabilem ascensionem tuam,",
+    "la_repons": "libera nos, Domine.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_65",
+    "numero": 65,
+    "categorie": "delivrance",
+    "fr_invocation": "Par la venue du Saint-Esprit Consolateur,",
+    "fr_repons": "délivrez-nous, Seigneur.",
+    "la_invocation": "Per adventum Spiritus Sancti Paracliti,",
+    "la_repons": "libera nos, Domine.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_66",
+    "numero": 66,
+    "categorie": "delivrance",
+    "fr_invocation": "Au jour du jugement,",
+    "fr_repons": "délivrez-nous, Seigneur.",
+    "la_invocation": "In die iudicii,",
+    "la_repons": "libera nos, Domine.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_67",
+    "numero": 67,
+    "categorie": "intercessions",
+    "fr_invocation": "Pécheurs que nous sommes,",
+    "fr_repons": "nous vous en prions, écoutez-nous.",
+    "la_invocation": "Peccatores,",
+    "la_repons": "te rogamus, audi nos.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_68",
+    "numero": 68,
+    "categorie": "intercessions",
+    "fr_invocation": "Daignez nous pardonner,",
+    "fr_repons": "nous vous en prions, écoutez-nous.",
+    "la_invocation": "Ut nobis parcas,",
+    "la_repons": "te rogamus, audi nos.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_69",
+    "numero": 69,
+    "categorie": "intercessions",
+    "fr_invocation": "Daignez gouverner et conserver votre sainte Église,",
+    "fr_repons": "nous vous en prions, écoutez-nous.",
+    "la_invocation": "Ut Ecclesiam tuam sanctam regere et conservare digneris,",
+    "la_repons": "te rogamus, audi nos.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_70",
+    "numero": 70,
+    "categorie": "intercessions",
+    "fr_invocation": "Daignez conserver dans la sainte religion le Souverain Pontife et tous les ordres ecclésiastiques,",
+    "fr_repons": "nous vous en prions, écoutez-nous.",
+    "la_invocation": "Ut domnum Apostolicum et omnes ecclesiasticos ordines in sancta religione conservare digneris,",
+    "la_repons": "te rogamus, audi nos.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_71",
+    "numero": 71,
+    "categorie": "intercessions",
+    "fr_invocation": "Daignez accorder la paix et la concorde à tous les peuples,",
+    "fr_repons": "nous vous en prions, écoutez-nous.",
+    "la_invocation": "Ut cunctis populis pacem et concordiam largiri digneris,",
+    "la_repons": "te rogamus, audi nos.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_72",
+    "numero": 72,
+    "categorie": "intercessions",
+    "fr_invocation": "Daignez nous fortifier et nous conserver dans votre saint service,",
+    "fr_repons": "nous vous en prions, écoutez-nous.",
+    "la_invocation": "Ut nosmetipsos in tuo sancto servitio confortare et conservare digneris,",
+    "la_repons": "te rogamus, audi nos.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_73",
+    "numero": 73,
+    "categorie": "intercessions",
+    "fr_invocation": "Daignez donner et conserver les fruits de la terre,",
+    "fr_repons": "nous vous en prions, écoutez-nous.",
+    "la_invocation": "Ut fructus terrae dare et conservare digneris,",
+    "la_repons": "te rogamus, audi nos.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_74",
+    "numero": 74,
+    "categorie": "intercessions",
+    "fr_invocation": "Daignez accorder le repos éternel à tous les fidèles défunts,",
+    "fr_repons": "nous vous en prions, écoutez-nous.",
+    "la_invocation": "Ut omnibus fidelibus defunctis requiem aeternam donare digneris,",
+    "la_repons": "te rogamus, audi nos.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_75",
+    "numero": 75,
+    "categorie": "intercessions",
+    "fr_invocation": "Daignez nous exaucer,",
+    "fr_repons": "nous vous en prions, écoutez-nous.",
+    "la_invocation": "Ut nos exaudire digneris,",
+    "la_repons": "te rogamus, audi nos.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_76",
+    "numero": 76,
+    "categorie": "agnus",
+    "fr_invocation": "Agneau de Dieu, qui effacez les péchés du monde,",
+    "fr_repons": "pardonnez-nous, Seigneur.",
+    "la_invocation": "Agnus Dei, qui tollis peccata mundi,",
+    "la_repons": "parce nobis, Domine.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_77",
+    "numero": 77,
+    "categorie": "agnus",
+    "fr_invocation": "Agneau de Dieu, qui effacez les péchés du monde,",
+    "fr_repons": "exaucez-nous, Seigneur.",
+    "la_invocation": "Agnus Dei, qui tollis peccata mundi,",
+    "la_repons": "exaudi nos, Domine.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_78",
+    "numero": 78,
+    "categorie": "agnus",
+    "fr_invocation": "Agneau de Dieu, qui effacez les péchés du monde,",
+    "fr_repons": "ayez pitié de nous.",
+    "la_invocation": "Agnus Dei, qui tollis peccata mundi,",
+    "la_repons": "miserere nobis.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_79",
+    "numero": 79,
+    "categorie": "verset",
+    "fr_invocation": "℣. Jésus-Christ, écoutez-nous.",
+    "fr_repons": "",
+    "la_invocation": "℣. Christe, audi nos.",
+    "la_repons": "",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_80",
+    "numero": 80,
+    "categorie": "verset",
+    "fr_invocation": "℟.",
+    "fr_repons": "Jésus-Christ, exaucez-nous.",
+    "la_invocation": "℟.",
+    "la_repons": "Christe, exaudi nos.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  },
+  {
+    "id": "saints_81",
+    "numero": 81,
+    "categorie": "oraison",
+    "fr_invocation": "Prions.",
+    "fr_repons": "Ô Dieu, dont le propre est de toujours faire miséricorde et de pardonner, accueillez notre supplication ; afin que nous et tous vos serviteurs, qu'enchaînent les liens du péché, soyons délivrés avec clémence par la tendresse de votre miséricorde. Par le Christ notre Seigneur. Amen.",
+    "la_invocation": "Oremus.",
+    "la_repons": "Deus, cui proprium est misereri semper et parcere: suscipe deprecationem nostram; ut nos, et omnes famulos tuos, quos delictorum catena constringit, miseratio tuae pietatis clementer absolvat. Per Christum Dominum nostrum. Amen.",
+    "traduction": "Traduction catholique traditionnelle / Rituel romain (1952, domaine public)"
+  }
+]
