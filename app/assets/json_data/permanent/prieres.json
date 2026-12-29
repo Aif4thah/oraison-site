@@ -160,86 +160,6 @@
     "texte": "Domine Iesu, dimitte nobis debita nostra, salva nos ab igne inferiori, perduc in caelum omnes animas, praesertim eas quae misericordiae tuae maxime indigent. Amen."
   },
   {
-    "id": "saint_michel_fr",
-    "code": "saint_michel",
-    "nom": "Prière à saint Michel Archange",
-    "langue": "Français",
-    "code_langue": "fr",
-    "categorie": "fin_dizaine",
-    "traduction": "Traduction traditionnelle (Léon XIII, 1884)",
-    "texte": "Saint Michel Archange, défendez-nous dans le combat ; soyez notre secours contre la malice et les embûches du démon.\nQue Dieu exerce sur lui son empire, nous vous le demandons en suppliant ; et vous, Prince de la milice céleste, repoussez en enfer, par la force divine, Satan et les autres esprits mauvais qui rôdent dans le monde pour la perte des âmes. Amen."
-  },
-  {
-    "id": "saint_michel_la",
-    "code": "saint_michel",
-    "nom": "Oratio ad Sanctum Michaelem",
-    "langue": "Latin",
-    "code_langue": "la",
-    "categorie": "fin_dizaine",
-    "traduction": "Léon XIII (1884, Raccolta)",
-    "texte": "Sancte Michael Archangele, defende nos in proelio; contra nequitiam et insidias diaboli esto praesidium.\nImperet illi Deus, supplices deprecamur: tuque, Princeps militiae caelestis, Satanam aliosque spiritus malignos, qui ad perditionem animarum pervagantur in mundo, divina virtute in infernum detrude. Amen."
-  },
-  {
-    "id": "saint_joseph_fr",
-    "code": "saint_joseph",
-    "nom": "Prière à saint Joseph",
-    "langue": "Français",
-    "code_langue": "fr",
-    "categorie": "fin_dizaine",
-    "traduction": "Traduction traditionnelle (Léon XIII, 1889)",
-    "texte": "Nous recourons à vous dans notre tribulation, bienheureux Joseph, et, après avoir imploré le secours de votre très sainte Épouse, nous sollicitons aussi avec confiance votre patronage.\nPar l'affection qui vous a uni à la Vierge Immaculée, Mère de Dieu ; par l'amour paternel dont vous avez entouré l'Enfant Jésus, nous vous supplions de regarder avec bonté l'héritage que Jésus-Christ a acquis de son sang, et de nous assister de votre puissance et de votre secours dans nos besoins.\nProtégez, ô très sage gardien de la divine Famille, la race élue de Jésus-Christ ; préservez-nous, ô Père très aimant, de toute souillure d'erreur et de corruption ; soyez-nous propice et assistez-nous, du haut du ciel, ô notre très puissant libérateur, dans le combat que nous livrons à la puissance des ténèbres ; et de même que vous avez arraché autrefois l'Enfant Jésus au péril de la mort, défendez aujourd'hui la sainte Église de Dieu des embûches de l'ennemi et de toute adversité.\nCouvrez-nous tous de votre perpétuel patronage, afin que, soutenus par la puissance de votre exemple et de votre secours, nous puissions vivre saintement, pieusement mourir et obtenir la béatitude éternelle du ciel. Amen."
-  },
-  {
-    "id": "saint_joseph_la",
-    "code": "saint_joseph",
-    "nom": "Oratio ad Sanctum Ioseph",
-    "langue": "Latin",
-    "code_langue": "la",
-    "categorie": "fin_dizaine",
-    "traduction": "Léon XIII (1889, Quamquam pluries / Raccolta)",
-    "texte": "Ad te, beate Ioseph, in tribulatione nostra confugimus, atque, implorato Sponsae tuae sanctissimae auxilio, patrocinium quoque tuum fidenter exposcimus.\nPer eam, quaesumus, quae te cum immaculata Virgine Dei Genitrice coniunxit, caritatem, perque paternum, quo Puerum Iesum amplexus es, amorem, supplices deprecamur, ut ad hereditatem, quam Iesus Christus acquisivit Sanguine suo, benignus respicias, ac necessitatibus nostris tua virtute et ope succurras.\nTuere, o Custos providentissime divinae Familiae, Iesu Christi subolem electam; prohibe a nobis, amantissime Pater, omnem errorum ac corruptelarum luem; propitius nobis, sospitator noster fortissime, in hoc cum potestate tenebrarum certamine e caelo adesto; et sicut olim Puerum Iesum e summo eripuisti vitae discrimine, ita nunc Ecclesiam sanctam Dei ab hostilibus insidiis atque ab omni adversitate defende: nosque singulos perpetuo tege patrocinio, ut, ad tui exemplar et ope tua suffulti, sancte vivere, pie emori, sempiternamque in caelis beatitudinem assequi possimus. Amen."
-  },
-  {
-    "id": "sainte_rita_fr",
-    "code": "sainte_rita",
-    "nom": "Prière à sainte Rita",
-    "langue": "Français",
-    "code_langue": "fr",
-    "categorie": "fin_dizaine",
-    "traduction": "Traduction traditionnelle de dévotion",
-    "texte": "Sous le poids de la douleur, j'ai recours à vous, ô sainte Rita, si puissante auprès de Dieu, avec l'humble confiance d'être exaucé.\nLibérez mon cœur des angoisses qui l'oppressent et rendez la paix à mon esprit accablé.\nVous que Dieu a choisie pour être l'avocate des causes désespérées, obtenez-moi la grâce que je sollicite avec confiance. Sainte Rita, priez pour nous et venez à notre secours. Amen."
-  },
-  {
-    "id": "sainte_rita_la",
-    "code": "sainte_rita",
-    "nom": "Oratio ad Sanctam Ritam",
-    "langue": "Latin",
-    "code_langue": "la",
-    "categorie": "fin_dizaine",
-    "traduction": "Adaptation latine de dévotion",
-    "texte": "Sub pondere doloris ad te confugio, sancta Rita, apud Deum tam potens, humili spe gratiae impetrandae.\nLibera cor meum ab angustiis quae illud opprimunt, et redde pacem spiritui meo afflicto.\nTu quam Deus patronam causarum desperatarum elegit, impetra mihi gratiam quam fidenter deposco. Sancta Rita, ora pro nobis et succurre nobis. Amen."
-  },
-  {
-    "id": "memorare_fr",
-    "code": "memorare",
-    "nom": "Souvenez-vous (tradition bernardine)",
-    "langue": "Français",
-    "code_langue": "fr",
-    "categorie": "fin_dizaine",
-    "traduction": "Traduction traditionnelle (d'après saint Bernard)",
-    "texte": "Souvenez-vous, ô très miséricordieuse Vierge Marie, qu'on n'a jamais entendu dire qu'aucun de ceux qui ont eu recours à votre protection, imploré votre assistance et réclamé votre secours, ait été abandonné.\nAnimé d'une pareille confiance, ô Vierge des vierges, ô ma Mère, je viens à vous et, gémissant sous le poids de mes péchés, je me prosterne à vos pieds.\nÔ Mère du Verbe incarné, ne méprisez pas mes prières, mais écoutez-les favorablement et daignez les exaucer. Amen."
-  },
-  {
-    "id": "memorare_la",
-    "code": "memorare",
-    "nom": "Memorare",
-    "langue": "Latin",
-    "code_langue": "la",
-    "categorie": "fin_dizaine",
-    "traduction": "Tradition latine (Memorare)",
-    "texte": "Memorare, o piissima Virgo Maria, non esse auditum a saeculo, quemquam ad tua currentem praesidia, tua implorantem auxilia, tua petentem suffragia, esse derelictum.\nEgo tali animatus confidentia, ad te, Virgo Virginum, Mater, curro, ad te venio, coram te gemens peccator assisto.\nNoli, Mater Verbi, verba mea despicere, sed audi propitia et exaudi. Amen."
-  },
-  {
     "id": "salve_regina_fr",
     "code": "salve_regina",
     "nom": "Salut, Reine (Salve Regina)",
@@ -258,6 +178,26 @@
     "categorie": "fin_dizaine",
     "traduction": "Antienne latine (Rituel romain)",
     "texte": "Salve, Regina, Mater misericordiae, vita, dulcedo, et spes nostra, salve.\nAd te clamamus, exsules filii Hevae. Ad te suspiramus, gementes et flentes in hac lacrimarum valle.\nEia ergo, advocata nostra, illos tuos misericordes oculos ad nos converte; et Iesum, benedictum fructum ventris tui, nobis post hoc exsilium ostende. O clemens, o pia, o dulcis Virgo Maria. Amen."
+  },
+  {
+    "id": "memorare_fr",
+    "code": "memorare",
+    "nom": "Souvenez-vous (tradition bernardine)",
+    "langue": "Français",
+    "code_langue": "fr",
+    "categorie": "fin_dizaine",
+    "traduction": "Traduction traditionnelle (tradition bernardine)",
+    "texte": "Souvenez-vous, ô très miséricordieuse Vierge Marie, qu'on n'a jamais entendu dire qu'aucun de ceux qui ont eu recours à votre protection, imploré votre assistance et réclamé votre secours, ait été abandonné.\nAnimé d'une pareille confiance, ô Vierge des vierges, ô ma Mère, je viens à vous et, gémissant sous le poids de mes péchés, je me prosterne à vos pieds.\nÔ Mère du Verbe incarné, ne méprisez pas mes prières, mais écoutez-les favorablement et daignez les exaucer. Amen."
+  },
+  {
+    "id": "memorare_la",
+    "code": "memorare",
+    "nom": "Memorare",
+    "langue": "Latin",
+    "code_langue": "la",
+    "categorie": "fin_dizaine",
+    "traduction": "Tradition latine (Memorare)",
+    "texte": "Memorare, o piissima Virgo Maria, non esse auditum a saeculo, quemquam ad tua currentem praesidia, tua implorantem auxilia, tua petentem suffragia, esse derelictum.\nEgo tali animatus confidentia, ad te, Virgo Virginum, Mater, curro, ad te venio, coram te gemens peccator assisto.\nNoli, Mater Verbi, verba mea despicere, sed audi propitia et exaudi. Amen."
   },
   {
     "id": "sub_tuum_fr",
@@ -280,6 +220,26 @@
     "texte": "Sub tuum praesidium confugimus, sancta Dei Genetrix; nostras deprecationes ne despicias in necessitatibus, sed a periculis cunctis libera nos semper, Virgo gloriosa et benedicta. Amen."
   },
   {
+    "id": "saint_michel_fr",
+    "code": "saint_michel",
+    "nom": "Prière à saint Michel Archange",
+    "langue": "Français",
+    "code_langue": "fr",
+    "categorie": "fin_dizaine",
+    "traduction": "Traduction traditionnelle (Léon XIII, 1886)",
+    "texte": "Saint Michel Archange, défendez-nous dans le combat ; soyez notre secours contre la malice et les embûches du démon.\nQue Dieu exerce sur lui son empire, nous vous le demandons en suppliant ; et vous, Prince de la milice céleste, repoussez en enfer, par la force divine, Satan et les autres esprits mauvais qui rôdent dans le monde pour la perte des âmes. Amen."
+  },
+  {
+    "id": "saint_michel_la",
+    "code": "saint_michel",
+    "nom": "Oratio ad Sanctum Michaelem",
+    "langue": "Latin",
+    "code_langue": "la",
+    "categorie": "fin_dizaine",
+    "traduction": "Léon XIII (1886, Raccolta)",
+    "texte": "Sancte Michael Archangele, defende nos in proelio; contra nequitiam et insidias diaboli esto praesidium.\nImperet illi Deus, supplices deprecamur: tuque, Princeps militiae caelestis, Satanam aliosque spiritus malignos, qui ad perditionem animarum pervagantur in mundo, divina virtute in infernum detrude. Amen."
+  },
+  {
     "id": "ange_gardien_fr",
     "code": "ange_gardien",
     "nom": "Prière à l'Ange gardien",
@@ -296,7 +256,7 @@
     "langue": "Latin",
     "code_langue": "la",
     "categorie": "fin_dizaine",
-    "traduction": "Traduction latine (Raccolta)",
+    "traduction": "Prière latine (Raccolta)",
     "texte": "Angele Dei, qui custos es mei, me, tibi commissum pietate superna, illumina, custodi, rege et guberna. Amen."
   },
   {
@@ -320,6 +280,26 @@
     "texte": "Deus meus, ex toto corde paenitet me omnium meorum peccatorum, eaque detestor, quia peccando, non solum poenas a te iuste statutas promeritus sum, sed praesertim quia offendi te, summum bonum, ac dignum qui super omnia diligaris.\nIdeo firmiter propono, adiuvante gratia tua, de cetero me non peccaturum peccandique occasiones proximas fugiturum. Amen."
   },
   {
+    "id": "saint_joseph_fr",
+    "code": "saint_joseph",
+    "nom": "Prière à saint Joseph",
+    "langue": "Français",
+    "code_langue": "fr",
+    "categorie": "fin_dizaine",
+    "traduction": "Traduction traditionnelle (Léon XIII, 1889)",
+    "texte": "Nous recourons à vous dans notre tribulation, bienheureux Joseph, et, après avoir imploré le secours de votre très sainte Épouse, nous sollicitons aussi avec confiance votre patronage.\nPar l'affection qui vous a uni à la Vierge Immaculée, Mère de Dieu ; par l'amour paternel dont vous avez entouré l'Enfant Jésus, nous vous supplions de regarder avec bonté l'héritage que Jésus-Christ a acquis de son sang, et de nous assister de votre puissance et de votre secours dans nos besoins.\nProtégez, ô très sage gardien de la divine Famille, la race élue de Jésus-Christ ; préservez-nous, ô Père très aimant, de toute souillure d'erreur et de corruption ; soyez-nous propice et assistez-nous, du haut du ciel, ô notre très puissant libérateur, dans le combat que nous livrons à la puissance des ténèbres ; et de même que vous avez arraché autrefois l'Enfant Jésus au péril de la mort, défendez aujourd'hui la sainte Église de Dieu des embûches de l'ennemi et de toute adversité.\nCouvrez-nous tous de votre perpétuel patronage, afin que, soutenus par la puissance de votre exemple et de votre secours, nous puissions vivre saintement, pieusement mourir et obtenir la béatitude éternelle du ciel. Amen."
+  },
+  {
+    "id": "saint_joseph_la",
+    "code": "saint_joseph",
+    "nom": "Oratio ad Sanctum Ioseph",
+    "langue": "Latin",
+    "code_langue": "la",
+    "categorie": "fin_dizaine",
+    "traduction": "Léon XIII (1889, Quamquam pluries / Raccolta)",
+    "texte": "Ad te, beate Ioseph, in tribulatione nostra confugimus, atque, implorato Sponsae tuae sanctissimae auxilio, patrocinium quoque tuum fidenter exposcimus.\nPer eam, quaesumus, quae te cum immaculata Virgine Dei Genitrice coniunxit, caritatem, perque paternum, quo Puerum Iesum amplexus es, amorem, supplices deprecamur, ut ad hereditatem, quam Iesus Christus acquisivit Sanguine suo, benignus respicias, ac necessitatibus nostris tua virtute et ope succurras.\nTuere, o Custos providentissime divinae Familiae, Iesu Christi subolem electam; prohibe a nobis, amantissime Pater, omnem errorum ac corruptelarum luem; propitius nobis, sospitator noster fortissime, in hoc cum potestate tenebrarum certamine e caelo adesto; et sicut olim Puerum Iesum e summo eripuisti vitae discrimine, ita nunc Ecclesiam sanctam Dei ab hostilibus insidiis atque ab omni adversitate defende: nosque singulos perpetuo tege patrocinio, ut, ad tui exemplar et ope tua suffulti, sancte vivere, pie emori, sempiternamque in caelis beatitudinem assequi possimus. Amen."
+  },
+  {
     "id": "anima_christi_fr",
     "code": "anima_christi",
     "nom": "Âme du Christ (Anima Christi)",
@@ -338,5 +318,25 @@
     "categorie": "fin_dizaine",
     "traduction": "Prière latine (XIVe s., Raccolta)",
     "texte": "Anima Christi, sanctifica me. Corpus Christi, salva me. Sanguis Christi, inebria me. Aqua lateris Christi, lava me. Passio Christi, conforta me.\nO bone Iesu, exaudi me. Intra tua vulnera absconde me. Ne permittas me separari a te.\nAb hoste maligno defende me. In hora mortis meae voca me, et iube me venire ad te, ut cum Sanctis tuis laudem te in saecula saeculorum. Amen."
+  },
+  {
+    "id": "sainte_rita_fr",
+    "code": "sainte_rita",
+    "nom": "Prière à sainte Rita",
+    "langue": "Français",
+    "code_langue": "fr",
+    "categorie": "fin_dizaine",
+    "traduction": "Traduction traditionnelle de dévotion",
+    "texte": "Sous le poids de la douleur, j'ai recours à vous, ô sainte Rita, si puissante auprès de Dieu, avec l'humble confiance d'être exaucé.\nLibérez mon cœur des angoisses qui l'oppressent et rendez la paix à mon esprit accablé.\nVous que Dieu a choisie pour être l'avocate des causes désespérées, obtenez-moi la grâce que je sollicite avec confiance. Sainte Rita, priez pour nous et venez à notre secours. Amen."
+  },
+  {
+    "id": "sainte_rita_la",
+    "code": "sainte_rita",
+    "nom": "Oratio ad Sanctam Ritam",
+    "langue": "Latin",
+    "code_langue": "la",
+    "categorie": "fin_dizaine",
+    "traduction": "Adaptation latine de dévotion",
+    "texte": "Sub pondere doloris ad te confugio, sancta Rita, apud Deum tam potens, humili spe gratiae impetrandae.\nLibera cor meum ab angustiis quae illud opprimunt, et redde pacem spiritui meo afflicto.\nTu quam Deus patronam causarum desperatarum elegit, impetra mihi gratiam quam fidenter deposco. Sancta Rita, ora pro nobis et succurre nobis. Amen."
   }
 ]
