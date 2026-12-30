@@ -398,5 +398,45 @@
     "categorie": "fin_dizaine",
     "traduction": "Missel romain",
     "texte": "Deus, qui unigenitum Filium tuum constituisti humani generis Salvatorem, et Iesum vocari iussisti: concede propitius; ut, cuius sanctum nomen veneramur in terris, eius quoque aspectu perfruamur in caelis. Per eumdem Dominum nostrum Iesum Christum. Amen."
+  },
+  {
+    "id": "deus_in_adiutorium_fr",
+    "code": "deus_in_adiutorium",
+    "nom": "Verset d’ouverture",
+    "langue": "Français",
+    "code_langue": "fr",
+    "categorie": "couronne_angelique",
+    "traduction": "Traduction traditionnelle / Office divin (domaine public)",
+    "texte": "℣. Ô Dieu, venez à mon aide.\n℟. Seigneur, hâtez-vous de me secourir."
+  },
+  {
+    "id": "deus_in_adiutorium_la",
+    "code": "deus_in_adiutorium",
+    "nom": "Deus, in adiutorium",
+    "langue": "Latin",
+    "code_langue": "la",
+    "categorie": "couronne_angelique",
+    "traduction": "Office divin / Rituel romain",
+    "texte": "℣. Deus, in adiutorium meum intende.\n℟. Domine, ad adiuvandum me festina."
+  },
+  {
+    "id": "couronne_angelique_cloture_fr",
+    "code": "couronne_angelique_cloture",
+    "nom": "Antienne & Oraison à saint Michel",
+    "langue": "Français",
+    "code_langue": "fr",
+    "categorie": "couronne_angelique",
+    "traduction": "Couronne angélique — Pie IX (1851, Raccolta), domaine public",
+    "texte": "Prince très glorieux, saint Michel Archange, chef et prince des armées célestes, gardien fidèle des âmes, vainqueur des esprits rebelles, bien-aimé de la maison de Dieu, notre guide admirable après Jésus-Christ, vous dont l’excellence et la vertu sont éminentes, daignez nous délivrer de tous les maux, nous tous qui recourons à vous avec confiance, et faites, par votre incomparable protection, que nous avancions chaque jour dans la fidélité à servir Dieu.\n℣. Priez pour nous, ô glorieux saint Michel, prince de l’Église de Jésus-Christ.\n℟. Afin que nous puissions être dignes de ses promesses.\nPrions.\nDieu tout-puissant et éternel, qui par un prodige de bonté et de miséricorde pour le salut commun des hommes, avez choisi pour prince de votre Église le très glorieux Archange saint Michel ; rendez-nous dignes, nous vous en prions, d’être délivrés, par sa bienveillante protection, de tous nos ennemis, afin qu’à l’heure de notre mort aucun d’eux ne puisse nous inquiéter, mais qu’il nous soit donné d’être introduits par lui en la présence de votre puissante et auguste Majesté. Par les mérites de Jésus-Christ, notre Seigneur. Amen."
+  },
+  {
+    "id": "couronne_angelique_cloture_la",
+    "code": "couronne_angelique_cloture",
+    "nom": "Antiphona et Oratio ad Sanctum Michaelem",
+    "langue": "Latin",
+    "code_langue": "la",
+    "categorie": "couronne_angelique",
+    "traduction": "Corona Angelica — Pie IX (1851, Raccolta)",
+    "texte": "Princeps gloriosissime, sancte Michael Archangele, caelestis militiae dux, animarum custos, rebellium spirituum victor, domus Dei amate, post Iesum Christum dux admirabilis, qui tam excelsa excellentia et virtute praeditus es, dignare nos ab omni malo liberare, omnes qui ad te confidenter recurrimus, et fac tua incomparabili protectione, ut quotidie proficiamus in fideli Dei servitio.\n℣. Ora pro nobis, o gloriose sancte Michael, princeps Ecclesiae Iesu Christi.\n℟. Ut digni efficiamur promissionibus eius.\nOremus.\nOmnipotens sempiterne Deus, qui prodigio bonitatis et misericordiae pro communi hominum salute gloriosissimum Archangelum Michaelem tuae Ecclesiae principem elegisti, dignos nos effice, quaesumus, ut eius benevolo praesidio ab omnibus hostibus liberemur, ne quis eorum in hora mortis nostrae nos valeat inquietare, sed per ipsum introduci mereamur ante conspectum potentis et augustae Maiestatis tuae. Per merita Iesu Christi Domini nostri. Amen."
   }
 ]

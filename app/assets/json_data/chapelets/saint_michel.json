@@ -1,0 +1,199 @@
+[
+  {
+    "id": "saint_michel_1",
+    "nom_serie": "Chapelet de saint Michel Archange",
+    "ordre": 1,
+    "introduction_sous_titre": "9 salutations aux chœurs des anges (1 Notre Père, 3 Je vous salue, Marie), puis 4 Notre Père et l’oraison de 1851.",
+    "sequence_introduction": [
+      "deus_in_adiutorium",
+      "gloria_patri"
+    ],
+    "commands": [
+      { "op": "moveTo", "x": 0.50, "y": 0.10 },
+      { "op": "lineTo", "x": 0.50, "y": 0.28 },
+      { "op": "moveTo", "x": 0.37, "y": 0.26 },
+      { "op": "lineTo", "x": 0.63, "y": 0.26 },
+      { "op": "stroke" },
+      { "op": "moveTo", "x": 0.465, "y": 0.28 },
+      { "op": "lineTo", "x": 0.472, "y": 0.77 },
+      { "op": "lineTo", "x": 0.50, "y": 0.91 },
+      { "op": "lineTo", "x": 0.528, "y": 0.77 },
+      { "op": "lineTo", "x": 0.535, "y": 0.28 },
+      { "op": "stroke", "trait": "fin" },
+      { "op": "moveTo", "x": 0.41, "y": 0.45 },
+      { "op": "cubicTo", "x1": 0.27, "y1": 0.37, "x2": 0.12, "y2": 0.31, "x": 0.03, "y": 0.19 },
+      { "op": "cubicTo", "x1": 0.05, "y1": 0.33, "x2": 0.16, "y2": 0.41, "x": 0.28, "y": 0.44 },
+      { "op": "lineTo", "x": 0.09, "y": 0.39 },
+      { "op": "quadraticBezierTo", "x1": 0.15, "y1": 0.50, "x": 0.31, "y": 0.53 },
+      { "op": "lineTo", "x": 0.16, "y": 0.53 },
+      { "op": "quadraticBezierTo", "x1": 0.23, "y1": 0.62, "x": 0.35, "y": 0.62 },
+      { "op": "lineTo", "x": 0.25, "y": 0.65 },
+      { "op": "quadraticBezierTo", "x1": 0.32, "y1": 0.72, "x": 0.42, "y": 0.69 },
+      { "op": "moveTo", "x": 0.59, "y": 0.45 },
+      { "op": "cubicTo", "x1": 0.73, "y1": 0.37, "x2": 0.88, "y2": 0.31, "x": 0.97, "y": 0.19 },
+      { "op": "cubicTo", "x1": 0.95, "y1": 0.33, "x2": 0.84, "y2": 0.41, "x": 0.72, "y": 0.44 },
+      { "op": "lineTo", "x": 0.91, "y": 0.39 },
+      { "op": "quadraticBezierTo", "x1": 0.85, "y1": 0.50, "x": 0.69, "y": 0.53 },
+      { "op": "lineTo", "x": 0.84, "y": 0.53 },
+      { "op": "quadraticBezierTo", "x1": 0.77, "y1": 0.62, "x": 0.65, "y": 0.62 },
+      { "op": "lineTo", "x": 0.75, "y": 0.65 },
+      { "op": "quadraticBezierTo", "x1": 0.68, "y1": 0.72, "x": 0.58, "y": 0.69 },
+      { "op": "stroke", "trait": "fin" }
+    ],
+    "nom": "1ʳᵉ salutation · Les Séraphins",
+    "numero": 1,
+    "fruit": "La parfaite charité",
+    "reference": "1ᵉʳ chœur des anges",
+    "traduction": "Couronne angélique — Pie IX (1851), domaine public",
+    "texte": "Par l’intercession de saint Michel et du chœur céleste des Séraphins, que le Seigneur daigne nous rendre dignes d’être enflammés du feu de la parfaite charité. Amen.",
+    "sequence_prieres": [
+      "pater_noster",
+      "ave_maria",
+      "ave_maria",
+      "ave_maria"
+    ]
+  },
+  {
+    "id": "saint_michel_2",
+    "nom": "2ᵉ salutation · Les Chérubins",
+    "numero": 2,
+    "fruit": "La voie de la perfection chrétienne",
+    "reference": "2ᵉ chœur des anges",
+    "traduction": "Couronne angélique — Pie IX (1851), domaine public",
+    "texte": "Par l’intercession de saint Michel et du chœur céleste des Chérubins, que le Seigneur daigne nous faire la grâce d’abandonner la voie du péché et de courir dans celle de la perfection chrétienne. Amen.",
+    "sequence_prieres": [
+      "pater_noster",
+      "ave_maria",
+      "ave_maria",
+      "ave_maria"
+    ]
+  },
+  {
+    "id": "saint_michel_3",
+    "nom": "3ᵉ salutation · Les Trônes",
+    "numero": 3,
+    "fruit": "La véritable et sincère humilité",
+    "reference": "3ᵉ chœur des anges",
+    "traduction": "Couronne angélique — Pie IX (1851), domaine public",
+    "texte": "Par l’intercession de saint Michel et du chœur céleste des Trônes, que le Seigneur daigne répandre dans nos cœurs l’esprit d’une véritable et sincère humilité. Amen.",
+    "sequence_prieres": [
+      "pater_noster",
+      "ave_maria",
+      "ave_maria",
+      "ave_maria"
+    ]
+  },
+  {
+    "id": "saint_michel_4",
+    "nom": "4ᵉ salutation · Les Dominations",
+    "numero": 4,
+    "fruit": "La maîtrise de nos sens et de nos passions",
+    "reference": "4ᵉ chœur des anges",
+    "traduction": "Couronne angélique — Pie IX (1851), domaine public",
+    "texte": "Par l’intercession de saint Michel et du chœur céleste des Dominations, que le Seigneur daigne nous faire la grâce de dominer nos sens et de corriger nos passions déréglées. Amen.",
+    "sequence_prieres": [
+      "pater_noster",
+      "ave_maria",
+      "ave_maria",
+      "ave_maria"
+    ]
+  },
+  {
+    "id": "saint_michel_5",
+    "nom": "5ᵉ salutation · Les Puissances",
+    "numero": 5,
+    "fruit": "La protection contre les tentations",
+    "reference": "5ᵉ chœur des anges",
+    "traduction": "Couronne angélique — Pie IX (1851), domaine public",
+    "texte": "Par l’intercession de saint Michel et du chœur céleste des Puissances, que le Seigneur daigne préserver nos âmes des embûches et des tentations du démon. Amen.",
+    "sequence_prieres": [
+      "pater_noster",
+      "ave_maria",
+      "ave_maria",
+      "ave_maria"
+    ]
+  },
+  {
+    "id": "saint_michel_6",
+    "nom": "6ᵉ salutation · Les Vertus",
+    "numero": 6,
+    "fruit": "La délivrance du mal",
+    "reference": "6ᵉ chœur des anges",
+    "traduction": "Couronne angélique — Pie IX (1851), domaine public",
+    "texte": "Par l’intercession de saint Michel et du chœur admirable des Vertus célestes, que le Seigneur ne nous laisse pas succomber à la tentation, mais nous délivre du mal. Amen.",
+    "sequence_prieres": [
+      "pater_noster",
+      "ave_maria",
+      "ave_maria",
+      "ave_maria"
+    ]
+  },
+  {
+    "id": "saint_michel_7",
+    "nom": "7ᵉ salutation · Les Principautés",
+    "numero": 7,
+    "fruit": "L’esprit d’une vraie obéissance",
+    "reference": "7ᵉ chœur des anges",
+    "traduction": "Couronne angélique — Pie IX (1851), domaine public",
+    "texte": "Par l’intercession de saint Michel et du chœur céleste des Principautés, que le Seigneur remplisse nos âmes d’un véritable et sincère esprit d’obéissance. Amen.",
+    "sequence_prieres": [
+      "pater_noster",
+      "ave_maria",
+      "ave_maria",
+      "ave_maria"
+    ]
+  },
+  {
+    "id": "saint_michel_8",
+    "nom": "8ᵉ salutation · Les Archanges",
+    "numero": 8,
+    "fruit": "La persévérance dans la foi et les bonnes œuvres",
+    "reference": "8ᵉ chœur des anges",
+    "traduction": "Couronne angélique — Pie IX (1851), domaine public",
+    "texte": "Par l’intercession de saint Michel et du chœur céleste des Archanges, que le Seigneur nous accorde le don de la persévérance dans la foi et dans les bonnes œuvres, pour parvenir à la gloire du ciel. Amen.",
+    "sequence_prieres": [
+      "pater_noster",
+      "ave_maria",
+      "ave_maria",
+      "ave_maria"
+    ]
+  },
+  {
+    "id": "saint_michel_9",
+    "nom": "9ᵉ salutation · Les Anges",
+    "numero": 9,
+    "fruit": "La garde durant cette vie et l’entrée au ciel",
+    "reference": "9ᵉ chœur des anges",
+    "traduction": "Couronne angélique — Pie IX (1851), domaine public",
+    "texte": "Par l’intercession de saint Michel et du chœur céleste de tous les Anges, que le Seigneur daigne nous faire la grâce d’être gardés par eux durant cette vie mortelle, pour être conduits ensuite à la gloire éternelle. Amen.",
+    "sequence_prieres": [
+      "pater_noster",
+      "ave_maria",
+      "ave_maria",
+      "ave_maria"
+    ]
+  },
+  {
+    "id": "saint_michel_10",
+    "nom": "Quatre Notre Père & Oraison",
+    "numero": 10,
+    "fruit": "",
+    "reference": "Clôture de la Couronne angélique",
+    "traduction": "Couronne angélique — Pie IX (1851), domaine public",
+    "texte": "Nous récitons quatre Notre Père en l’honneur de saint Michel, saint Gabriel, saint Raphaël et de notre Ange gardien, puis l’antienne, le verset et l’oraison finale.",
+    "sequence_prieres": [
+      "pater_noster",
+      "pater_noster",
+      "pater_noster",
+      "pater_noster",
+      "couronne_angelique_cloture"
+    ],
+    "intentions_prieres": [
+      "En l’honneur de saint Michel",
+      "En l’honneur de saint Gabriel",
+      "En l’honneur de saint Raphaël",
+      "En l’honneur de notre Ange gardien",
+      ""
+    ]
+  }
+]
