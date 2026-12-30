@@ -45,7 +45,7 @@
     "numero": 1,
     "fruit": "La parfaite charité",
     "reference": "1ᵉʳ chœur · 1 Notre Père, 3 Je vous salue, Marie",
-    "traduction": "Couronne angélique — Pie IX (1851), domaine public",
+    "traduction": "Couronne angélique — Pie IX (1851)",
     "texte": "Par l’intercession de saint Michel et du chœur céleste des Séraphins, que le Seigneur daigne nous rendre dignes d’être enflammés du feu de la parfaite charité. Amen.",
     "sequence_prieres": [
       "pater_noster",
@@ -60,7 +60,7 @@
     "numero": 2,
     "fruit": "La voie de la perfection chrétienne",
     "reference": "2ᵉ chœur · 1 Notre Père, 3 Je vous salue, Marie",
-    "traduction": "Couronne angélique — Pie IX (1851), domaine public",
+    "traduction": "Couronne angélique — Pie IX (1851)",
     "texte": "Par l’intercession de saint Michel et du chœur céleste des Chérubins, que le Seigneur daigne nous faire la grâce d’abandonner la voie du péché et de courir dans celle de la perfection chrétienne. Amen.",
     "sequence_prieres": [
       "pater_noster",
@@ -75,7 +75,7 @@
     "numero": 3,
     "fruit": "La véritable et sincère humilité",
     "reference": "3ᵉ chœur · 1 Notre Père, 3 Je vous salue, Marie",
-    "traduction": "Couronne angélique — Pie IX (1851), domaine public",
+    "traduction": "Couronne angélique — Pie IX (1851)",
     "texte": "Par l’intercession de saint Michel et du chœur céleste des Trônes, que le Seigneur daigne répandre dans nos cœurs l’esprit d’une véritable et sincère humilité. Amen.",
     "sequence_prieres": [
       "pater_noster",
@@ -90,7 +90,7 @@
     "numero": 4,
     "fruit": "La maîtrise de nos sens et de nos passions",
     "reference": "4ᵉ chœur · 1 Notre Père, 3 Je vous salue, Marie",
-    "traduction": "Couronne angélique — Pie IX (1851), domaine public",
+    "traduction": "Couronne angélique — Pie IX (1851)",
     "texte": "Par l’intercession de saint Michel et du chœur céleste des Dominations, que le Seigneur daigne nous faire la grâce de dominer nos sens et de corriger nos passions déréglées. Amen.",
     "sequence_prieres": [
       "pater_noster",
@@ -105,7 +105,7 @@
     "numero": 5,
     "fruit": "La protection contre les tentations",
     "reference": "5ᵉ chœur · 1 Notre Père, 3 Je vous salue, Marie",
-    "traduction": "Couronne angélique — Pie IX (1851), domaine public",
+    "traduction": "Couronne angélique — Pie IX (1851)",
     "texte": "Par l’intercession de saint Michel et du chœur céleste des Puissances, que le Seigneur daigne préserver nos âmes des embûches et des tentations du démon. Amen.",
     "sequence_prieres": [
       "pater_noster",
@@ -120,7 +120,7 @@
     "numero": 6,
     "fruit": "La délivrance du mal",
     "reference": "6ᵉ chœur · 1 Notre Père, 3 Je vous salue, Marie",
-    "traduction": "Couronne angélique — Pie IX (1851), domaine public",
+    "traduction": "Couronne angélique — Pie IX (1851)",
     "texte": "Par l’intercession de saint Michel et du chœur admirable des Vertus célestes, que le Seigneur ne nous laisse pas succomber à la tentation, mais nous délivre du mal. Amen.",
     "sequence_prieres": [
       "pater_noster",
@@ -135,7 +135,7 @@
     "numero": 7,
     "fruit": "L’esprit d’une vraie obéissance",
     "reference": "7ᵉ chœur · 1 Notre Père, 3 Je vous salue, Marie",
-    "traduction": "Couronne angélique — Pie IX (1851), domaine public",
+    "traduction": "Couronne angélique — Pie IX (1851)",
     "texte": "Par l’intercession de saint Michel et du chœur céleste des Principautés, que le Seigneur remplisse nos âmes d’un véritable et sincère esprit d’obéissance. Amen.",
     "sequence_prieres": [
       "pater_noster",
@@ -150,7 +150,7 @@
     "numero": 8,
     "fruit": "La persévérance dans la foi et les bonnes œuvres",
     "reference": "8ᵉ chœur · 1 Notre Père, 3 Je vous salue, Marie",
-    "traduction": "Couronne angélique — Pie IX (1851), domaine public",
+    "traduction": "Couronne angélique — Pie IX (1851)",
     "texte": "Par l’intercession de saint Michel et du chœur céleste des Archanges, que le Seigneur nous accorde le don de la persévérance dans la foi et dans les bonnes œuvres, pour parvenir à la gloire du ciel. Amen.",
     "sequence_prieres": [
       "pater_noster",
@@ -165,7 +165,7 @@
     "numero": 9,
     "fruit": "La garde durant cette vie et l’entrée au ciel",
     "reference": "9ᵉ chœur · 1 Notre Père, 3 Je vous salue, Marie",
-    "traduction": "Couronne angélique — Pie IX (1851), domaine public",
+    "traduction": "Couronne angélique — Pie IX (1851)",
     "texte": "Par l’intercession de saint Michel et du chœur céleste de tous les Anges, que le Seigneur daigne nous faire la grâce d’être gardés par eux durant cette vie mortelle, pour être conduits ensuite à la gloire éternelle. Amen.",
     "sequence_prieres": [
       "pater_noster",
@@ -180,7 +180,7 @@
     "numero": 10,
     "fruit": "",
     "reference": "Clôture · 4 Notre Père et oraison (1851)",
-    "traduction": "Couronne angélique — Pie IX (1851), domaine public",
+    "traduction": "Couronne angélique — Pie IX (1851)",
     "texte": "Nous récitons quatre Notre Père en l’honneur de saint Michel, saint Gabriel, saint Raphaël et de notre Ange gardien, puis l’antienne, le verset et l’oraison finale.",
     "sequence_prieres": [
       "pater_noster",
