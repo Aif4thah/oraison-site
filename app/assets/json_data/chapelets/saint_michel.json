@@ -176,12 +176,9 @@
   },
   {
     "id": "saint_michel_10",
-    "nom": "Quatre Notre Père & Oraison",
+    "nom": "Prières de clôture",
     "numero": 10,
-    "fruit": "",
-    "reference": "Clôture · 4 Notre Père et oraison (1851)",
-    "traduction": "Couronne angélique — Pie IX (1851)",
-    "texte": "Nous récitons quatre Notre Père en l’honneur de saint Michel, saint Gabriel, saint Raphaël et de notre Ange gardien, puis l’antienne, le verset et l’oraison finale.",
+    "sous_titre": "Saint Michel, Gabriel, Raphaël · Ange gardien",
     "sequence_prieres": [
       "pater_noster",
       "pater_noster",
